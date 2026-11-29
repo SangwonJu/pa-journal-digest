@@ -24,6 +24,14 @@
       "sent_at": "2026-11-18T15:45:48.433716+00:00",
       "title": "From Dysfunction to Socially Embedded Adaptation: A Constructive Pathway for Jealousy Toward Creativity in the Workplace"
     },
+    "doi:10.1002/job.70136": {
+      "batch_id": "2026-11-29-d975045c44958418",
+      "doi": "10.1002/job.70136",
+      "journal": "Journal of Organizational Behavior",
+      "publication_date": "2026-11-28",
+      "sent_at": "2026-11-29T14:08:17.164319+00:00",
+      "title": "When One's Leisure Positively Transforms Others: An Actor–Partner Interdependence Model of Actor Leisure Crafting and Partner Work Creativity"
+    },
     "doi:10.1002/job.70137": {
       "batch_id": "2026-11-20-0f255a87c1dd353e",
       "doi": "10.1002/job.70137",
@@ -4375,6 +4383,22 @@
       "publication_date": "2026-11-22",
       "sent_at": "2026-11-28T16:54:49.165224+00:00",
       "title": "Corruption Perceptions, the Pendleton Act, and Sovereign Borrowing Costs"
+    },
+    "doi:10.1111/puar.70237": {
+      "batch_id": "2026-11-29-d975045c44958418",
+      "doi": "10.1111/puar.70237",
+      "journal": "Public Administration Review",
+      "publication_date": "2026-11-28",
+      "sent_at": "2026-11-29T14:08:17.164319+00:00",
+      "title": "Acting Ethically in Corrupt Environments"
+    },
+    "doi:10.1111/puar.70245": {
+      "batch_id": "2026-11-29-d975045c44958418",
+      "doi": "10.1111/puar.70245",
+      "journal": "Public Administration Review",
+      "publication_date": "2026-11-28",
+      "sent_at": "2026-11-29T14:08:17.164319+00:00",
+      "title": "Postcolonial Discretion: How Colonial Legacies Shape Street‐Level Frontline Work in La Réunion"
     },
     "doi:10.1126/science.aem6487": {
       "batch_id": "2026-11-11-3cc6351fe52c7937",
@@ -34976,7 +35000,8 @@
           "url": "https://doi.org/10.1111/puar.70245"
         }
       ],
-      "status": "prepared"
+      "sent_at": "2026-11-29T14:08:17.164319+00:00",
+      "status": "sent"
     }
   },
   "pending": {
