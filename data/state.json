@@ -34845,6 +34845,138 @@
       ],
       "sent_at": "2026-11-28T16:54:49.165224+00:00",
       "status": "sent"
+    },
+    "2026-11-29-d975045c44958418": {
+      "created_at": "2026-11-29T14:00:13.538679+00:00",
+      "idempotency_key": "pa-journal-digest-2026-11-29-d975045c44958418",
+      "items": [
+        {
+          "abstract": "ABSTRACT Research on leisure crafting, the proactive pursuit of leisure activities targeted at autonomous goal‐setting, learning, and human connection, has focused exclusively on the benefits of leisure crafting for the leisure crafter, such as creativity at work. However, leisure crafting is social in nature, as human connection and social relationships are key components inherent within leisure crafting; hence, leisure crafting may not just benefit the individual but also those around them. Yet, despite the social nature of leisure crafting, no empirical research has examined its effects on others. Drawing on crossover and spillover theories, we examine how one partner's leisure crafting relates to the other partner's creativity at work. Using a Bayesian actor–partner interdependence model (APIM) with data from 257 dual‐earner couples, we propose that an actor's leisure crafting relates to their cognitive flexibility and positive mood, which in turn cross over to their partner, fostering the partner's own cognitive flexibility and positive mood, ultimately increasing the partner's creativity at work. We further predict stronger crossover effects when actors discuss their positive leisure experiences with their partners. Results supported our hypotheses for the cognitive flexibility pathway but not for the positive mood pathway. Findings extend the leisure crafting, crossover, and spillover literatures and suggest practical ways couples can jointly leverage leisure activities to enhance their creativity at work.",
+          "abstract_source": "Crossref",
+          "ai_related": false,
+          "author_affiliations": {
+            "Alexander B. Hamrick": [
+              "Robins School of Business University of Richmond Richmond Virginia USA"
+            ],
+            "Elissa El Khawli": [
+              "Open Universiteit Heerlen the Netherlands"
+            ],
+            "George Michaelides": [
+              "University of East Anglia Norwich UK"
+            ],
+            "Paraskevas Petrou": [
+              "Erasmus University Rotterdam Rotterdam the Netherlands"
+            ]
+          },
+          "authors": [
+            "Paraskevas Petrou",
+            "Elissa El Khawli",
+            "Alexander B. Hamrick",
+            "George Michaelides"
+          ],
+          "constructs": [
+            "Leisure Crafting",
+            "Cognitive Flexibility"
+          ],
+          "doi": "10.1002/job.70136",
+          "is_editorial": false,
+          "journal": "Journal of Organizational Behavior",
+          "journal_short": "JOB",
+          "method": "혼합방법론",
+          "method_detail": "커플 설문 모형",
+          "pa_related": false,
+          "publication_date": "2026-11-28",
+          "stable_id": "doi:10.1002/job.70136",
+          "summary_basis": "abstract",
+          "summary_ko": "257쌍의 맞벌이 부부 자료에 Bayesian actor–partner interdependence model(APIM)을 적용해 한 배우자의 leisure crafting이 다른 배우자의 직장 창의성과 어떻게 연결되는지 분석했다. 인지적 유연성 경로의 crossover 효과는 지지됐지만 positive mood 경로는 지지되지 않았고, 배우자와 긍정적 여가 경험을 대화할 때 효과가 더 강해진다는 가설도 인지적 유연성 경로에서 지지됐다.",
+          "title": "When One's Leisure Positively Transforms Others: An Actor–Partner Interdependence Model of Actor Leisure Crafting and Partner Work Creativity",
+          "topic_area": "조직·인사",
+          "url": "https://doi.org/10.1002/job.70136"
+        },
+        {
+          "abstract": "ABSTRACT Government corruption is a global concern, costing the international economy trillions of dollars every year. While prior research has suggested a variety of organizational and institutional solutions, this exploratory study focuses on what public servants can do at the individual level to mitigate and even prevent corrupt practices. We report on tactics used by moral exemplars—people identified by third parties as maintaining personal integrity—in the face of systemic corruption. Through 73 semi‐structured interviews conducted with moral exemplars from 7 countries, we identified 12 major themes of tactics employed by the interviewees, which are described in depth in this article. We organize this “toolkit” of actions in temporal order (i.e., before an invitation to participate in corrupt activities, during such an invitation, and afterward). This examination of individual‐level anticorruption practices has implications for both practitioners and scholars.",
+          "abstract_source": "Crossref",
+          "ai_related": false,
+          "author_affiliations": {
+            "David W. Hart": [
+              "Romney Institute of Public Service and Ethics Brigham Young University Provo Utah USA"
+            ],
+            "Eva M. Witesman": [
+              "Romney Institute of Public Service and Ethics Brigham Young University Provo Utah USA"
+            ],
+            "Eveline M. Miranda": [
+              "Independent Researcher Salt Lake City Utah USA"
+            ],
+            "Marylis C. Fantoni": [
+              "Romney Institute of Public Service and Ethics Brigham Young University Provo Utah USA"
+            ]
+          },
+          "authors": [
+            "Marylis C. Fantoni",
+            "David W. Hart",
+            "Eveline M. Miranda",
+            "Eva M. Witesman"
+          ],
+          "constructs": [
+            "Moral Exemplars",
+            "Personal Integrity"
+          ],
+          "doi": "10.1111/puar.70237",
+          "is_editorial": false,
+          "journal": "Public Administration Review",
+          "journal_short": "PAR",
+          "method": "질적연구",
+          "method_detail": "반구조화 인터뷰",
+          "pa_related": true,
+          "publication_date": "2026-11-28",
+          "stable_id": "doi:10.1111/puar.70237",
+          "summary_basis": "abstract",
+          "summary_ko": "체계적 부패 상황에서 공직자가 부패 관행을 완화하거나 예방하기 위해 개인 차원에서 사용하는 전술을 탐색했다. 7개국의 도덕적 모범 73명을 대상으로 반구조화 인터뷰를 실시한 결과, 부패 행위 참여 권유 전·중·후에 활용하는 12개 주요 전술 주제가 나타났다.",
+          "title": "Acting Ethically in Corrupt Environments",
+          "topic_area": "행정이론·윤리",
+          "url": "https://doi.org/10.1111/puar.70237"
+        },
+        {
+          "abstract": "ABSTRACT How does street‐level discretion operate where administration encounters a society marked by colonial history? Drawing on 38 interviews with frontline public servants in La Réunion, a French overseas territory shaped by slavery and colonial incorporation, this article develops the concept of postcolonial discretion. Positional discretion works on whose authority is presumed and whose must be established. Linguistic discretion governs which language an encounter proceeds in, and with it what the institution can know. Translational discretion restores the assumptions that administrative categories carry but that did not travel with the rule. These forms are postcolonial because the field itself was constituted through colonial state formation. The article argues that some conditions of discretion are historically inherited rather than organizationally produced.",
+          "abstract_source": "Crossref",
+          "ai_related": false,
+          "author_affiliations": {
+            "Anthony Perrier": [
+              "Toulouse Business School Toulouse France"
+            ],
+            "Mathieu Molines": [
+              "KEDGE Business School Marseille France"
+            ],
+            "Matthieu Mifsud": [
+              "Audencia Business School Nantes France"
+            ]
+          },
+          "authors": [
+            "Mathieu Molines",
+            "Matthieu Mifsud",
+            "Anthony Perrier"
+          ],
+          "constructs": [
+            "Street-Level Discretion",
+            "Colonial Legacies"
+          ],
+          "doi": "10.1111/puar.70245",
+          "is_editorial": false,
+          "journal": "Public Administration Review",
+          "journal_short": "PAR",
+          "method": "질적연구",
+          "method_detail": "심층 인터뷰",
+          "pa_related": true,
+          "publication_date": "2026-11-28",
+          "stable_id": "doi:10.1111/puar.70245",
+          "summary_basis": "abstract",
+          "summary_ko": "프랑스 해외 영토이자 노예제와 식민 통합의 역사를 지닌 La Réunion에서 행정과 사회의 접점에 나타나는 일선 공무원의 재량이 어떻게 작동하는지 38명 인터뷰로 분석했다. 권위의 귀속을 판단하는 위치 재량, 만남의 언어와 기관의 인식을 정하는 언어 재량, 행정 범주가 전제하지만 규칙과 함께 이동하지 않은 가정을 복원하는 번역 재량을 제시했으며, 재량의 일부 조건은 조직이 아니라 식민 국가 형성에서 물려받았다고 주장했다.",
+          "title": "Postcolonial Discretion: How Colonial Legacies Shape Street‐Level Frontline Work in La Réunion",
+          "topic_area": "행정이론·윤리",
+          "url": "https://doi.org/10.1111/puar.70245"
+        }
+      ],
+      "status": "prepared"
     }
   },
   "pending": {
@@ -34867,7 +34999,7 @@
         "title": "Titans of Industrial Agriculture: How a Few Giant Corporations Came to Dominate the Farm Sector and Why It Matters",
         "url": "https://doi.org/10.1002/pam.70127"
       },
-      "last_checked_at": "2026-11-28T16:44:50.732773+00:00"
+      "last_checked_at": "2026-11-29T14:00:13.538679+00:00"
     },
     "doi:10.1002/pam.70138": {
       "first_seen_at": "2026-10-28T12:48:28.930203+00:00",
@@ -34882,7 +35014,7 @@
         "title": "Issue Information",
         "url": "https://doi.org/10.1002/pam.70138"
       },
-      "last_checked_at": "2026-11-28T16:44:50.732773+00:00"
+      "last_checked_at": "2026-11-29T14:00:13.538679+00:00"
     },
     "doi:10.1002/pam.70141": {
       "first_seen_at": "2026-10-27T12:06:36.550371+00:00",
@@ -34903,7 +35035,7 @@
         "title": "Democracy in Power: A History of Electrification in the United States",
         "url": "https://doi.org/10.1002/pam.70141"
       },
-      "last_checked_at": "2026-11-28T16:44:50.732773+00:00"
+      "last_checked_at": "2026-11-29T14:00:13.538679+00:00"
     },
     "doi:10.1002/pam.70142": {
       "first_seen_at": "2026-11-14T13:28:37.257982+00:00",
@@ -34918,7 +35050,7 @@
         "title": "Excellence in Refereeing Award Announcement",
         "url": "https://doi.org/10.1002/pam.70142"
       },
-      "last_checked_at": "2026-11-28T16:44:50.732773+00:00"
+      "last_checked_at": "2026-11-29T14:00:13.538679+00:00"
     },
     "doi:10.1002/pam.70145": {
       "first_seen_at": "2026-11-27T16:37:06.391953+00:00",
@@ -34933,7 +35065,7 @@
         "title": "APPAM Announcements",
         "url": "https://doi.org/10.1002/pam.70145"
       },
-      "last_checked_at": "2026-11-28T16:44:50.732773+00:00"
+      "last_checked_at": "2026-11-29T14:00:13.538679+00:00"
     },
     "doi:10.1002/smj.70058": {
       "first_seen_at": "2026-11-11T02:29:12.970223+00:00",
@@ -34948,7 +35080,7 @@
         "title": "Issue Information",
         "url": "https://doi.org/10.1002/smj.70058"
       },
-      "last_checked_at": "2026-11-28T16:44:50.732773+00:00"
+      "last_checked_at": "2026-11-29T14:00:13.538679+00:00"
     },
     "doi:10.1002/smj.70059": {
       "first_seen_at": "2026-11-11T02:29:12.970223+00:00",
@@ -34963,7 +35095,7 @@
         "title": "Issue Information",
         "url": "https://doi.org/10.1002/smj.70059"
       },
-      "last_checked_at": "2026-11-28T16:44:50.732773+00:00"
+      "last_checked_at": "2026-11-29T14:00:13.538679+00:00"
     },
     "doi:10.1007/s11109-026-10212-0": {
       "first_seen_at": "2026-10-25T11:21:30.815109+00:00",
@@ -34988,7 +35120,7 @@
         "title": "Do Political Elites Evaluate Election Outcomes More Favourably than Citizens? Evidence from Parallel Surveys",
         "url": "https://doi.org/10.1007/s11109-026-10212-0"
       },
-      "last_checked_at": "2026-11-28T16:44:50.732773+00:00"
+      "last_checked_at": "2026-11-29T14:00:13.538679+00:00"
     },
     "doi:10.1007/s11109-026-10222-y": {
       "first_seen_at": "2026-11-20T15:24:54.225756+00:00",
@@ -35009,7 +35141,7 @@
         "title": "Punishment for Being Posh? Politicians’ Lifestyle Cues, Class Signals, and Voter Evaluations",
         "url": "https://doi.org/10.1007/s11109-026-10222-y"
       },
-      "last_checked_at": "2026-11-28T16:44:50.732773+00:00"
+      "last_checked_at": "2026-11-29T14:00:13.538679+00:00"
     },
     "doi:10.1016/j.giq.2026.102161": {
       "first_seen_at": "2026-09-01T15:27:42.583028+00:00",
@@ -35044,7 +35176,7 @@
         "title": "Building trust through messaging and new e-government services in Kenya",
         "url": "https://doi.org/10.1016/j.giq.2026.102161"
       },
-      "last_checked_at": "2026-11-28T16:44:50.732773+00:00"
+      "last_checked_at": "2026-11-29T14:00:13.538679+00:00"
     },
     "doi:10.1016/j.giq.2026.102172": {
       "first_seen_at": "2026-09-01T15:27:42.583028+00:00",
@@ -35065,7 +35197,7 @@
         "title": "Digital resilience in delivering public services. A conceptual model",
         "url": "https://doi.org/10.1016/j.giq.2026.102172"
       },
-      "last_checked_at": "2026-11-28T16:44:50.732773+00:00"
+      "last_checked_at": "2026-11-29T14:00:13.538679+00:00"
     },
     "doi:10.1037/apl0001426.supp": {
       "first_seen_at": "2026-11-11T02:29:12.970223+00:00",
@@ -35080,7 +35212,7 @@
         "title": "Supplemental Material for On Criterion Weighting to Reduce Adverse Impact",
         "url": "https://doi.org/10.1037/apl0001426.supp"
       },
-      "last_checked_at": "2026-11-28T16:44:50.732773+00:00"
+      "last_checked_at": "2026-11-29T14:00:13.538679+00:00"
     },
     "doi:10.1037/apl0001437.supp": {
       "first_seen_at": "2026-11-23T18:01:44.296307+00:00",
@@ -35095,7 +35227,7 @@
         "title": "Supplemental Material for Revisiting the Assumption of a Self-Regulatory Loop: A Cross-Lagged Study of the Relationship Between Role Ambiguity and Feedback Seeking",
         "url": "https://doi.org/10.1037/apl0001437.supp"
       },
-      "last_checked_at": "2026-11-28T16:44:50.732773+00:00"
+      "last_checked_at": "2026-11-29T14:00:13.538679+00:00"
     },
     "doi:10.1037/apl0001442.supp": {
       "first_seen_at": "2026-11-11T02:29:12.970223+00:00",
@@ -35110,7 +35242,7 @@
         "title": "Supplemental Material for A Meta-Analysis of Three Decades of Construct Measurement Research on Situational Judgment Tests: Toward a Balance Between Construct Clarity and Predictive Power",
         "url": "https://doi.org/10.1037/apl0001442.supp"
       },
-      "last_checked_at": "2026-11-28T16:44:50.732773+00:00"
+      "last_checked_at": "2026-11-29T14:00:13.538679+00:00"
     },
     "doi:10.1037/apl0001446.supp": {
       "first_seen_at": "2026-11-19T15:42:45.728772+00:00",
@@ -35125,7 +35257,7 @@
         "title": "Supplemental Material for Are Situational Judgment Tests Really Less Fakable? A Meta-Analysis",
         "url": "https://doi.org/10.1037/apl0001446.supp"
       },
-      "last_checked_at": "2026-11-28T16:44:50.732773+00:00"
+      "last_checked_at": "2026-11-29T14:00:13.538679+00:00"
     },
     "doi:10.1037/pspa0000505.supp": {
       "first_seen_at": "2026-11-11T02:29:12.970223+00:00",
@@ -35140,7 +35272,7 @@
         "title": "Supplemental Material for A Systematic Investigation of Age–Gender Intersectional Stereotypes and Their Consequences",
         "url": "https://doi.org/10.1037/pspa0000505.supp"
       },
-      "last_checked_at": "2026-11-28T16:44:50.732773+00:00"
+      "last_checked_at": "2026-11-29T14:00:13.538679+00:00"
     },
     "doi:10.1037/pspi0000537.supp": {
       "first_seen_at": "2026-11-11T02:29:12.970223+00:00",
@@ -35155,7 +35287,7 @@
         "title": "Supplemental Material for Individual, Interpersonal, and Socioeconomic Predictors of Divorce: A 12-Year Prospective Study",
         "url": "https://doi.org/10.1037/pspi0000537.supp"
       },
-      "last_checked_at": "2026-11-28T16:44:50.732773+00:00"
+      "last_checked_at": "2026-11-29T14:00:13.538679+00:00"
     },
     "doi:10.1037/pspi0000538.supp": {
       "first_seen_at": "2026-11-11T02:29:12.970223+00:00",
@@ -35170,7 +35302,7 @@
         "title": "Supplemental Material for The More, the Better? Evidence of Parallel Growth in Intergroup Contact Quantity and Quality Over Time",
         "url": "https://doi.org/10.1037/pspi0000538.supp"
       },
-      "last_checked_at": "2026-11-28T16:44:50.732773+00:00"
+      "last_checked_at": "2026-11-29T14:00:13.538679+00:00"
     },
     "doi:10.1037/pspp0000620.supp": {
       "first_seen_at": "2026-11-11T02:29:12.970223+00:00",
@@ -35185,7 +35317,7 @@
         "title": "Supplemental Material for Navigating Divorce and Partner Bereavement: Personality and Trajectories of Change in Life Satisfaction and Mental Health",
         "url": "https://doi.org/10.1037/pspp0000620.supp"
       },
-      "last_checked_at": "2026-11-28T16:44:50.732773+00:00"
+      "last_checked_at": "2026-11-29T14:00:13.538679+00:00"
     },
     "doi:10.1037/pspp0000623.supp": {
       "first_seen_at": "2026-11-11T02:29:12.970223+00:00",
@@ -35200,7 +35332,7 @@
         "title": "Supplemental Material for Examining the Gender-Equality Paradox in Values Using a New Measure of Value-Based Gender Typicality",
         "url": "https://doi.org/10.1037/pspp0000623.supp"
       },
-      "last_checked_at": "2026-11-28T16:44:50.732773+00:00"
+      "last_checked_at": "2026-11-29T14:00:13.538679+00:00"
     },
     "doi:10.1037/pspp0000627.supp": {
       "first_seen_at": "2026-11-11T02:29:12.970223+00:00",
@@ -35215,7 +35347,7 @@
         "title": "Supplemental Material for The Structure and History of English Words That Describe People",
         "url": "https://doi.org/10.1037/pspp0000627.supp"
       },
-      "last_checked_at": "2026-11-28T16:44:50.732773+00:00"
+      "last_checked_at": "2026-11-29T14:00:13.538679+00:00"
     },
     "doi:10.1038/d41586-026-03578-y": {
       "first_seen_at": "2026-11-11T14:17:32.796666+00:00",
@@ -35232,42 +35364,7 @@
         "title": "The public trusts scientists with AI — more than it does anyone else",
         "url": "https://doi.org/10.1038/d41586-026-03578-y"
       },
-      "last_checked_at": "2026-11-28T16:44:50.732773+00:00"
-    },
-    "doi:10.1038/s41562-026-02615-0": {
-      "first_seen_at": "2026-11-28T16:44:50.732773+00:00",
-      "item": {
-        "author_affiliations": {},
-        "authors": [
-          "Christopher Summerfield",
-          "Rebecca Anselmetti",
-          "Shahar Avin",
-          "Vanessa Cheung",
-          "Madga Dubois",
-          "Tom Eccles",
-          "Anna Gausen",
-          "Kobi Hackenburg",
-          "Keno Juechems",
-          "Hannah Rose Kirk",
-          "Lennart Luettgau",
-          "Brendan McGrath",
-          "Ishan Mishra",
-          "Aidan Peppin",
-          "Jorge Perez",
-          "Nadine Staes-Polet",
-          "Merlin Stein",
-          "Andrew Strait",
-          "Sarenne Wallbridge"
-        ],
-        "doi": "10.1038/s41562-026-02615-0",
-        "journal": "Nature Human Behaviour",
-        "journal_short": "NHB",
-        "publication_date": "2026-11-24",
-        "stable_id": "doi:10.1038/s41562-026-02615-0",
-        "title": "Empirical evidence for eight ways that AI is impacting people",
-        "url": "https://doi.org/10.1038/s41562-026-02615-0"
-      },
-      "last_checked_at": "2026-11-28T16:44:50.732773+00:00"
+      "last_checked_at": "2026-11-29T14:00:13.538679+00:00"
     },
     "doi:10.1038/s41562-026-02639-6": {
       "first_seen_at": "2026-11-11T14:17:32.796666+00:00",
@@ -35320,7 +35417,7 @@
         "title": "AI ‘slop’ is a social judgement",
         "url": "https://doi.org/10.1038/s41562-026-02639-6"
       },
-      "last_checked_at": "2026-11-28T16:44:50.732773+00:00"
+      "last_checked_at": "2026-11-29T14:00:13.538679+00:00"
     },
     "doi:10.1038/s41562-026-02644-9": {
       "first_seen_at": "2026-11-26T16:51:00.526607+00:00",
@@ -35341,7 +35438,7 @@
         "title": "Exposure matters more than persuasiveness for digital mass persuasion",
         "url": "https://doi.org/10.1038/s41562-026-02644-9"
       },
-      "last_checked_at": "2026-11-28T16:44:50.732773+00:00"
+      "last_checked_at": "2026-11-29T14:00:13.538679+00:00"
     },
     "doi:10.1038/s41562-026-02646-7": {
       "first_seen_at": "2026-11-26T16:51:00.526607+00:00",
@@ -35362,7 +35459,7 @@
         "title": "Deepfakes pollute digital space and need upstream safeguards",
         "url": "https://doi.org/10.1038/s41562-026-02646-7"
       },
-      "last_checked_at": "2026-11-28T16:44:50.732773+00:00"
+      "last_checked_at": "2026-11-29T14:00:13.538679+00:00"
     },
     "doi:10.1086/736804": {
       "first_seen_at": "2026-10-01T13:08:20.983834+00:00",
@@ -35391,7 +35488,7 @@
         "title": "Special Interest Trade-Offs: Campaign Finance Reforms and Religious Influence in Politics in Brazil",
         "url": "https://doi.org/10.1086/736804"
       },
-      "last_checked_at": "2026-11-28T16:44:50.732773+00:00"
+      "last_checked_at": "2026-11-29T14:00:13.538679+00:00"
     },
     "doi:10.1086/743911": {
       "first_seen_at": "2026-08-31T18:00:06.600986+00:00",
@@ -35411,7 +35508,7 @@
         "title": "Politicians and Daughters: A Large-Sample Preregistered Multiverse Test",
         "url": "https://doi.org/10.1086/743911"
       },
-      "last_checked_at": "2026-11-28T16:44:50.732773+00:00"
+      "last_checked_at": "2026-11-29T14:00:13.538679+00:00"
     },
     "doi:10.1086/743912": {
       "first_seen_at": "2026-08-31T18:00:06.600986+00:00",
@@ -35428,7 +35525,7 @@
         "title": "On Republican Domination: Weibo as History and Concept",
         "url": "https://doi.org/10.1086/743912"
       },
-      "last_checked_at": "2026-11-28T16:44:50.732773+00:00"
+      "last_checked_at": "2026-11-29T14:00:13.538679+00:00"
     },
     "doi:10.1086/744063": {
       "first_seen_at": "2026-09-15T11:41:33.512995+00:00",
@@ -35445,7 +35542,7 @@
         "title": "The Politics of Criminalized Places: Aggressive Policing and Political Mobilization",
         "url": "https://doi.org/10.1086/744063"
       },
-      "last_checked_at": "2026-11-28T16:44:50.732773+00:00"
+      "last_checked_at": "2026-11-29T14:00:13.538679+00:00"
     },
     "doi:10.1086/744064": {
       "first_seen_at": "2026-09-15T11:41:33.512995+00:00",
@@ -35463,7 +35560,7 @@
         "title": "What's in a name? Name recognition, place-based identities, and candidate success",
         "url": "https://doi.org/10.1086/744064"
       },
-      "last_checked_at": "2026-11-28T16:44:50.732773+00:00"
+      "last_checked_at": "2026-11-29T14:00:13.538679+00:00"
     },
     "doi:10.1086/744128": {
       "first_seen_at": "2026-09-30T12:30:45.555578+00:00",
@@ -35480,7 +35577,7 @@
         "title": "Exclusionary Backlash to Job Loss: Evidence from Germany",
         "url": "https://doi.org/10.1086/744128"
       },
-      "last_checked_at": "2026-11-28T16:44:50.732773+00:00"
+      "last_checked_at": "2026-11-29T14:00:13.538679+00:00"
     },
     "doi:10.1086/744218": {
       "first_seen_at": "2026-09-30T12:30:45.555578+00:00",
@@ -35499,7 +35596,7 @@
         "title": "Consequential histories: A field experiment at the US Holocaust Memorial Museum",
         "url": "https://doi.org/10.1086/744218"
       },
-      "last_checked_at": "2026-11-28T16:44:50.732773+00:00"
+      "last_checked_at": "2026-11-29T14:00:13.538679+00:00"
     },
     "doi:10.1086/744219": {
       "first_seen_at": "2026-09-30T12:30:45.555578+00:00",
@@ -35517,7 +35614,7 @@
         "title": "The Evolution of Collective Action: Evidence from Mexico",
         "url": "https://doi.org/10.1086/744219"
       },
-      "last_checked_at": "2026-11-28T16:44:50.732773+00:00"
+      "last_checked_at": "2026-11-29T14:00:13.538679+00:00"
     },
     "doi:10.1086/744221": {
       "first_seen_at": "2026-09-30T12:30:45.555578+00:00",
@@ -35536,7 +35633,7 @@
         "title": "Surveil Thy Neighbor: Priming Policy Preferences and Support for State Surveillance",
         "url": "https://doi.org/10.1086/744221"
       },
-      "last_checked_at": "2026-11-28T16:44:50.732773+00:00"
+      "last_checked_at": "2026-11-29T14:00:13.538679+00:00"
     },
     "doi:10.1086/744412": {
       "first_seen_at": "2026-10-14T11:47:57.221501+00:00",
@@ -35554,7 +35651,7 @@
         "title": "“Rights Talk” Can Inhibit Persuasion and Compromise",
         "url": "https://doi.org/10.1086/744412"
       },
-      "last_checked_at": "2026-11-28T16:44:50.732773+00:00"
+      "last_checked_at": "2026-11-29T14:00:13.538679+00:00"
     },
     "doi:10.1086/744414": {
       "first_seen_at": "2026-10-14T11:47:57.221501+00:00",
@@ -35571,7 +35668,7 @@
         "title": "The Ground of Judgment",
         "url": "https://doi.org/10.1086/744414"
       },
-      "last_checked_at": "2026-11-28T16:44:50.732773+00:00"
+      "last_checked_at": "2026-11-29T14:00:13.538679+00:00"
     },
     "doi:10.1086/744415": {
       "first_seen_at": "2026-10-14T11:47:57.221501+00:00",
@@ -35590,7 +35687,7 @@
         "title": "Diffuse Review, Diminished Accountability: Public Reactions to Judicial Checks on Executives",
         "url": "https://doi.org/10.1086/744415"
       },
-      "last_checked_at": "2026-11-28T16:44:50.732773+00:00"
+      "last_checked_at": "2026-11-29T14:00:13.538679+00:00"
     },
     "doi:10.1086/744573": {
       "first_seen_at": "2026-10-21T11:44:33.182624+00:00",
@@ -35608,7 +35705,7 @@
         "title": "The Distinctive Nature of Non-Partisanship: How Independents Pursue and Prioritize Political Information",
         "url": "https://doi.org/10.1086/744573"
       },
-      "last_checked_at": "2026-11-28T16:44:50.732773+00:00"
+      "last_checked_at": "2026-11-29T14:00:13.538679+00:00"
     },
     "doi:10.1086/744871": {
       "first_seen_at": "2026-11-11T02:29:12.970223+00:00",
@@ -35625,7 +35722,7 @@
         "title": "Running in Context: Marginalization, Political Ambition, and Candidate Emergence",
         "url": "https://doi.org/10.1086/744871"
       },
-      "last_checked_at": "2026-11-28T16:44:50.732773+00:00"
+      "last_checked_at": "2026-11-29T14:00:13.538679+00:00"
     },
     "doi:10.1086/744929": {
       "first_seen_at": "2026-11-14T13:28:37.257982+00:00",
@@ -35672,7 +35769,7 @@
         "title": "Political Unfriending on Facebook: Evidence from over 180 Million Users",
         "url": "https://doi.org/10.1086/744929"
       },
-      "last_checked_at": "2026-11-28T16:44:50.732773+00:00"
+      "last_checked_at": "2026-11-29T14:00:13.538679+00:00"
     },
     "doi:10.1086/744971": {
       "first_seen_at": "2026-11-17T15:57:19.481357+00:00",
@@ -35691,7 +35788,7 @@
         "title": "Breaking the Legal Stalemate: How Membership Changes and Position Uncertainty Shift Attorney Strategies at the U.S. Supreme Court",
         "url": "https://doi.org/10.1086/744971"
       },
-      "last_checked_at": "2026-11-28T16:44:50.732773+00:00"
+      "last_checked_at": "2026-11-29T14:00:13.538679+00:00"
     },
     "doi:10.1093/poq/nfag065": {
       "first_seen_at": "2026-08-27T21:01:23.767507+00:00",
@@ -35712,7 +35809,7 @@
         "title": "Larry M. Bartels and Katherine J. Cramer. The Politics of Social Change: From the Sixties to the Present Through the Eyes of a Generation",
         "url": "https://doi.org/10.1093/poq/nfag065"
       },
-      "last_checked_at": "2026-11-28T16:44:50.732773+00:00"
+      "last_checked_at": "2026-11-29T14:00:13.538679+00:00"
     },
     "doi:10.1111/pops.70156": {
       "first_seen_at": "2026-10-01T13:08:20.983834+00:00",
@@ -35727,7 +35824,7 @@
         "title": "Issue Information",
         "url": "https://doi.org/10.1111/pops.70156"
       },
-      "last_checked_at": "2026-11-28T16:44:50.732773+00:00"
+      "last_checked_at": "2026-11-29T14:00:13.538679+00:00"
     },
     "doi:10.1111/psj.70163": {
       "first_seen_at": "2026-08-29T15:37:50.345702+00:00",
@@ -35742,7 +35839,7 @@
         "title": "Issue Information",
         "url": "https://doi.org/10.1111/psj.70163"
       },
-      "last_checked_at": "2026-11-28T16:44:50.732773+00:00"
+      "last_checked_at": "2026-11-29T14:00:13.538679+00:00"
     },
     "doi:10.1111/puar.70170": {
       "first_seen_at": "2026-08-12T11:57:06.455809+00:00",
@@ -35763,7 +35860,7 @@
         "title": "Public Administration in the 21st Century: A Global South Perspective, 2nd ed. By RumkiBasu, London: Routledge, 2025. 182 pp.",
         "url": "https://doi.org/10.1111/puar.70170"
       },
-      "last_checked_at": "2026-11-28T16:44:50.732773+00:00"
+      "last_checked_at": "2026-11-29T14:00:13.538679+00:00"
     },
     "doi:10.1111/puar.70182": {
       "first_seen_at": "2026-08-28T21:21:22.563180+00:00",
@@ -35778,7 +35875,7 @@
         "title": "American Society for Public Administration Code of Ethics",
         "url": "https://doi.org/10.1111/puar.70182"
       },
-      "last_checked_at": "2026-11-28T16:44:50.732773+00:00"
+      "last_checked_at": "2026-11-29T14:00:13.538679+00:00"
     },
     "doi:10.1111/puar.70183": {
       "first_seen_at": "2026-08-28T21:21:22.563180+00:00",
@@ -35793,7 +35890,7 @@
         "title": "Celebrating 86 Years",
         "url": "https://doi.org/10.1111/puar.70183"
       },
-      "last_checked_at": "2026-11-28T16:44:50.732773+00:00"
+      "last_checked_at": "2026-11-29T14:00:13.538679+00:00"
     }
   },
   "skipped": {
