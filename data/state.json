@@ -35002,6 +35002,130 @@
       ],
       "sent_at": "2026-11-29T14:08:17.164319+00:00",
       "status": "sent"
+    },
+    "2026-11-30-0e8939a5d608e7b2": {
+      "created_at": "2026-11-30T16:41:37.967640+00:00",
+      "idempotency_key": "pa-journal-digest-2026-11-30-0e8939a5d608e7b2",
+      "items": [
+        {
+          "abstract": "Abstract Government grants are essential revenue sources for U.S. nonprofits and key policy instruments for advancing public agendas. While prior research largely focuses on organizational outcomes of grant receipt, the application stage remains understudied due to limited access to administrative data. Understanding perceptions and behaviors at the application stage helps connect existing research on outcomes with the earlier stages of the grant process, enabling scholars and practitioners to design administrative systems that more effectively achieve intended outcomes. This study uses a survey experiment with U.S. health nonprofit employees (N = 512) and ordered logistic and logistic regression models to examine how nonprofits interpret burdens in the government grant application process. The experiment tests variation in willingness to apply and perceptions of grant rules across three sources of burden: grantor identity (government vs. foundation), reflecting pre-formed perceptions of unwritten burdens; application burden level, capturing written administrative demands; and mission misalignment, representing long-term burdens. Results indicate that high application burdens reduce willingness to apply and perceived rule reasonableness, while government grantor identity lowers willingness to apply, and effects of mission misalignment vary with organizations’ core services. These findings suggest that burden perceptions stem from both written and unwritten expectations in the application process, offering insights for designing more effective grant processes.",
+          "abstract_source": "Crossref",
+          "ai_related": false,
+          "author_affiliations": {
+            "Jill Nicholson-Crotty": [
+              "Paul O'Neill School of Public and Environmental Affairs, Indiana University Bloomington , Indiana,"
+            ],
+            "Jongmin(Min) Lee": [
+              "School of Public Affairs, Arizona State University , Arizona,"
+            ]
+          },
+          "authors": [
+            "Jongmin(Min) Lee",
+            "Jill Nicholson-Crotty"
+          ],
+          "constructs": [
+            "Administrative Burden",
+            "Mission Alignment"
+          ],
+          "doi": "10.1093/jopart/muag041",
+          "is_editorial": false,
+          "journal": "Journal of Public Administration Research and Theory",
+          "journal_short": "JPART",
+          "method": "실험",
+          "method_detail": "설문 실험",
+          "pa_related": true,
+          "publication_date": "2026-11-30",
+          "stable_id": "doi:10.1093/jopart/muag041",
+          "summary_basis": "abstract",
+          "summary_ko": "미국 보건 비영리기관 직원 512명을 대상으로 한 설문 실험에서 정부와 재단의 지원금 신청을 둘러싼 서면 행정 부담, 지원기관 정체성, 사명 불일치가 신청 의향과 규칙의 합리성 인식에 미치는 영향을 분석했다. 신청 부담이 높을수록 신청 의향과 규칙의 합리성 인식이 낮아졌고, 정부 지원기관이라는 정체성도 신청 의향을 낮췄으며, 사명 불일치의 효과는 조직의 핵심 서비스에 따라 달랐다.",
+          "title": "Written and Unwritten Burdens: Experimental Evidence on Nonprofit Perceptions of Government and Foundation Grant Applications",
+          "topic_area": "비영리",
+          "url": "https://doi.org/10.1093/jopart/muag041"
+        },
+        {
+          "abstract": "ABSTRACT Research on evaluations of government performance shows that citizens assess outcomes relative to reference points. We extend this literature by examining how informal and formal reference points influence media reactions to municipal financial performance. Our analysis is based on nearly 6000 news articles covering the finances of individual Swedish municipalities. Media reactions are captured using a GenAI‐generated sentiment score for each article, which we relate to municipal performance through fixed‐effects regressions. We provide evidence that media sentiment is more positive when outcomes exceed financial reference points, and that formal reference points (the approved budget and the balanced‐budget requirement) have estimated associations that are 1.4–4.5 times larger than those of informal ones (peer and historical comparisons). Nonparametric analyses show that the performance–sentiment relationship is nonlinear: sentiment is most responsive near the reference points, with the association weakening as performance moves farther away.",
+          "abstract_source": "Crossref",
+          "ai_related": false,
+          "author_affiliations": {
+            "Emmeli Runesson": [
+              "University of Gothenburg, School of Business, Economics and Law Gothenburg Sweden"
+            ],
+            "Pierre Donatella": [
+              "University of Gothenburg, School of Public Administration Gothenburg Sweden"
+            ]
+          },
+          "authors": [
+            "Pierre Donatella",
+            "Emmeli Runesson"
+          ],
+          "constructs": [
+            "Reference Points",
+            "Performance Feedback"
+          ],
+          "doi": "10.1111/puar.70242",
+          "is_editorial": false,
+          "journal": "Public Administration Review",
+          "journal_short": "PAR",
+          "method": "준실험",
+          "method_detail": "고정효과 회귀",
+          "pa_related": true,
+          "publication_date": "2026-11-29",
+          "stable_id": "doi:10.1111/puar.70242",
+          "summary_basis": "abstract",
+          "summary_ko": "스웨덴 지방자치단체 재정을 다룬 약 6,000건의 뉴스 기사에서 GenAI로 생성한 감성 점수를 산출하고, 고정효과 회귀분석으로 비공식·공식 준거점과 언론 반응의 관계를 분석했다. 재정 성과가 준거점을 넘을 때 감성이 더 긍정적이었으며, 승인예산과 균형예산 요건의 연관성이 동료·과거 비교보다 1.4~4.5배 컸고, 준거점 부근에서 관계가 가장 민감하게 나타났다.",
+          "title": "Media Reactions to Municipal Financial Performance: The Role of Informal and Formal Reference Points",
+          "topic_area": "공공관리·성과",
+          "url": "https://doi.org/10.1111/puar.70242"
+        },
+        {
+          "abstract": "Emergency management depends on a workforce capable of sustaining essential services under extreme conditions, yet limited research has examined how human resource management (HRM) supports this workforce during prolonged crises. Drawing on sustainable HRM theory, this study examines the experiences of frontline emergency management professionals (EMPs) during and after COVID-19. Based on 87 interviews conducted across 12 U.S. states between 2021 and 2024, the findings reveal severe workloads, burnout, work-life conflict, staffing shortages, and turnover across government agencies and universities. HRM practices prioritized immediate staffing and service continuity, while employee development, well-being, compensation, and long-term workforce planning received less attention when demands were greatest. These findings reveal a sustainability paradox in public HRM. Organizations may generate substantial public value during prolonged crises while simultaneously depleting the workforce responsible for producing it. The study extends sustainable HRM to public-sector crisis contexts and identifies HRM strategies for sustaining the emergency management workforce.",
+          "abstract_source": "Crossref",
+          "ai_related": false,
+          "author_affiliations": {
+            "Ayauly Daulet": [
+              "University of Illinois at Springfield, USA"
+            ],
+            "Barbara Crankson": [
+              "University of Illinois at Springfield, USA"
+            ],
+            "Jeongeun Kim": [
+              "University of Illinois at Springfield, USA"
+            ],
+            "Suyang Yu": [
+              "University of Illinois at Springfield, USA"
+            ],
+            "Wole Olamijulo": [
+              "University of Illinois at Springfield, USA"
+            ]
+          },
+          "authors": [
+            "Suyang Yu",
+            "Ayauly Daulet",
+            "Wole Olamijulo",
+            "Barbara Crankson",
+            "Jeongeun Kim"
+          ],
+          "constructs": [
+            "Sustainable HRM",
+            "workforce sustainability"
+          ],
+          "doi": "10.1177/0734371x261508359",
+          "is_editorial": false,
+          "journal": "Review of Public Personnel Administration",
+          "journal_short": "ROPPA",
+          "method": "질적연구",
+          "method_detail": "심층 인터뷰",
+          "pa_related": true,
+          "publication_date": "2026-11-30",
+          "stable_id": "doi:10.1177/0734371x261508359",
+          "summary_basis": "abstract",
+          "summary_ko": "COVID-19 전후 미국 12개 주의 정부기관과 대학에서 근무한 비상관리 전문가 87명을 2021~2024년 인터뷰해, 장기 위기에서 인적자원관리가 인력의 지속가능성을 어떻게 뒷받침했는지 검토했다. 즉각적인 인력 충원과 서비스 연속성은 우선시됐지만, 직원 개발·복지·보상·장기 인력계획은 소홀해져 과중한 업무, 소진, 일과 삶의 갈등, 인력 부족, 이직이 나타났으며, 조직이 공공가치를 창출하는 동시에 그 가치를 생산하는 인력을 고갈시키는 지속가능성의 역설이 확인됐다.",
+          "title": "Building a Sustainable Emergency Management Workforce in the United States: Human Resource Management in Public Agencies and Universities During the COVID-19 Response",
+          "topic_area": "조직·인사",
+          "url": "https://doi.org/10.1177/0734371x261508359"
+        }
+      ],
+      "status": "prepared"
     }
   },
   "pending": {
@@ -35024,7 +35148,7 @@
         "title": "Titans of Industrial Agriculture: How a Few Giant Corporations Came to Dominate the Farm Sector and Why It Matters",
         "url": "https://doi.org/10.1002/pam.70127"
       },
-      "last_checked_at": "2026-11-29T14:00:13.538679+00:00"
+      "last_checked_at": "2026-11-30T16:41:37.967640+00:00"
     },
     "doi:10.1002/pam.70138": {
       "first_seen_at": "2026-10-28T12:48:28.930203+00:00",
@@ -35039,7 +35163,7 @@
         "title": "Issue Information",
         "url": "https://doi.org/10.1002/pam.70138"
       },
-      "last_checked_at": "2026-11-29T14:00:13.538679+00:00"
+      "last_checked_at": "2026-11-30T16:41:37.967640+00:00"
     },
     "doi:10.1002/pam.70141": {
       "first_seen_at": "2026-10-27T12:06:36.550371+00:00",
@@ -35060,7 +35184,7 @@
         "title": "Democracy in Power: A History of Electrification in the United States",
         "url": "https://doi.org/10.1002/pam.70141"
       },
-      "last_checked_at": "2026-11-29T14:00:13.538679+00:00"
+      "last_checked_at": "2026-11-30T16:41:37.967640+00:00"
     },
     "doi:10.1002/pam.70142": {
       "first_seen_at": "2026-11-14T13:28:37.257982+00:00",
@@ -35075,7 +35199,7 @@
         "title": "Excellence in Refereeing Award Announcement",
         "url": "https://doi.org/10.1002/pam.70142"
       },
-      "last_checked_at": "2026-11-29T14:00:13.538679+00:00"
+      "last_checked_at": "2026-11-30T16:41:37.967640+00:00"
     },
     "doi:10.1002/pam.70145": {
       "first_seen_at": "2026-11-27T16:37:06.391953+00:00",
@@ -35090,7 +35214,7 @@
         "title": "APPAM Announcements",
         "url": "https://doi.org/10.1002/pam.70145"
       },
-      "last_checked_at": "2026-11-29T14:00:13.538679+00:00"
+      "last_checked_at": "2026-11-30T16:41:37.967640+00:00"
     },
     "doi:10.1002/smj.70058": {
       "first_seen_at": "2026-11-11T02:29:12.970223+00:00",
@@ -35105,7 +35229,7 @@
         "title": "Issue Information",
         "url": "https://doi.org/10.1002/smj.70058"
       },
-      "last_checked_at": "2026-11-29T14:00:13.538679+00:00"
+      "last_checked_at": "2026-11-30T16:41:37.967640+00:00"
     },
     "doi:10.1002/smj.70059": {
       "first_seen_at": "2026-11-11T02:29:12.970223+00:00",
@@ -35120,7 +35244,7 @@
         "title": "Issue Information",
         "url": "https://doi.org/10.1002/smj.70059"
       },
-      "last_checked_at": "2026-11-29T14:00:13.538679+00:00"
+      "last_checked_at": "2026-11-30T16:41:37.967640+00:00"
     },
     "doi:10.1007/s11109-026-10212-0": {
       "first_seen_at": "2026-10-25T11:21:30.815109+00:00",
@@ -35145,7 +35269,7 @@
         "title": "Do Political Elites Evaluate Election Outcomes More Favourably than Citizens? Evidence from Parallel Surveys",
         "url": "https://doi.org/10.1007/s11109-026-10212-0"
       },
-      "last_checked_at": "2026-11-29T14:00:13.538679+00:00"
+      "last_checked_at": "2026-11-30T16:41:37.967640+00:00"
     },
     "doi:10.1007/s11109-026-10222-y": {
       "first_seen_at": "2026-11-20T15:24:54.225756+00:00",
@@ -35166,7 +35290,7 @@
         "title": "Punishment for Being Posh? Politicians’ Lifestyle Cues, Class Signals, and Voter Evaluations",
         "url": "https://doi.org/10.1007/s11109-026-10222-y"
       },
-      "last_checked_at": "2026-11-29T14:00:13.538679+00:00"
+      "last_checked_at": "2026-11-30T16:41:37.967640+00:00"
     },
     "doi:10.1016/j.giq.2026.102161": {
       "first_seen_at": "2026-09-01T15:27:42.583028+00:00",
@@ -35201,7 +35325,7 @@
         "title": "Building trust through messaging and new e-government services in Kenya",
         "url": "https://doi.org/10.1016/j.giq.2026.102161"
       },
-      "last_checked_at": "2026-11-29T14:00:13.538679+00:00"
+      "last_checked_at": "2026-11-30T16:41:37.967640+00:00"
     },
     "doi:10.1016/j.giq.2026.102172": {
       "first_seen_at": "2026-09-01T15:27:42.583028+00:00",
@@ -35222,7 +35346,7 @@
         "title": "Digital resilience in delivering public services. A conceptual model",
         "url": "https://doi.org/10.1016/j.giq.2026.102172"
       },
-      "last_checked_at": "2026-11-29T14:00:13.538679+00:00"
+      "last_checked_at": "2026-11-30T16:41:37.967640+00:00"
     },
     "doi:10.1037/apl0001426.supp": {
       "first_seen_at": "2026-11-11T02:29:12.970223+00:00",
@@ -35237,7 +35361,22 @@
         "title": "Supplemental Material for On Criterion Weighting to Reduce Adverse Impact",
         "url": "https://doi.org/10.1037/apl0001426.supp"
       },
-      "last_checked_at": "2026-11-29T14:00:13.538679+00:00"
+      "last_checked_at": "2026-11-30T16:41:37.967640+00:00"
+    },
+    "doi:10.1037/apl0001435.supp": {
+      "first_seen_at": "2026-11-30T16:41:37.967640+00:00",
+      "item": {
+        "author_affiliations": {},
+        "authors": [],
+        "doi": "10.1037/apl0001435.supp",
+        "journal": "Journal of Applied Psychology",
+        "journal_short": "JAP",
+        "publication_date": "2026-11-30",
+        "stable_id": "doi:10.1037/apl0001435.supp",
+        "title": "Supplemental Material for Blessing in Disguise: Membership Change and Human Capital Resource Utilization",
+        "url": "https://doi.org/10.1037/apl0001435.supp"
+      },
+      "last_checked_at": "2026-11-30T16:41:37.967640+00:00"
     },
     "doi:10.1037/apl0001437.supp": {
       "first_seen_at": "2026-11-23T18:01:44.296307+00:00",
@@ -35252,7 +35391,7 @@
         "title": "Supplemental Material for Revisiting the Assumption of a Self-Regulatory Loop: A Cross-Lagged Study of the Relationship Between Role Ambiguity and Feedback Seeking",
         "url": "https://doi.org/10.1037/apl0001437.supp"
       },
-      "last_checked_at": "2026-11-29T14:00:13.538679+00:00"
+      "last_checked_at": "2026-11-30T16:41:37.967640+00:00"
     },
     "doi:10.1037/apl0001442.supp": {
       "first_seen_at": "2026-11-11T02:29:12.970223+00:00",
@@ -35267,7 +35406,26 @@
         "title": "Supplemental Material for A Meta-Analysis of Three Decades of Construct Measurement Research on Situational Judgment Tests: Toward a Balance Between Construct Clarity and Predictive Power",
         "url": "https://doi.org/10.1037/apl0001442.supp"
       },
-      "last_checked_at": "2026-11-29T14:00:13.538679+00:00"
+      "last_checked_at": "2026-11-30T16:41:37.967640+00:00"
+    },
+    "doi:10.1037/apl0001446": {
+      "first_seen_at": "2026-11-30T16:41:37.967640+00:00",
+      "item": {
+        "author_affiliations": {},
+        "authors": [
+          "Liyan Xi",
+          "Filip Lievens",
+          "Qingxiong (Derek) Weng"
+        ],
+        "doi": "10.1037/apl0001446",
+        "journal": "Journal of Applied Psychology",
+        "journal_short": "JAP",
+        "publication_date": "2026-11-30",
+        "stable_id": "doi:10.1037/apl0001446",
+        "title": "Are situational judgment tests really less fakable? A meta-analysis.",
+        "url": "https://doi.org/10.1037/apl0001446"
+      },
+      "last_checked_at": "2026-11-30T16:41:37.967640+00:00"
     },
     "doi:10.1037/apl0001446.supp": {
       "first_seen_at": "2026-11-19T15:42:45.728772+00:00",
@@ -35282,7 +35440,37 @@
         "title": "Supplemental Material for Are Situational Judgment Tests Really Less Fakable? A Meta-Analysis",
         "url": "https://doi.org/10.1037/apl0001446.supp"
       },
-      "last_checked_at": "2026-11-29T14:00:13.538679+00:00"
+      "last_checked_at": "2026-11-30T16:41:37.967640+00:00"
+    },
+    "doi:10.1037/apl0001448.supp": {
+      "first_seen_at": "2026-11-30T16:41:37.967640+00:00",
+      "item": {
+        "author_affiliations": {},
+        "authors": [],
+        "doi": "10.1037/apl0001448.supp",
+        "journal": "Journal of Applied Psychology",
+        "journal_short": "JAP",
+        "publication_date": "2026-11-30",
+        "stable_id": "doi:10.1037/apl0001448.supp",
+        "title": "Supplemental Material for Continuous-Time Mega-Analyses of Short-Term Reciprocal Relationships Between Job Stressors and Affect",
+        "url": "https://doi.org/10.1037/apl0001448.supp"
+      },
+      "last_checked_at": "2026-11-30T16:41:37.967640+00:00"
+    },
+    "doi:10.1037/apl0001456.supp": {
+      "first_seen_at": "2026-11-30T16:41:37.967640+00:00",
+      "item": {
+        "author_affiliations": {},
+        "authors": [],
+        "doi": "10.1037/apl0001456.supp",
+        "journal": "Journal of Applied Psychology",
+        "journal_short": "JAP",
+        "publication_date": "2026-11-30",
+        "stable_id": "doi:10.1037/apl0001456.supp",
+        "title": "Supplemental Material for Exploring the Asymmetric Reciprocal Relationship Between Job Attitudes and Performance: A 50-Year Continuous Time Meta-Analysis of Panel Studies",
+        "url": "https://doi.org/10.1037/apl0001456.supp"
+      },
+      "last_checked_at": "2026-11-30T16:41:37.967640+00:00"
     },
     "doi:10.1037/pspa0000505.supp": {
       "first_seen_at": "2026-11-11T02:29:12.970223+00:00",
@@ -35297,7 +35485,7 @@
         "title": "Supplemental Material for A Systematic Investigation of Age–Gender Intersectional Stereotypes and Their Consequences",
         "url": "https://doi.org/10.1037/pspa0000505.supp"
       },
-      "last_checked_at": "2026-11-29T14:00:13.538679+00:00"
+      "last_checked_at": "2026-11-30T16:41:37.967640+00:00"
     },
     "doi:10.1037/pspi0000537.supp": {
       "first_seen_at": "2026-11-11T02:29:12.970223+00:00",
@@ -35312,7 +35500,7 @@
         "title": "Supplemental Material for Individual, Interpersonal, and Socioeconomic Predictors of Divorce: A 12-Year Prospective Study",
         "url": "https://doi.org/10.1037/pspi0000537.supp"
       },
-      "last_checked_at": "2026-11-29T14:00:13.538679+00:00"
+      "last_checked_at": "2026-11-30T16:41:37.967640+00:00"
     },
     "doi:10.1037/pspi0000538.supp": {
       "first_seen_at": "2026-11-11T02:29:12.970223+00:00",
@@ -35327,7 +35515,7 @@
         "title": "Supplemental Material for The More, the Better? Evidence of Parallel Growth in Intergroup Contact Quantity and Quality Over Time",
         "url": "https://doi.org/10.1037/pspi0000538.supp"
       },
-      "last_checked_at": "2026-11-29T14:00:13.538679+00:00"
+      "last_checked_at": "2026-11-30T16:41:37.967640+00:00"
     },
     "doi:10.1037/pspp0000620.supp": {
       "first_seen_at": "2026-11-11T02:29:12.970223+00:00",
@@ -35342,7 +35530,7 @@
         "title": "Supplemental Material for Navigating Divorce and Partner Bereavement: Personality and Trajectories of Change in Life Satisfaction and Mental Health",
         "url": "https://doi.org/10.1037/pspp0000620.supp"
       },
-      "last_checked_at": "2026-11-29T14:00:13.538679+00:00"
+      "last_checked_at": "2026-11-30T16:41:37.967640+00:00"
     },
     "doi:10.1037/pspp0000623.supp": {
       "first_seen_at": "2026-11-11T02:29:12.970223+00:00",
@@ -35357,7 +35545,7 @@
         "title": "Supplemental Material for Examining the Gender-Equality Paradox in Values Using a New Measure of Value-Based Gender Typicality",
         "url": "https://doi.org/10.1037/pspp0000623.supp"
       },
-      "last_checked_at": "2026-11-29T14:00:13.538679+00:00"
+      "last_checked_at": "2026-11-30T16:41:37.967640+00:00"
     },
     "doi:10.1037/pspp0000627.supp": {
       "first_seen_at": "2026-11-11T02:29:12.970223+00:00",
@@ -35372,7 +35560,7 @@
         "title": "Supplemental Material for The Structure and History of English Words That Describe People",
         "url": "https://doi.org/10.1037/pspp0000627.supp"
       },
-      "last_checked_at": "2026-11-29T14:00:13.538679+00:00"
+      "last_checked_at": "2026-11-30T16:41:37.967640+00:00"
     },
     "doi:10.1038/d41586-026-03578-y": {
       "first_seen_at": "2026-11-11T14:17:32.796666+00:00",
@@ -35389,7 +35577,7 @@
         "title": "The public trusts scientists with AI — more than it does anyone else",
         "url": "https://doi.org/10.1038/d41586-026-03578-y"
       },
-      "last_checked_at": "2026-11-29T14:00:13.538679+00:00"
+      "last_checked_at": "2026-11-30T16:41:37.967640+00:00"
     },
     "doi:10.1038/s41562-026-02639-6": {
       "first_seen_at": "2026-11-11T14:17:32.796666+00:00",
@@ -35442,7 +35630,7 @@
         "title": "AI ‘slop’ is a social judgement",
         "url": "https://doi.org/10.1038/s41562-026-02639-6"
       },
-      "last_checked_at": "2026-11-29T14:00:13.538679+00:00"
+      "last_checked_at": "2026-11-30T16:41:37.967640+00:00"
     },
     "doi:10.1038/s41562-026-02644-9": {
       "first_seen_at": "2026-11-26T16:51:00.526607+00:00",
@@ -35463,7 +35651,7 @@
         "title": "Exposure matters more than persuasiveness for digital mass persuasion",
         "url": "https://doi.org/10.1038/s41562-026-02644-9"
       },
-      "last_checked_at": "2026-11-29T14:00:13.538679+00:00"
+      "last_checked_at": "2026-11-30T16:41:37.967640+00:00"
     },
     "doi:10.1038/s41562-026-02646-7": {
       "first_seen_at": "2026-11-26T16:51:00.526607+00:00",
@@ -35484,7 +35672,66 @@
         "title": "Deepfakes pollute digital space and need upstream safeguards",
         "url": "https://doi.org/10.1038/s41562-026-02646-7"
       },
-      "last_checked_at": "2026-11-29T14:00:13.538679+00:00"
+      "last_checked_at": "2026-11-30T16:41:37.967640+00:00"
+    },
+    "doi:10.1080/10967494.2026.2744427": {
+      "first_seen_at": "2026-11-30T16:41:37.967640+00:00",
+      "item": {
+        "author_affiliations": {
+          "Canyu Gao": [
+            "Rutgers University-Newark"
+          ],
+          "Kaifeng Yang": [
+            "Rutgers University-Newark",
+            "Renmin University of China"
+          ]
+        },
+        "authors": [
+          "Canyu Gao",
+          "Kaifeng Yang"
+        ],
+        "doi": "10.1080/10967494.2026.2744427",
+        "journal": "International Public Management Journal",
+        "journal_short": "IPMJ",
+        "publication_date": "2026-11-30",
+        "stable_id": "doi:10.1080/10967494.2026.2744427",
+        "title": "Identity threat and affective commitment after reorganization: the moderating role of public service motivation among Chinese firefighters",
+        "url": "https://doi.org/10.1080/10967494.2026.2744427"
+      },
+      "last_checked_at": "2026-11-30T16:41:37.967640+00:00"
+    },
+    "doi:10.1080/10967494.2026.2760986": {
+      "first_seen_at": "2026-11-30T16:41:37.967640+00:00",
+      "item": {
+        "author_affiliations": {
+          "Christian Vandenberghe": [
+            "HEC Montréal"
+          ],
+          "Kathleen Bentein": [
+            "ESG-UQAM"
+          ],
+          "Marie-Ève Lapalme": [
+            "ESG-UQAM"
+          ],
+          "Sylvie Guerrero": [
+            "ESG-UQAM"
+          ]
+        },
+        "authors": [
+          "Marie-Ève Lapalme",
+          "Sylvie Guerrero",
+          "Kathleen Bentein",
+          "Christian Vandenberghe"
+        ],
+        "doi": "10.1080/10967494.2026.2760986",
+        "journal": "International Public Management Journal",
+        "journal_short": "IPMJ",
+        "publication_date": "2026-11-30",
+        "stable_id": "doi:10.1080/10967494.2026.2760986",
+        "title": "Reading red tape differently: how leader-employee (mis)alignment shapes mission valence",
+        "url": "https://doi.org/10.1080/10967494.2026.2760986"
+      },
+      "last_checked_at": "2026-11-30T16:41:37.967640+00:00"
     },
     "doi:10.1086/736804": {
       "first_seen_at": "2026-10-01T13:08:20.983834+00:00",
@@ -35513,7 +35760,7 @@
         "title": "Special Interest Trade-Offs: Campaign Finance Reforms and Religious Influence in Politics in Brazil",
         "url": "https://doi.org/10.1086/736804"
       },
-      "last_checked_at": "2026-11-29T14:00:13.538679+00:00"
+      "last_checked_at": "2026-11-30T16:41:37.967640+00:00"
     },
     "doi:10.1086/743911": {
       "first_seen_at": "2026-08-31T18:00:06.600986+00:00",
@@ -35533,7 +35780,7 @@
         "title": "Politicians and Daughters: A Large-Sample Preregistered Multiverse Test",
         "url": "https://doi.org/10.1086/743911"
       },
-      "last_checked_at": "2026-11-29T14:00:13.538679+00:00"
+      "last_checked_at": "2026-11-30T16:41:37.967640+00:00"
     },
     "doi:10.1086/743912": {
       "first_seen_at": "2026-08-31T18:00:06.600986+00:00",
@@ -35550,7 +35797,7 @@
         "title": "On Republican Domination: Weibo as History and Concept",
         "url": "https://doi.org/10.1086/743912"
       },
-      "last_checked_at": "2026-11-29T14:00:13.538679+00:00"
+      "last_checked_at": "2026-11-30T16:41:37.967640+00:00"
     },
     "doi:10.1086/744063": {
       "first_seen_at": "2026-09-15T11:41:33.512995+00:00",
@@ -35567,7 +35814,7 @@
         "title": "The Politics of Criminalized Places: Aggressive Policing and Political Mobilization",
         "url": "https://doi.org/10.1086/744063"
       },
-      "last_checked_at": "2026-11-29T14:00:13.538679+00:00"
+      "last_checked_at": "2026-11-30T16:41:37.967640+00:00"
     },
     "doi:10.1086/744064": {
       "first_seen_at": "2026-09-15T11:41:33.512995+00:00",
@@ -35585,7 +35832,7 @@
         "title": "What's in a name? Name recognition, place-based identities, and candidate success",
         "url": "https://doi.org/10.1086/744064"
       },
-      "last_checked_at": "2026-11-29T14:00:13.538679+00:00"
+      "last_checked_at": "2026-11-30T16:41:37.967640+00:00"
     },
     "doi:10.1086/744128": {
       "first_seen_at": "2026-09-30T12:30:45.555578+00:00",
@@ -35602,7 +35849,7 @@
         "title": "Exclusionary Backlash to Job Loss: Evidence from Germany",
         "url": "https://doi.org/10.1086/744128"
       },
-      "last_checked_at": "2026-11-29T14:00:13.538679+00:00"
+      "last_checked_at": "2026-11-30T16:41:37.967640+00:00"
     },
     "doi:10.1086/744218": {
       "first_seen_at": "2026-09-30T12:30:45.555578+00:00",
@@ -35621,7 +35868,7 @@
         "title": "Consequential histories: A field experiment at the US Holocaust Memorial Museum",
         "url": "https://doi.org/10.1086/744218"
       },
-      "last_checked_at": "2026-11-29T14:00:13.538679+00:00"
+      "last_checked_at": "2026-11-30T16:41:37.967640+00:00"
     },
     "doi:10.1086/744219": {
       "first_seen_at": "2026-09-30T12:30:45.555578+00:00",
@@ -35639,7 +35886,7 @@
         "title": "The Evolution of Collective Action: Evidence from Mexico",
         "url": "https://doi.org/10.1086/744219"
       },
-      "last_checked_at": "2026-11-29T14:00:13.538679+00:00"
+      "last_checked_at": "2026-11-30T16:41:37.967640+00:00"
     },
     "doi:10.1086/744221": {
       "first_seen_at": "2026-09-30T12:30:45.555578+00:00",
@@ -35658,7 +35905,7 @@
         "title": "Surveil Thy Neighbor: Priming Policy Preferences and Support for State Surveillance",
         "url": "https://doi.org/10.1086/744221"
       },
-      "last_checked_at": "2026-11-29T14:00:13.538679+00:00"
+      "last_checked_at": "2026-11-30T16:41:37.967640+00:00"
     },
     "doi:10.1086/744412": {
       "first_seen_at": "2026-10-14T11:47:57.221501+00:00",
@@ -35676,7 +35923,7 @@
         "title": "“Rights Talk” Can Inhibit Persuasion and Compromise",
         "url": "https://doi.org/10.1086/744412"
       },
-      "last_checked_at": "2026-11-29T14:00:13.538679+00:00"
+      "last_checked_at": "2026-11-30T16:41:37.967640+00:00"
     },
     "doi:10.1086/744414": {
       "first_seen_at": "2026-10-14T11:47:57.221501+00:00",
@@ -35693,7 +35940,7 @@
         "title": "The Ground of Judgment",
         "url": "https://doi.org/10.1086/744414"
       },
-      "last_checked_at": "2026-11-29T14:00:13.538679+00:00"
+      "last_checked_at": "2026-11-30T16:41:37.967640+00:00"
     },
     "doi:10.1086/744415": {
       "first_seen_at": "2026-10-14T11:47:57.221501+00:00",
@@ -35712,7 +35959,7 @@
         "title": "Diffuse Review, Diminished Accountability: Public Reactions to Judicial Checks on Executives",
         "url": "https://doi.org/10.1086/744415"
       },
-      "last_checked_at": "2026-11-29T14:00:13.538679+00:00"
+      "last_checked_at": "2026-11-30T16:41:37.967640+00:00"
     },
     "doi:10.1086/744573": {
       "first_seen_at": "2026-10-21T11:44:33.182624+00:00",
@@ -35730,7 +35977,7 @@
         "title": "The Distinctive Nature of Non-Partisanship: How Independents Pursue and Prioritize Political Information",
         "url": "https://doi.org/10.1086/744573"
       },
-      "last_checked_at": "2026-11-29T14:00:13.538679+00:00"
+      "last_checked_at": "2026-11-30T16:41:37.967640+00:00"
     },
     "doi:10.1086/744871": {
       "first_seen_at": "2026-11-11T02:29:12.970223+00:00",
@@ -35747,7 +35994,7 @@
         "title": "Running in Context: Marginalization, Political Ambition, and Candidate Emergence",
         "url": "https://doi.org/10.1086/744871"
       },
-      "last_checked_at": "2026-11-29T14:00:13.538679+00:00"
+      "last_checked_at": "2026-11-30T16:41:37.967640+00:00"
     },
     "doi:10.1086/744929": {
       "first_seen_at": "2026-11-14T13:28:37.257982+00:00",
@@ -35794,7 +36041,7 @@
         "title": "Political Unfriending on Facebook: Evidence from over 180 Million Users",
         "url": "https://doi.org/10.1086/744929"
       },
-      "last_checked_at": "2026-11-29T14:00:13.538679+00:00"
+      "last_checked_at": "2026-11-30T16:41:37.967640+00:00"
     },
     "doi:10.1086/744971": {
       "first_seen_at": "2026-11-17T15:57:19.481357+00:00",
@@ -35813,7 +36060,7 @@
         "title": "Breaking the Legal Stalemate: How Membership Changes and Position Uncertainty Shift Attorney Strategies at the U.S. Supreme Court",
         "url": "https://doi.org/10.1086/744971"
       },
-      "last_checked_at": "2026-11-29T14:00:13.538679+00:00"
+      "last_checked_at": "2026-11-30T16:41:37.967640+00:00"
     },
     "doi:10.1093/poq/nfag065": {
       "first_seen_at": "2026-08-27T21:01:23.767507+00:00",
@@ -35834,7 +36081,7 @@
         "title": "Larry M. Bartels and Katherine J. Cramer. The Politics of Social Change: From the Sixties to the Present Through the Eyes of a Generation",
         "url": "https://doi.org/10.1093/poq/nfag065"
       },
-      "last_checked_at": "2026-11-29T14:00:13.538679+00:00"
+      "last_checked_at": "2026-11-30T16:41:37.967640+00:00"
     },
     "doi:10.1111/pops.70156": {
       "first_seen_at": "2026-10-01T13:08:20.983834+00:00",
@@ -35849,7 +36096,7 @@
         "title": "Issue Information",
         "url": "https://doi.org/10.1111/pops.70156"
       },
-      "last_checked_at": "2026-11-29T14:00:13.538679+00:00"
+      "last_checked_at": "2026-11-30T16:41:37.967640+00:00"
     },
     "doi:10.1111/psj.70163": {
       "first_seen_at": "2026-08-29T15:37:50.345702+00:00",
@@ -35864,7 +36111,7 @@
         "title": "Issue Information",
         "url": "https://doi.org/10.1111/psj.70163"
       },
-      "last_checked_at": "2026-11-29T14:00:13.538679+00:00"
+      "last_checked_at": "2026-11-30T16:41:37.967640+00:00"
     },
     "doi:10.1111/puar.70170": {
       "first_seen_at": "2026-08-12T11:57:06.455809+00:00",
@@ -35885,7 +36132,7 @@
         "title": "Public Administration in the 21st Century: A Global South Perspective, 2nd ed. By RumkiBasu, London: Routledge, 2025. 182 pp.",
         "url": "https://doi.org/10.1111/puar.70170"
       },
-      "last_checked_at": "2026-11-29T14:00:13.538679+00:00"
+      "last_checked_at": "2026-11-30T16:41:37.967640+00:00"
     },
     "doi:10.1111/puar.70182": {
       "first_seen_at": "2026-08-28T21:21:22.563180+00:00",
@@ -35900,7 +36147,7 @@
         "title": "American Society for Public Administration Code of Ethics",
         "url": "https://doi.org/10.1111/puar.70182"
       },
-      "last_checked_at": "2026-11-29T14:00:13.538679+00:00"
+      "last_checked_at": "2026-11-30T16:41:37.967640+00:00"
     },
     "doi:10.1111/puar.70183": {
       "first_seen_at": "2026-08-28T21:21:22.563180+00:00",
@@ -35915,7 +36162,7 @@
         "title": "Celebrating 86 Years",
         "url": "https://doi.org/10.1111/puar.70183"
       },
-      "last_checked_at": "2026-11-29T14:00:13.538679+00:00"
+      "last_checked_at": "2026-11-30T16:41:37.967640+00:00"
     }
   },
   "skipped": {
