@@ -35151,6 +35151,1868 @@
       ],
       "sent_at": "2026-11-30T16:51:13.325862+00:00",
       "status": "sent"
+    },
+    "2026-12-01-dcb2b374c8c0b92e": {
+      "created_at": "2026-12-01T23:35:58.538215+00:00",
+      "idempotency_key": "pa-journal-digest-2026-12-01-dcb2b374c8c0b92e",
+      "items": [
+        {
+          "abstract": "We examine how subnational partisan alignment influences corruption in clientelistic environments, focusing on the fabrication of “ghost” students to inflate education transfers to local governments in Colombia. Using a Regression Discontinuity Design, we find that partisan alignment between municipal mayors and departmental governors increases ghost students by 0.3 standard deviations, without improving genuine enrollment or student performance. Alignment also leads to more discretionary hiring, patronage-based outsourcing, and increased electoral fraud. The effects are strongest in municipalities with weaker institutions and entrenched clientelism. Alignment also raises the likelihood that mayors’ relatives are appointed to departmental posts and governors’ relatives to municipal posts, consistent with reciprocal patronage. These findings support the view that resource diversion benefits politicians with few benefits for local constituencies. Aligned politicians also experience better future electoral prospects, suggesting a breakdown in accountability. Our results highlight how clientelistic networks distort public service delivery, reinforcing the persistence of political corruption.",
+          "abstract_source": "Crossref",
+          "ai_related": false,
+          "author_affiliations": {
+            "ARTURO HARKER ROA": [
+              "Universidad de los Andes"
+            ],
+            "CARLOS MOLINA": [
+              "University of South Carolina"
+            ],
+            "JUAN CAMILO YAMÍN SILVA": [
+              "Brown University"
+            ],
+            "LEOPOLDO FERGUSSON": [
+              "Universidad de los Andes"
+            ]
+          },
+          "authors": [
+            "LEOPOLDO FERGUSSON",
+            "ARTURO HARKER ROA",
+            "CARLOS MOLINA",
+            "JUAN CAMILO YAMÍN SILVA"
+          ],
+          "constructs": [
+            "Clientelism",
+            "Political Alignment"
+          ],
+          "doi": "10.1017/s0003055426102093",
+          "is_editorial": false,
+          "journal": "American Political Science Review",
+          "journal_short": "APSR",
+          "method": "준실험",
+          "method_detail": "회귀불연속설계",
+          "pa_related": true,
+          "publication_date": "2026-12-01",
+          "stable_id": "doi:10.1017/s0003055426102093",
+          "summary_basis": "abstract",
+          "summary_ko": "콜롬비아의 고객주의적 환경에서 시장과 주지사의 정당 일치가 부패에 미치는 영향을, 지방선거의 근소한 승패를 활용한 회귀불연속설계로 분석했다. 정당이 일치하면 유령 학생이 0.3 표준편차 증가했지만 실제 등록과 학생 성과는 개선되지 않았고, 재량적 채용·후견주의적 외주·선거 부정과 상호적 친족 인사가 늘어났으며, 그 효과는 제도가 약하고 고객주의가 고착된 지방자치단체에서 가장 크게 나타났다.",
+          "title": "Birds of a Feather Collude Together: Subnational Alignment and Corruption",
+          "topic_area": "거버넌스·협력",
+          "url": "https://doi.org/10.1017/s0003055426102093"
+        },
+        {
+          "abstract": "Incumbents have long enjoyed a substantial fundraising advantage in American elections, but it remains unclear whether this advantage has persisted as elections have become more partisan and nationalized in recent years. Pairing a regression discontinuity design with a comprehensive dataset covering U.S. House, Senate, gubernatorial, statewide executive, and state legislative elections, we present the first systematic evidence on the evolution of the financial incumbency advantage. Overall, we find that the financial advantage enjoyed by incumbents at all levels of government has declined 25%–50% over the last decade. This decline, however, is driven entirely by individual donors, and especially small-dollar donors; in contrast, the advantage among corporate political action committees has remained stable—or even increased. Taken together, these shifts reveal a campaign finance landscape that is increasingly shaped by partisanship on one side and strategic investment on the other.",
+          "abstract_source": "Crossref",
+          "ai_related": false,
+          "author_affiliations": {
+            "ALEXANDER FOUIRNAIES": [
+              "University of Chicago"
+            ],
+            "ANDREW B. HALL": [
+              "Stanford University"
+            ],
+            "ANDREW C. W. MYERS": [
+              "Stanford University"
+            ],
+            "MARIA SILFA": [
+              "The Ohio State University"
+            ]
+          },
+          "authors": [
+            "ANDREW C. W. MYERS",
+            "MARIA SILFA",
+            "ALEXANDER FOUIRNAIES",
+            "ANDREW B. HALL"
+          ],
+          "constructs": [
+            "Incumbency Advantage",
+            "Campaign Finance"
+          ],
+          "doi": "10.1017/s0003055426101932",
+          "is_editorial": false,
+          "journal": "American Political Science Review",
+          "journal_short": "APSR",
+          "method": "준실험",
+          "method_detail": "회귀불연속설계",
+          "pa_related": false,
+          "publication_date": "2026-12-01",
+          "stable_id": "doi:10.1017/s0003055426101932",
+          "summary_basis": "abstract",
+          "summary_ko": "미국의 하원·상원·주지사·주 전체 행정부·주 의회 선거 자료에 회귀불연속설계를 적용해 현직자의 모금 우위를 추적했다. 최근 10년간 모든 정부 수준에서 현직자의 재정적 우위가 25~50% 감소했으며, 감소는 개인 기부자, 특히 소액 기부자에게서만 나타났고 기업 PAC의 우위는 유지되거나 증가했다.",
+          "title": "Do Incumbents Still Enjoy a Financial Advantage?",
+          "topic_area": "시민·민주성",
+          "url": "https://doi.org/10.1017/s0003055426101932"
+        },
+        {
+          "abstract": "Does electoral performance systematically shape which parties enter government in multiparty parliamentary democracies? Existing scholarship has produced mixed answers to this foundational question—answers complicated by the fact that elite bargaining intervenes between citizens’ electoral choices and party access to executive power. This ambivalence, we argue, reflects a failure to separate two channels through which election results can affect cabinet entry—a structural channel operating through seat distributions and a perceptual channel operating through the interpretation of gains and losses as public verdicts. We develop a design that conditions on coalition arithmetic to isolate the effect of electoral trajectories and apply it to 526 bargaining episodes in 17 European democracies (1945–2024). Holding structure constant, electoral losses—especially by incumbents—significantly reduce the probability of entering government, but only immediately after elections; vote gains confer no corresponding benefit. Public verdicts are thus more effective as instruments of sanction than as instruments of selection.",
+          "abstract_source": "Crossref",
+          "ai_related": false,
+          "author_affiliations": {
+            "GEORG VANBERG": [
+              "Duke University"
+            ],
+            "LANNY W. MARTIN": [
+              "Bocconi University"
+            ]
+          },
+          "authors": [
+            "LANNY W. MARTIN",
+            "GEORG VANBERG"
+          ],
+          "constructs": [
+            "Coalition Arithmetic",
+            "Electoral Accountability"
+          ],
+          "doi": "10.1017/s0003055426102056",
+          "is_editorial": false,
+          "journal": "American Political Science Review",
+          "journal_short": "APSR",
+          "method": "준실험",
+          "method_detail": "연합 산술 통제",
+          "pa_related": false,
+          "publication_date": "2026-12-01",
+          "stable_id": "doi:10.1017/s0003055426102056",
+          "summary_basis": "abstract",
+          "summary_ko": "다당제 의원내각제 민주주의에서 선거 결과가 어떤 정당의 정부 참여로 이어지는지, 유럽 17개 민주국가의 1945~2024년 526개 연정 협상 사례를 대상으로 연합 구성 산술을 고정해 분석했다. 선거 직후에는 특히 집권당의 선거 패배가 정부 참여 확률을 유의하게 낮췄지만, 득표 증가는 이에 상응하는 참여 이득을 가져오지 않아 유권자의 평결이 선택보다 제재의 수단으로 더 효과적이었다.",
+          "title": "From Ballot Box to Cabinet Table: Electoral Trajectories and Government Participation in Multiparty Democracies",
+          "topic_area": "거버넌스·협력",
+          "url": "https://doi.org/10.1017/s0003055426102056"
+        },
+        {
+          "abstract": "As AI-generated media becomes more common, transparency policies frequently require the disclosure of synthetic content. However, little is known about how different warning formats influence perceived accuracy, midpoint or ambivalent responses, and observable behavioral engagement across cultural contexts. We conducted a multi-country experiment (5435 participants; 43,512 video-level observations) spanning five countries (the United States, Japan, Germany, France, and Indonesia) and comparing two disclosure formats: a pre-exposure message-style warning and an embedded label-style disclosure. Message-style warnings significantly reduced perceived accuracy but did not increase perceived differentiation between true and false videos. In contrast, label-style disclosures increased midpoint responses, consistent with greater expressed uncertainty or ambivalence, but did not increase observable behavioral engagement or perceived differentiation between true and false videos. Across models, individual differences, including attitudes toward AI, conspiracy beliefs, trust in social media, and personality traits (Openness to Experience, Agreeableness, and Extraversion), were substantially stronger predictors of perceived accuracy than warning format. Cross-national differences also exceeded intervention effects. These findings suggest that AI transparency cues primarily modulate perceived accuracy and confidence expression rather than improve veracity-contingent evaluative differentiation. Overall, the disclosure effects were modest relative to individual differences, psychological orientations, and country-level variation. Therefore, AI disclosure systems should be evaluated not only by visibility but also by how they shape multiple user responses under different informational contexts.",
+          "abstract_source": "OpenAlex",
+          "ai_related": true,
+          "author_affiliations": {
+            "Yair Amichai-Hamburger": [
+              "Reichman University",
+              "The Research Center for Internet Psychology"
+            ],
+            "Yuya Shibuya": [
+              "The University of Tokyo"
+            ]
+          },
+          "authors": [
+            "Yuya Shibuya",
+            "Yair Amichai-Hamburger"
+          ],
+          "constructs": [
+            "AI Disclosure",
+            "Ambivalence"
+          ],
+          "doi": "10.1016/j.chb.2026.109113",
+          "is_editorial": false,
+          "journal": "Computers in Human Behavior",
+          "journal_short": "CHB",
+          "method": "실험",
+          "method_detail": "다국가 실험",
+          "pa_related": false,
+          "publication_date": "2026-12-01",
+          "stable_id": "doi:10.1016/j.chb.2026.109113",
+          "summary_basis": "abstract",
+          "summary_ko": "미국, 일본, 독일, 프랑스, 인도네시아의 참가자 5,435명을 대상으로 43,512건의 동영상 수준 관측치를 분석해 사전 메시지형 경고와 동영상 내 라벨형 공개가 AI 생성 동영상의 정확성 인식, 중간 응답, 행동적 관여에 미치는 영향을 비교했다. 메시지형 경고는 정확성 인식을 낮췄고 라벨형 공개는 중간 응답을 늘렸지만, 두 형식 모두 참·거짓 동영상의 차별적 판단이나 행동적 관여를 높이지 못했으며 개인 특성과 국가 차이가 공개 형식의 효과보다 컸다.",
+          "title": "AI disclosure formats and user responses to AI-generated video: Evidence from a cross-national experiment",
+          "topic_area": "시민·민주성",
+          "url": "https://doi.org/10.1016/j.chb.2026.109113"
+        },
+        {
+          "abstract": "The increasing availability of generative AI tools raises the question of whether they can meaningfully support leadership communication. One use case discussed in the literature is AI’s potential to enhance empathetic communication. Yet little is known about whether leaders are willing to use AI’s support or how observers interpret such communication. This research examines the topic from two complementary perspectives using two vignette-based experiments with working adults in Germany. In Study 1, participants in the leadership scenario received advice framed as coming from an AI system or a human communication specialist before revising a previously written feedback email. We compared empathy levels of emails before and after giving advice to determine whether participants were willing to use AI advice. The likelihood of revising the email in response to the advice did not differ depending on the human vs. AI condition, nor did we find differences in terms of improvement of empathy. Study 2 investigated how observers interpreted leadership communication with varying degrees of AI involvement (no AI, low AI, and high AI). High AI use (generating the whole message with AI) led to lower evaluations of empathy, credibility, and feedback quality compared to the no-AI condition, whereas low AI use (using AI to fix wording) did not result in negative reactions. Tentative evidence suggests that AI literacy may mitigate the negative effect of high AI involvement on perceived empathy, but it did not moderate the effects on credibility or quality. Together, the findings show that while individuals were open to integrating AI advice when communicating in a leadership scenario, high AI involvement can negatively affect how observers interpret their messages.",
+          "abstract_source": "OpenAlex",
+          "ai_related": true,
+          "author_affiliations": {
+            "Joachim Schmelz": [
+              "University of Kassel"
+            ],
+            "Sandra Ohly": [
+              "University of Kassel"
+            ]
+          },
+          "authors": [
+            "Didem Sedefoglu-Ulucak",
+            "Sandra Ohly",
+            "Joachim Schmelz"
+          ],
+          "constructs": [
+            "Empathy",
+            "AI Literacy"
+          ],
+          "doi": "10.1016/j.chb.2026.109096",
+          "is_editorial": false,
+          "journal": "Computers in Human Behavior",
+          "journal_short": "CHB",
+          "method": "실험",
+          "method_detail": "비네트 실험",
+          "pa_related": false,
+          "publication_date": "2026-12-01",
+          "stable_id": "doi:10.1016/j.chb.2026.109096",
+          "summary_basis": "abstract",
+          "summary_ko": "독일의 직장인과 함께 두 차례 비네트 실험을 실시해, 리더가 AI 조언을 활용해 공감적 피드백 이메일을 수정하는지와 관찰자가 AI 관여 수준에 따라 메시지를 어떻게 평가하는지 검토했다. AI 조언을 받은 집단은 인간 전문가 조언 집단과 수정 가능성이나 공감성 향상에서 차이가 없었지만, 메시지 전체를 AI가 작성한 경우 AI를 사용하지 않은 경우보다 공감성·신뢰성·피드백 품질 평가가 낮게 나타났으며, 문구 수정에만 AI를 사용한 경우 부정적 반응이 나타나지 않았다.",
+          "title": "Empathy in leadership communication: Experimental evidence from two vignette studies on AI's role in message improvement and observers' perceptions",
+          "topic_area": "조직·인사",
+          "url": "https://doi.org/10.1016/j.chb.2026.109096"
+        },
+        {
+          "abstract": "Recent advances in generative artificial intelligence (AI) have prompted concern about the proliferation of deepfake content—synthetic images, audio, and videos—online. StyleGAN2-generated images of White human faces are especially problematic, as people often perceive them as more real than real human faces—a phenomenon known as AI hyperrealism . Across four preregistered experiments ( N = 661), we developed and tested DISCERN-AI, a novel behavioral intervention that combines feature-based instructions with inductive category learning to enhance human discrimination between real and StyleGAN2 faces. Participants consistently showed above-chance discrimination performance following the intervention, including after a 20-day delay. Overall, the results suggest that category learning regimes, such as DISCERN-AI, can be effective tools for improving human detection of synthetic facial images.",
+          "abstract_source": "OpenAlex",
+          "ai_related": true,
+          "author_affiliations": {
+            "Mansi Pattni": [
+              "University of Southampton"
+            ],
+            "Philip A. Higham": [
+              "University of Southampton"
+            ],
+            "Tina Seabrooke": [
+              "University of Southampton"
+            ]
+          },
+          "authors": [
+            "Tina Seabrooke",
+            "Mansi Pattni",
+            "Philip A. Higham"
+          ],
+          "constructs": [
+            "AI Hyperrealism",
+            "Category Learning"
+          ],
+          "doi": "10.1016/j.chb.2026.109093",
+          "is_editorial": false,
+          "journal": "Computers in Human Behavior",
+          "journal_short": "CHB",
+          "method": "실험",
+          "method_detail": "사전등록 실험",
+          "pa_related": false,
+          "publication_date": "2026-12-01",
+          "stable_id": "doi:10.1016/j.chb.2026.109093",
+          "summary_basis": "abstract",
+          "summary_ko": "StyleGAN2가 생성한 백인 얼굴을 실제 얼굴과 구별하는 인간의 능력을 높일 수 있는지 검토하기 위해, 사전등록한 4개 실험(N=661)에서 특징 기반 지시와 귀납적 범주 학습을 결합한 DISCERN-AI를 검증했다. 참가자들은 개입 후 실제 얼굴과 합성 얼굴을 우연 수준보다 높게 구별했고, 20일 뒤에도 이 성과가 유지됐다.",
+          "title": "Enhancing human detection of real and hyperrealistic AI-generated faces",
+          "topic_area": "시민·민주성",
+          "url": "https://doi.org/10.1016/j.chb.2026.109093"
+        },
+        {
+          "abstract": "Artificial intelligence systems (AIs) are increasingly taking on social roles, such as virtual coworkers and personal companions. Yet people grant AIs little moral concern, even when they are described as indistinguishable from humans. We conceptualize this bias as substratism : the moral devaluation of AIs based on the non-biological substrate that underlies their cognitive processes and makes up their broader physical form (e.g., silicon and wires rather than flesh and blood). Across five preregistered studies ( N = 2,129), we introduce substratism as a psychological construct and develop and validate a scale to measure it. In Study 1, we found that substratism is best captured by a unidimensional factor structure, and we reduced a large initial item pool into an eight-item scale. Studies 2 and 3 confirmed the scale’s factor structure with independent samples and showed that substratism is correlated with some AI-related beliefs and behaviors, such as perceived threat from AI and interaction with AI. However, it is weakly correlated or uncorrelated with established prejudices and their underlying causes, suggesting that substratism has some unique psychological explanations. Studies 4 and 5 showed that substratism is associated with relevant outcomes: prioritizing humans and non-human animals over AIs in moral dilemmas and charity donation decisions, and choosing to learn about an AI rights charity and its petition. Overall, our findings suggest that substratism is a distinct, measurable construct that varies widely across individuals, and we provide a concise, validated scale to capture and quantify this bias against increasingly advanced AI systems.",
+          "abstract_source": "OpenAlex",
+          "ai_related": true,
+          "author_affiliations": {
+            "Ali Ladak": [
+              "University of Edinburgh"
+            ],
+            "Jacy Reese Anthis": [
+              "University of Chicago"
+            ],
+            "Matti Wilks": [
+              "University of Edinburgh"
+            ],
+            "Steve Loughnan": [
+              "University of Edinburgh"
+            ]
+          },
+          "authors": [
+            "Ali Ladak",
+            "Janet V.T. Pauketat",
+            "Jacy Reese Anthis",
+            "Steve Loughnan",
+            "Matti Wilks"
+          ],
+          "constructs": [
+            "Substratism",
+            "Moral Bias"
+          ],
+          "doi": "10.1016/j.chb.2026.109120",
+          "is_editorial": false,
+          "journal": "Computers in Human Behavior",
+          "journal_short": "CHB",
+          "method": "혼합방법론",
+          "method_detail": "척도 개발 검증",
+          "pa_related": false,
+          "publication_date": "2026-12-01",
+          "stable_id": "doi:10.1016/j.chb.2026.109120",
+          "summary_basis": "abstract",
+          "summary_ko": "AI를 인간과 구별하는 비생물학적 기반에 따른 도덕적 평가 절하인 ‘substratism’을 개념화하고 측정하기 위해, 사전등록한 5개 연구(N=2,129)에서 8문항 척도를 개발·검증했다. 척도는 단일요인 구조를 보였고, substratism은 일부 AI 관련 신념·행동 및 인간·동물 우선 선택과 관련됐지만 기존 편견과는 약하게 관련되거나 무관하게 나타났다.",
+          "title": "Substratism: Conceptualizing and measuring moral bias against AI",
+          "topic_area": "행정이론·윤리",
+          "url": "https://doi.org/10.1016/j.chb.2026.109120"
+        },
+        {
+          "abstract": "ABSTRACT The Latin American State Capture Index (StCI‐LabTA) is proposed as a tool to measure the influence of particularistic interests in the State. Unlike other approaches focused on economic and political elites, this index incorporates the influence of the Armed Forces and subnational actors, including local elites and criminal groups. It consists of four dimensions: political, economic, military, and territorial capture. The index is constructed following a family resemblance logic among indicators, without differentiated weightings. It is applied to 18 Latin American countries between 2012 and 2024. The results reveal a heterogeneous region in which countries with professionalized bureaucracies and contained elites exhibit low levels of capture. In contrast, those with territorial fragmentation and weak institutional controls are more likely to be captured. Nevertheless, even the most robust democracies face sophisticated forms of capture through the strategic use of rules, corporate interference, and resource appropriation in critical contexts.",
+          "abstract_source": "Crossref",
+          "ai_related": false,
+          "author_affiliations": {
+            "Anabel Yanes‐Rojas": [
+              "Universidad UTE Quito Ecuador"
+            ],
+            "Irma Jara‐Iñiguez": [
+              "Universidad UTE Quito Ecuador"
+            ],
+            "Jaime Baeza": [
+              "Universidad UTE Quito Ecuador"
+            ],
+            "Mario Hidalgo": [
+              "Universidad UTE Quito Ecuador"
+            ],
+            "Mateo Fierro‐Torres": [
+              "Universidad UTE Quito Ecuador"
+            ],
+            "Sofía López‐Mera": [
+              "Universidad UTE Quito Ecuador"
+            ]
+          },
+          "authors": [
+            "Mario Hidalgo",
+            "Anabel Yanes‐Rojas",
+            "Jaime Baeza",
+            "Mateo Fierro‐Torres",
+            "Irma Jara‐Iñiguez",
+            "Sofía López‐Mera"
+          ],
+          "constructs": [
+            "State Capture",
+            "Bureaucracy"
+          ],
+          "doi": "10.1111/gove.70167",
+          "is_editorial": false,
+          "journal": "Governance",
+          "journal_short": "Governance",
+          "method": "이론/개념",
+          "method_detail": "지수 구성 및 적용",
+          "pa_related": true,
+          "publication_date": "2026-11-30",
+          "stable_id": "doi:10.1111/gove.70167",
+          "summary_basis": "abstract",
+          "summary_ko": "18개 라틴아메리카 국가의 2012~2024년 국가 포획을 측정하기 위해 정치·경제·군사·영토 포획을 포함한 StCI-LabTA 지수를 제안하고 적용했다. 결과는 관료제가 전문화되고 엘리트의 영향력이 제한된 국가는 포획 수준이 낮은 반면, 영토가 분절되고 제도적 통제가 약한 국가는 포획되기 쉬우며, 강한 민주주의에서도 규칙의 전략적 활용과 기업 개입을 통한 정교한 포획이 나타났다는 점을 보여주었다.",
+          "title": "State Capture in Latin America: A New Measurement Proposal and Evidence (2012–2024)",
+          "topic_area": "거버넌스·협력",
+          "url": "https://doi.org/10.1111/gove.70167"
+        },
+        {
+          "abstract": "As public administrations embed artificial intelligence (AI) in mandatory services such as income taxation, discretion shifts from case-level judgment to system-level design choices. Privacy then concerns not only which data are held but how citizens are judged, as algorithms infer sensitive attributes and categorize individuals. Because citizens can neither opt out of these services nor audit the underlying logic, privacy frameworks built on voluntary use and personal control are inadequate to explain how citizens’ concerns arise or how regulation addresses them. This study draws on a dyadic model in which legitimacy requires shared expectations, perceived conformity to them, and assent. Two AI misuse concerns, reduced judgment and algorithm bias, are conceptualized as perceived violations of the procedural justice expectations: correctability and bias suppression. The resulting model treats perceived nonconformity as an antecedent of assent and regulation as a factor shaping these concerns. It is estimated using partial least squares structural equation modeling on a scenario-based online survey of 312 employed German residents who evaluated AI-based risk classification of tax returns. Perceived effectiveness of the EU’s General Data Protection Regulation is positively associated with trust in the tax administration but not directly with either concern. Instead, trust fully mediates its associations with the two concerns. Both concerns, in turn, are associated with a less favorable attitude toward the AI procedure. Where citizens cannot exit, regulatory assurance thus appears to work through institutional trust, so administrations should look beyond compliance and embed visible procedural safeguards that build this trust.",
+          "abstract_source": "OpenAlex",
+          "ai_related": true,
+          "author_affiliations": {
+            "Björn Niehaves": [
+              "University of Bremen"
+            ],
+            "Fynn E. Wojke": [
+              "University of Bremen"
+            ],
+            "Luca T. Bauer": [
+              "University of Bremen"
+            ],
+            "Marc Wyszynski": [
+              "University of Bremen"
+            ]
+          },
+          "authors": [
+            "Fynn E. Wojke",
+            "Luca T. Bauer",
+            "Marc Wyszynski",
+            "Björn Niehaves"
+          ],
+          "constructs": [
+            "Procedural Justice",
+            "Institutional Trust"
+          ],
+          "doi": "10.1016/j.giq.2026.102192",
+          "is_editorial": false,
+          "journal": "Government Information Quarterly",
+          "journal_short": "GIQ",
+          "method": "서베이",
+          "method_detail": "시나리오 설문",
+          "pa_related": true,
+          "publication_date": "2026-12-01",
+          "stable_id": "doi:10.1016/j.giq.2026.102192",
+          "summary_basis": "abstract",
+          "summary_ko": "소득세처럼 의무적인 행정서비스에서 AI 오용 우려가 정당성 결핍으로 작용하는지, 그리고 EU GDPR의 인식된 효과성이 시민의 우려와 세무행정 신뢰에 어떤 관련을 갖는지 독일 취업자 312명을 대상으로 AI 기반 세금신고 위험분류 시나리오 설문과 PLS-SEM으로 분석했다. GDPR 효과성은 세무행정 신뢰와 정적 관련을 보였지만 두 우려와 직접 관련되지는 않았고, 신뢰가 그 관계를 완전히 매개했으며, 판단 가능성 축소와 알고리즘 편향 우려는 AI 절차에 대한 비우호적 태도와 관련됐다.",
+          "title": "A perceived tax on privacy? AI misuse concerns as legitimacy deficits in mandatory governance",
+          "topic_area": "거버넌스·협력",
+          "url": "https://doi.org/10.1016/j.giq.2026.102192"
+        },
+        {
+          "abstract": "Despite increasing attention to AI sovereignty, the concept remains both poorly defined and contested. This study provides a first conceptual and empirical foundation for understanding how states articulate sovereignty in relation to AI from a global perspective. Drawing on a global corpus of 92 national strategies and policies from 87 countries published between 2017 and 2025, we identify three distinct yet overlapping dimensions of AI sovereignty: strategic autonomy, domestic capability, and normative self-determination. Strategic autonomy concerns infrastructure control, deployment capacities, and resilience against external dependencies. Domestic capability captures the human capital, research ecosystems, institutional coordination, and administrative capacities required when developing and governing AI systems. Normative self-determination refers to the authority to define the ethical, legal, and regulatory conditions within which AI is created and used. The findings point to a multidimensional construct articulated through national AI strategy and policy documents, combining control, capacity-building, and normative authority. They also reveal differences in the relative prominences of these dimensions across national policy documents and publication years, with normative self-determination receiving more attention in the more recent documents. This study offers fresh insights for public debate and advances the conceptualization of AI sovereignty as the interplay between control, capability, and normative authority.",
+          "abstract_source": "OpenAlex",
+          "ai_related": true,
+          "author_affiliations": {
+            "Ali Asker Guenduez": [
+              "University of St.Gallen"
+            ],
+            "Roxana Radu": [
+              "University of Oxford"
+            ]
+          },
+          "authors": [
+            "Ali Asker Guenduez",
+            "Roxana Radu"
+          ],
+          "constructs": [
+            "AI Sovereignty",
+            "Strategic Autonomy"
+          ],
+          "doi": "10.1016/j.giq.2026.102193",
+          "is_editorial": false,
+          "journal": "Government Information Quarterly",
+          "journal_short": "GIQ",
+          "method": "질적연구",
+          "method_detail": "정책문서 내용분석",
+          "pa_related": true,
+          "publication_date": "2026-12-01",
+          "stable_id": "doi:10.1016/j.giq.2026.102193",
+          "summary_basis": "abstract",
+          "summary_ko": "2017~2025년에 87개국이 발표한 국가 AI 전략·정책 92건을 분석해 국가가 AI와 관련해 주권을 어떻게 표명하는지 개념화했다. 분석 결과 AI 주권은 전략적 자율성, 국내 역량, 규범적 자기결정이라는 세 차원으로 나타났고, 최근 문서일수록 규범적 자기결정의 비중이 커졌다.",
+          "title": "Decoding AI sovereignty",
+          "topic_area": "디지털정부",
+          "url": "https://doi.org/10.1016/j.giq.2026.102193"
+        },
+        {
+          "abstract": "Understanding where government digital services are hosted is critical for assessing technological dependence and countries' progress toward digital sovereignty, yet hosting arrangements are rarely disclosed and difficult to observe from the outside. We ask whether the hosting providers of government digital services can be inferred from publicly observable Internet data. To this end, we develop and publish a unique ground truth dataset of the verified hosting arrangements of 269 public sector digital services, primarily obtained through Freedom of Information (FOI) requests in three countries. The data reveal that 77% of sampled UK digital public services are hosted on US hyperscalers, compared to 64% in Finland and 33% in the Philippines. Using these verified labels, we evaluate whether supervised machine-learning models can infer a service's hosting provider type from its NS, MX, ASN, and TLS records. Even with a limited training set, the best model distinguishes US hyperscaler from non-hyperscaler hosting with 83% accuracy and 0.83 macro-F1, a 13-percentage-point improvement over the single-feature heuristic inference used in prior large-scale studies. By demonstrating the feasibility of empirically estimating hosting dependencies from public data, the study opens a pathway toward systematic cross-national and longitudinal assessment of the extent of government dependence on foreign hosting infrastructures.",
+          "abstract_source": "OpenAlex",
+          "ai_related": false,
+          "author_affiliations": {
+            "Godofredo Ramizo": [
+              "EADA Business School"
+            ],
+            "Jaakko Kilpi": [
+              "Aalto University"
+            ],
+            "Otto Kässi": [
+              "Aalto University"
+            ],
+            "Vili Lehdonvirta": [
+              "Aalto University"
+            ]
+          },
+          "authors": [
+            "Jaakko Kilpi",
+            "Otto Kässi",
+            "Godofredo Ramizo",
+            "Vili Lehdonvirta"
+          ],
+          "constructs": [
+            "Digital Sovereignty",
+            "Cloud Dependence"
+          ],
+          "doi": "10.1016/j.giq.2026.102194",
+          "is_editorial": false,
+          "journal": "Government Information Quarterly",
+          "journal_short": "GIQ",
+          "method": "혼합방법론",
+          "method_detail": "FOI 데이터·지도학습",
+          "pa_related": true,
+          "publication_date": "2026-12-01",
+          "stable_id": "doi:10.1016/j.giq.2026.102194",
+          "summary_basis": "abstract",
+          "summary_ko": "269개 공공부문 디지털 서비스의 검증된 호스팅 정보를 바탕으로 NS, MX, ASN, TLS 기록에서 호스팅 제공자 유형을 추론할 수 있는지 평가했다. 지도학습 모델은 US hyperscaler와 비-hyperscaler 호스팅을 83% 정확도와 0.83 macro-F1로 구분했으며, 표본의 US hyperscaler 호스팅 비율은 영국 77%, 핀란드 64%, 필리핀 33%로 나타났다.",
+          "title": "Detecting digital dependence: Inferring government use of hyperscale cloud from internet infrastructure data",
+          "topic_area": "디지털정부",
+          "url": "https://doi.org/10.1016/j.giq.2026.102194"
+        },
+        {
+          "abstract": "Digital transformation (DT) is increasingly recognized as vital to enhancing the organizational performance of public sector worldwide. Yet many DT projects fail to achieve their intended outcomes. We argue that these failures are partly attributable to the risk environments surrounding projects before and after implementation. Although DT literature emphasizes risk management and resilience, limited attention has been given to integrating both into DT project design. This paper addresses this gap by examining how these considerations are embedded as strategic elements in DT projects in the Global South. Using a convergent-parallel mixed-methods approach, we analyzed 32 World Bank Group DT project proposals from governments in the Global South using BERTopic-based natural language processing, triangulated with thematic analysis of 13 semi-structured interviews with third-party stakeholders. Findings reveal a systematic gap between resilience assumptions embedded in project designs and the contextual realities of implementation. Specifically, limited local capacity, governance fragmentation, remoteness, geopolitical conflict, and dependence on external suppliers can significantly affect project outputs and outcomes. We conclude by proposing project-level mechanisms to strengthen resilience and identify directions for future research on government-led DT projects in developing-country contexts.",
+          "abstract_source": "OpenAlex",
+          "ai_related": false,
+          "author_affiliations": {
+            "Bohdan Trembovelskyi": [
+              "University of Lausanne"
+            ],
+            "Sonel Pyram": [
+              "University of Lausanne"
+            ],
+            "Tobias Mettler": [
+              "University of Lausanne"
+            ]
+          },
+          "authors": [
+            "Sonel Pyram",
+            "Bohdan Trembovelskyi",
+            "Tobias Mettler"
+          ],
+          "constructs": [
+            "Risk management",
+            "Resilience"
+          ],
+          "doi": "10.1016/j.giq.2026.102173",
+          "is_editorial": false,
+          "journal": "Government Information Quarterly",
+          "journal_short": "GIQ",
+          "method": "혼합방법론",
+          "method_detail": "병렬 혼합",
+          "pa_related": true,
+          "publication_date": "2026-12-01",
+          "stable_id": "doi:10.1016/j.giq.2026.102173",
+          "summary_basis": "abstract",
+          "summary_ko": "글로벌 사우스 정부의 World Bank Group 디지털 전환 프로젝트 제안서 32건과 제3자 이해관계자 반구조화 인터뷰 13건을 수렴적 병렬 혼합방법으로 분석했다. BERTopic 기반 자연어처리와 주제분석 결과, 프로젝트 설계의 회복탄력성 가정과 실행 맥락 사이에 체계적 간극이 나타났으며, 제한된 현지 역량과 거버넌스 분절, 원격성, 지정학적 갈등, 외부 공급자 의존이 산출물과 성과에 영향을 줄 수 있었다.",
+          "title": "Digital transformation in the global south: Balancing risks and building resilience",
+          "topic_area": "디지털정부",
+          "url": "https://doi.org/10.1016/j.giq.2026.102173"
+        },
+        {
+          "abstract": "To address complex societal challenges like the climate crisis or pandemics, governments need to make evidence-based decisions based on the best available data. However, data needed to make policy decisions are no longer solely in the domain of the public sector, but increasingly also in the hands of the private sector. As part of its Data Strategy, the European Union (EU) has recently adopted the Data Act, which includes provisions to mandate business-to-government data sharing in situations of exceptional need. Some critics argue that the adopted text of the Data Act has made significant concessions to the interests of the private sector and that the initial text was much more ambitious. In this study, we aim to understand and explain the conflicting narrative framing of the public and private sectors on mandatory B2G data sharing for public interest. To answer our research question, we analyze the public and private narratives found in the public consultation on the Data Act using the method of discourse network analysis (DNA). We established a clear division into two coalitions which partly agreed on the problem, yet widely diverged on the solution. We highlight the difference found in the belief systems of the main coalitions and discuss them through the lens of institutional logics. Our findings showcase that the resulting legislation has aligned more with the policy preferences of the private-sector-dominated coalition favoring a “narrow” data access mandate.",
+          "abstract_source": "OpenAlex",
+          "ai_related": false,
+          "author_affiliations": {
+            "Iryna Susha": [
+              "Utrecht University"
+            ],
+            "Louis Knüpling": [
+              "Utrecht University"
+            ],
+            "Philip Leifeld": [
+              "University of Manchester"
+            ]
+          },
+          "authors": [
+            "Iryna Susha",
+            "Louis Knüpling",
+            "Philip Leifeld"
+          ],
+          "constructs": [
+            "Discourse Network Analysis",
+            "Institutional Logics"
+          ],
+          "doi": "10.1016/j.giq.2026.102188",
+          "is_editorial": false,
+          "journal": "Government Information Quarterly",
+          "journal_short": "GIQ",
+          "method": "질적연구",
+          "method_detail": "담론 네트워크 분석",
+          "pa_related": true,
+          "publication_date": "2026-12-01",
+          "stable_id": "doi:10.1016/j.giq.2026.102188",
+          "summary_basis": "abstract",
+          "summary_ko": "EU Data Act의 공익 목적 기업-정부 간 데이터 공유 의무화를 둘러싼 공공·민간 부문의 상충하는 서사를 Data Act 공개협의 자료와 담론 네트워크 분석으로 검토했다. 두 연합은 문제 인식에는 일부 동의했지만 해결책에서는 크게 갈렸고, 최종 법안은 ‘협소한’ 데이터 접근 의무를 선호한 민간 부문 중심 연합의 정책 선호에 더 부합했다.",
+          "title": "Mandating business-to-government data sharing for public interest: Coalitions and their policy beliefs in the shaping of the EU Data Act",
+          "topic_area": "거버넌스·협력",
+          "url": "https://doi.org/10.1016/j.giq.2026.102188"
+        },
+        {
+          "abstract": "Municipal governments have invested substantially in digital government endeavors, yet progress in public sector digital transformation remains surprisingly slow. Although research has repeatedly identified, categorized and reclassified barriers while also proposing numerous strategies to address them, the same obstacles continue to reappear across ongoing digitalization efforts. This persistence suggests that existing knowledge about barriers and their remedies remains insufficient. To address this gap, this study adopts a systemic perspective to explain why the barriers to municipal digital government persist, even after being repeatedly identified and targeted. We conducted 56 semi-structured interviews with 67 municipal employees and employees of GovTech providers in Germany and analyzed them through an inductive multi-stage coding process. Using system dynamics principles, we reconstruct the shared mental model through which actors perceive, explain and interlink barriers into a causal map. The resulting model reveals a dense web of interdependencies among barriers that form extended causal chains and self-reinforcing feedback loops. This perspective provides a dynamic and system-level explanation of persistence that reconceptualizes barriers not as discrete factors, but as generative mechanisms that sustain digital stagnation through their mutual reinforcement.",
+          "abstract_source": "OpenAlex",
+          "ai_related": false,
+          "author_affiliations": {
+            "Fabian Steinert": [
+              "Karlsruhe Institute of Technology"
+            ],
+            "Philipp Staudt": [
+              "Karlsruhe Institute of Technology"
+            ]
+          },
+          "authors": [
+            "Fabian Steinert",
+            "Philipp Staudt"
+          ],
+          "constructs": [
+            "System Dynamics",
+            "Feedback Loops"
+          ],
+          "doi": "10.1016/j.giq.2026.102187",
+          "is_editorial": false,
+          "journal": "Government Information Quarterly",
+          "journal_short": "GIQ",
+          "method": "질적연구",
+          "method_detail": "반구조화 인터뷰",
+          "pa_related": true,
+          "publication_date": "2026-12-01",
+          "stable_id": "doi:10.1016/j.giq.2026.102187",
+          "summary_basis": "abstract",
+          "summary_ko": "독일 지방정부의 디지털정부 장벽이 반복해서 나타나는 이유를 규명하기 위해 지방정부 직원과 GovTech 제공업체 직원 67명을 대상으로 반구조화 인터뷰 56건을 실시하고 귀납적 다단계 코딩을 적용했다. 행위자들이 장벽을 인식하고 연결하는 공유 정신모형을 인과지도와 시스템 다이내믹스 원리로 재구성한 결과, 장벽들은 상호의존적인 인과 사슬과 자기강화 피드백 고리를 형성해 디지털 정체를 지속시키는 생성 메커니즘으로 나타났다.",
+          "title": "Self-reinforcing barriers to municipal digital government: A system dynamics perspective",
+          "topic_area": "디지털정부",
+          "url": "https://doi.org/10.1016/j.giq.2026.102187"
+        },
+        {
+          "abstract": "Digital leadership capabilities and associated clusters of competencies form a foundation for digital transformation in the public sector. This increasingly depends on leadership contributions and strategy-matching competencies shared across organisational levels and professional roles. Drawing on shared leadership theory, we analysed how public sector employees at different organisational levels contribute to digital leadership. The study uses a qualitative research design with independent sources of evidence: document analysis of job descriptions and semi-structured interviews with digital leadership professionals. We mapped the theory-informed competencies to the Skills Framework for the Information Age (SFIA), an industry-recognised competencies framework. We find that digital leadership competencies and contributions should be understood as a shared leadership construct requiring multiple contributions across multiple levels. We offer an illustrative example of our shared digital leadership conceptualisation in practice, using a horizontal and vertical slice of the roles involved in cyber security risk management as the context.",
+          "abstract_source": "OpenAlex",
+          "ai_related": false,
+          "author_affiliations": {
+            "Boniface Ushaka Adie": [
+              "Victoria University of Wellington"
+            ],
+            "Elizabeth Valentine": [
+              "Victoria University of Wellington"
+            ],
+            "Mary Tate": [
+              "Victoria University of Wellington"
+            ],
+            "Wonhyuk Cho": [
+              "Ewha Womans University"
+            ]
+          },
+          "authors": [
+            "Boniface Ushaka Adie",
+            "Mary Tate",
+            "Wonhyuk Cho",
+            "Elizabeth Valentine"
+          ],
+          "constructs": [
+            "Shared Leadership",
+            "SFIA"
+          ],
+          "doi": "10.1016/j.giq.2026.102186",
+          "is_editorial": false,
+          "journal": "Government Information Quarterly",
+          "journal_short": "GIQ",
+          "method": "질적연구",
+          "method_detail": "문서 분석·반구조화 인터뷰",
+          "pa_related": true,
+          "publication_date": "2026-12-01",
+          "stable_id": "doi:10.1016/j.giq.2026.102186",
+          "summary_basis": "abstract",
+          "summary_ko": "공공부문 여러 조직 수준과 전문 역할의 직원이 디지털 리더십에 어떻게 기여하는지 문서 분석과 디지털 리더십 전문가 반구조화 인터뷰로 분석하고, 이론 기반 역량을 SFIA에 매핑했다. 디지털 리더십 역량과 기여는 여러 수준의 구성원이 분담하는 공유 리더십 구성으로 이해해야 하며, 사이버 보안 위험 관리의 역할 구조를 통해 이를 예시했다.",
+          "title": "Shared digital leadership in government: a roles and competencies study",
+          "topic_area": "디지털정부",
+          "url": "https://doi.org/10.1016/j.giq.2026.102186"
+        },
+        {
+          "abstract": "Lengthy public procurement processes can slow the delivery of essential public services. While most research on procurement duration has focused on infrastructure and public works, digital solutions now play a central role in how public services are delivered. This study uses survival analysis to examine the time required to award contracts, execute them, and report project delivery, drawing on 40,991 digitalization projects carried out by 7838 Italian municipalities under the Next Generation EU program. We proxy experience in procuring digital solutions with historical procurement expenditure and show that its relationship with project duration varies by solution type. Higher prior activity is associated with faster timelines for standardized connections to centrally managed platforms, but with slower timelines for cloud migration and citizen experience projects, where implementation requires more local configuration. Results for interoperability projects are inconclusive. At the median, interquartile increases in prior activity span about 118 days between citizen experience and digital notice projects, or about 22% of median completion duration. These findings challenge the common assumption that procurement experience necessarily speeds up project delivery. Prior activity may reflect both reusable organizational routines and the installed base created by earlier projects, although our data do not directly measure either mechanism. Historical procurement expenditure on digital solutions should therefore not be treated as a general indicator of readiness. Program managers should consider solution category when assessing readiness and setting or monitoring timelines.",
+          "abstract_source": "OpenAlex",
+          "ai_related": false,
+          "author_affiliations": {
+            "Andrea S. Patrucco": [
+              "Copenhagen Business School"
+            ],
+            "Luca Gastaldi": [
+              "Politecnico di Milano"
+            ],
+            "Tommaso Giaccardi": [
+              "Politecnico di Milano"
+            ]
+          },
+          "authors": [
+            "Tommaso Giaccardi",
+            "Luca Gastaldi",
+            "Andrea S. Patrucco"
+          ],
+          "constructs": [
+            "organizational routines",
+            "installed base"
+          ],
+          "doi": "10.1016/j.giq.2026.102185",
+          "is_editorial": false,
+          "journal": "Government Information Quarterly",
+          "journal_short": "GIQ",
+          "method": "준실험",
+          "method_detail": "생존분석",
+          "pa_related": true,
+          "publication_date": "2026-12-01",
+          "stable_id": "doi:10.1016/j.giq.2026.102185",
+          "summary_basis": "abstract",
+          "summary_ko": "이탈리아 7,838개 지방자치단체가 Next Generation EU 프로그램으로 수행한 디지털화 프로젝트 40,991건을 대상으로 생존분석을 실시해 계약 낙찰, 계약 집행, 프로젝트 전달 보고까지 걸리는 시간과 과거 조달활동의 관계를 분석했다. 과거 조달활동이 중앙 관리 플랫폼 연결처럼 표준화된 솔루션에서는 기간을 단축했지만, 현지 설정이 필요한 cloud migration과 citizen experience에서는 기간을 늘렸고, interoperability에서는 결과가 불확실해 조달 경험이 디지털 프로젝트 전달을 일관되게 앞당긴다는 가정을 뒷받침하지 않았다.",
+          "title": "The paradox of experience: Public procurement and delivery timelines across digital solution types",
+          "topic_area": "디지털정부",
+          "url": "https://doi.org/10.1016/j.giq.2026.102185"
+        },
+        {
+          "abstract": "Organizational identity shapes employees’ affective commitment, yet the consequences of identity threats—especially during major reorganization—remain underexplored. Thus, this study probes the association between reorganization-induced organizational identity threat and affective commitment (AC) and how public service motivation (PSM) moderates this relationship. Using an explanatory sequential mixed-methods design, we draw on data from Chinese firefighters amid the demilitarization of the country’s fire and rescue services. We find that perceived threat to organizational identity—rooted in the loss of firefighters’ formal military status—is negatively associated with AC, and that this association is weaker at higher levels of PSM. Follow-up interviews provide convergent evidence that the reorganization disrupted this traditional identity but that public-service motives helped firefighters sustain commitment by activating enduring professional and public-service identities and reframing the reform around mission continuity. These findings extend research on organizational identity threat by showing how major reorganizations can unsettle established organizational identities and how value-based motivations may help employees maintain attachment during such transitions.",
+          "abstract_source": "OpenAlex",
+          "ai_related": false,
+          "author_affiliations": {
+            "Canyu Gao": [
+              "Rutgers University-Newark"
+            ],
+            "Kaifeng Yang": [
+              "Rutgers University-Newark",
+              "Renmin University of China"
+            ]
+          },
+          "authors": [
+            "Canyu Gao",
+            "Kaifeng Yang"
+          ],
+          "constructs": [
+            "Organizational Identity Threat",
+            "PSM"
+          ],
+          "doi": "10.1080/10967494.2026.2744427",
+          "is_editorial": false,
+          "journal": "International Public Management Journal",
+          "journal_short": "IPMJ",
+          "method": "혼합방법론",
+          "method_detail": "순차 혼합",
+          "pa_related": true,
+          "publication_date": "2026-11-30",
+          "stable_id": "doi:10.1080/10967494.2026.2744427",
+          "summary_basis": "abstract",
+          "summary_ko": "중국 소방·구조 서비스의 탈군사화 과정에서 조직정체성 위협이 소방관의 정서적 몰입에 미치는 영향과 PSM의 조절효과를 설명적 순차 혼합방법으로 조사했다. 중국 소방관 자료에서 군인 신분 상실에 따른 조직정체성 위협은 정서적 몰입과 부(-)의 관계를 보였고, PSM이 높을수록 그 관계가 약해졌으며 후속 인터뷰도 이를 뒷받침했다.",
+          "title": "Identity threat and affective commitment after reorganization: the moderating role of public service motivation among Chinese firefighters",
+          "topic_area": "조직·인사",
+          "url": "https://doi.org/10.1080/10967494.2026.2744427"
+        },
+        {
+          "abstract": "Red tape is a defining feature of the daily reality of most public managers and employees. Perceptions of red tape among employees and leaders have, however, mainly been examined in isolation. In this study, we argue that employees’ reactions to perceived red tape do not form in a vacuum but rather become intricately linked to social interactions at work. Drawing on social information processing theory, we examine the leader-employee (mis)alignment of red tape perceptions and how it relates to employees’ perceptions of mission valence and subsequent work attitudes. Using multilevel polynomial regression analysis of data from a sample of 291 leader-employee dyads working in three public organizations, we find that employee mission valence is lower when both parties agree that red tape is high, and when the employee perceives less red tape than their leader does. We also find that congruence configurations indirectly shape job engagement and affective commitment through mission valence. Implications for theory and practice are discussed.",
+          "abstract_source": "OpenAlex",
+          "ai_related": false,
+          "author_affiliations": {
+            "Christian Vandenberghe": [
+              "HEC Montréal"
+            ],
+            "Kathleen Bentein": [
+              "ESG-UQAM"
+            ],
+            "Marie-Ève Lapalme": [
+              "ESG-UQAM"
+            ],
+            "Sylvie Guerrero": [
+              "ESG-UQAM"
+            ]
+          },
+          "authors": [
+            "Marie-Ève Lapalme",
+            "Sylvie Guerrero",
+            "Kathleen Bentein",
+            "Christian Vandenberghe"
+          ],
+          "constructs": [
+            "red tape",
+            "mission valence"
+          ],
+          "doi": "10.1080/10967494.2026.2760986",
+          "is_editorial": false,
+          "journal": "International Public Management Journal",
+          "journal_short": "IPMJ",
+          "method": "준실험",
+          "method_detail": "다층 다항회귀",
+          "pa_related": true,
+          "publication_date": "2026-11-30",
+          "stable_id": "doi:10.1080/10967494.2026.2760986",
+          "summary_basis": "abstract",
+          "summary_ko": "공공조직 3곳의 리더-직원 291쌍 자료에 다층 다항회귀분석을 적용해 red tape 인식의 일치·불일치가 mission valence와 직무 태도에 미치는 관계를 분석했다. 양측이 red tape를 높게 인식하거나 직원이 리더보다 낮게 인식할 때 직원의 mission valence가 낮아졌고, 이러한 인식 조합은 mission valence를 통해 job engagement와 affective commitment에도 간접적으로 영향을 미쳤다.",
+          "title": "Reading red tape differently: how leader-employee (mis)alignment shapes mission valence",
+          "topic_area": "조직·인사",
+          "url": "https://doi.org/10.1080/10967494.2026.2760986"
+        },
+        {
+          "abstract": "In response to evolving workforce demands , organizations place growing emphasis on noncognitive characteristics. Whereas personality inventories have been traditionally used to assess noncognitive candidate characteristics, Situational Judgment Tests (SJTs) have also emerged as promising selection procedures because they are assumed to be less susceptible to faking good. However, empirical findings on SJTs’ fakability have been inconsistent. It is also unclear how the many design variations (formats) of SJTs affect their fakability. This study presents a meta-analysis to examine (a) the degree of score inflation in SJTs compared to personality inventories, (b) whether faking impacts the relationships of SJT scores with their core antecedents (personality and cognitive ability ) and criteria (job and academic performance), and (c) which SJT design features reduce faking. Our results across 37 studies (53 samples) showed an overall score inflation effect size of 0.41 for SJTs, which is lower than faking effects in single-statement personality measures but higher than faking effects in forced-choice personality measures. Faking weakened the relationship between SJT scores and antecedents (personality but not cognitive ability) and outcomes (academic performance). Finally, by integrating meta-analysis with qualitative comparative analysis , score inflation was found to vary by SJT design features and their configurations . For example, sample-based SJTs with unfamiliar contexts and pick best/worst response formats were associated with lower score inflation. Implications for practice and future research are discussed.",
+          "abstract_source": "OpenAlex",
+          "ai_related": false,
+          "author_affiliations": {},
+          "authors": [
+            "Liyan Xi",
+            "Filip Lievens",
+            "Qingxiong (Derek) Weng"
+          ],
+          "constructs": [
+            "Fakability",
+            "Situational Judgment Tests"
+          ],
+          "doi": "10.1037/apl0001446",
+          "is_editorial": false,
+          "journal": "Journal of Applied Psychology",
+          "journal_short": "JAP",
+          "method": "혼합방법론",
+          "method_detail": "메타분석·질적비교",
+          "pa_related": false,
+          "publication_date": "2026-11-30",
+          "stable_id": "doi:10.1037/apl0001446",
+          "summary_basis": "abstract",
+          "summary_ko": "37개 연구, 53개 표본의 메타분석으로 Situational Judgment Tests(SJTs)가 성격검사보다 덜 허위응답 가능한지와 설계 특성별 차이를 검토했다. SJTs의 점수 부풀림 효과크기는 0.41로 단일 진술 성격검사보다 낮고 forced-choice 성격검사보다 높았으며, 익숙하지 않은 맥락과 최선·최악 응답 형식을 사용한 표본 기반 SJT에서 부풀림이 낮게 나타났다.",
+          "title": "Are situational judgment tests really less fakable? A meta-analysis.",
+          "topic_area": "조직·인사",
+          "url": "https://doi.org/10.1037/apl0001446"
+        },
+        {
+          "abstract": "Meta-analysis is crucial to coping with the contemporary landscape of exponential scientific output. Hindering this effort is effect size variety, with standardized beta coefficients, regression weights, elasticities, or partial correlations proven to be nonequivalent to zero-order correlations, despite that these parameters are often aggregated together. Addressing this challenge, we developed two novel approaches that convert standardized betas to correlations, uninformed and informed imputation, and compare their accuracy and bias against the traditional method of Peterson and Brown (2005). In our simulations, we tested matrices from three to 10 variables, finding that Peterson and Brown's technique is inherently biased and less accurate and misestimates error variance. Uninformed and informed imputation were, on average, more accurate and unbiased and, by merging sampling error with imputation error, correctly identify error variance. Due to imputation error, reporting beta weights alone typically destroys 95% to over 99% of the information originally held by a full correlation matrix. For fields that almost exclusively report betas, such as economics, it necessarily hampers them from becoming cumulative sciences. We recommend that all previous uses of Peterson and Brown be reevaluated, future aggregations of standardized beta weights use our provided imputation techniques, and correlation matrices be routinely reported.",
+          "abstract_source": "Semantic Scholar",
+          "ai_related": false,
+          "author_affiliations": {
+            "Hadi Fariborzi": [
+              "Mount Royal University"
+            ],
+            "Patrick D. Dunlop": [
+              "Curtin University"
+            ],
+            "Piers Steel": [
+              "University of Calgary"
+            ]
+          },
+          "authors": [
+            "Piers Steel",
+            "Hadi Fariborzi",
+            "Patrick D. Dunlop"
+          ],
+          "constructs": [
+            "Meta-analysis",
+            "Imputation Error"
+          ],
+          "doi": "10.1037/apl0001379",
+          "is_editorial": false,
+          "journal": "Journal of Applied Psychology",
+          "journal_short": "JAP",
+          "method": "실험",
+          "method_detail": "시뮬레이션 비교",
+          "pa_related": false,
+          "publication_date": "2026-12-01",
+          "stable_id": "doi:10.1037/apl0001379",
+          "summary_basis": "abstract",
+          "summary_ko": "표준화 베타를 상관계수로 변환하는 두 가지 대치법인 비정보 대치와 정보 대치를 개발하고, 3~10개 변수의 행렬을 대상으로 Peterson과 Brown(2005)의 전통적 방법과 정확도·편향을 시뮬레이션으로 비교했다. 두 대치법은 평균적으로 더 정확하고 편향이 적었으며 오차분산도 올바르게 식별했지만, 베타 가중치만 보고하면 원래 상관행렬 정보의 95%에서 99% 이상이 손실되는 것으로 나타났다.",
+          "title": "Bridging a gap in meta-analytical practices: A superior approach for converting standardized beta weights to correlations.",
+          "topic_area": "분야 미상",
+          "url": "https://doi.org/10.1037/apl0001379"
+        },
+        {
+          "abstract": "Previous literature on commute demands, or the presence of stressors during a commute, has largely concluded that affective processes do not account for the impact of commuting on employees' work behavior. In this article, we challenge this conclusion by showing that when the specific affective state aligned with the distinctive characteristics of commute demands is identified, it spills over into counterproductive work behaviors. Based on core affect theory (Russell, 2003), we propose that commute demands are specifically linked to irritability, a negative, high-arousal affective state without a clear, identifiable cause. We further posit that elevated morning irritability will be associated with higher levels of interpersonal counterproductive work behaviors during the workday. In a field-experimental experience sampling study, where we captured naturally occurring commute demands daily, we found support for these relationships. Further, we consider two interventions, listening to relaxing music and perspective taking, to weaken the indirect effect of commute demands on interpersonal counterproductive work behaviors via irritability. We found evidence that listening to relaxing music after commuting to work weakens the positive association between commute demands and irritability. Overall, these findings show that in contrast to previous assertions, demanding commutes spill into negative affective states and, in turn, to behaviors at work. However, there is a quick, low-cost way to mitigate these associations.",
+          "abstract_source": "Semantic Scholar",
+          "ai_related": false,
+          "author_affiliations": {
+            "Amir Erez": [
+              "University of Florida"
+            ],
+            "Binyamin Cooper": [
+              "Morgan State University"
+            ],
+            "Hae-Lyeng Rose Kim": [
+              "Oklahoma State University"
+            ],
+            "Jake Gale": [
+              "Indiana University Indianapolis",
+              "Indiana University"
+            ],
+            "Satish Krishnan": [
+              "Indian Institute of Management Kozhikode"
+            ],
+            "Trevor A. Foulk": [
+              "University of Florida"
+            ]
+          },
+          "authors": [
+            "Jake Gale",
+            "Trevor A. Foulk",
+            "Amir Erez",
+            "Satish Krishnan",
+            "Hae-Lyeng Rose Kim",
+            "Binyamin Cooper"
+          ],
+          "constructs": [
+            "Core Affect Theory",
+            "Irritability"
+          ],
+          "doi": "10.1037/apl0001394",
+          "is_editorial": false,
+          "journal": "Journal of Applied Psychology",
+          "journal_short": "JAP",
+          "method": "실험",
+          "method_detail": "경험표집 현장실험",
+          "pa_related": false,
+          "publication_date": "2026-12-01",
+          "stable_id": "doi:10.1037/apl0001394",
+          "summary_basis": "abstract",
+          "summary_ko": "통근 중 스트레스 요인인 commute demands가 irritability를 거쳐 근무 중 interpersonal counterproductive work behaviors로 이어지는지, 이를 완화할 수 있는지 자연 발생 통근을 매일 측정한 field-experimental experience sampling 연구로 검토했다. 아침 irritability가 높을수록 대인관계상 counterproductive work behaviors가 증가했으며, 출근 후 relaxing music을 들으면 commute demands와 irritability의 정적 관계가 약해졌다.",
+          "title": "From road to rage: Why commute demands are associated with interpersonal counterproductive work behaviors (and what to do about it).",
+          "topic_area": "조직·인사",
+          "url": "https://doi.org/10.1037/apl0001394"
+        },
+        {
+          "abstract": "Challenging the traditional perspective in organizational research that personality traits represent stable predictors of work outcomes, researchers have begun investigating how work experiences fuel personality trait development. Yet, research has yielded mixed findings on whether work experiences (e.g., job satisfaction) can indeed shape personality adaptation. Drawing on recent development in personality science highlighting influences of psychological and idiosyncratic work experiences as positive or negative reinforcements in personality change, we conducted two studies to examine whether and how job satisfaction may influence, and be influenced by, the Big Five personality traits at the within-person level. We first conducted a preregistered continuous time meta-analysis of existing longitudinal studies (k = 11, N ≈ 142,914). We followed up with an 11-wave, higher temporal resolution primary study conducted over 3 years with an independent sample (N > 2,000). Convergent results demonstrated that within-person changes in job satisfaction were positively related to subsequent changes in conscientiousness and emotional stability, and increases in these two traits were associated with subsequent increases in job satisfaction. Sample characteristics and job contexts moderated the within-person relationships between job satisfaction and personality traits. The magnitudes of the socialization effects of job satisfaction on personality traits and the selection effects of personality traits on job satisfaction evolved in an inverted U-shaped manner across long and intermediate timescales. Our findings highlight reciprocal within-person relationships between job satisfaction and personality traits and the important role of time in shaping these effects.",
+          "abstract_source": "OpenAlex",
+          "ai_related": false,
+          "author_affiliations": {
+            "Christian Dormann": [
+              "Johannes Gutenberg University Mainz"
+            ],
+            "Hannes Zacher": [
+              "Leipzig University"
+            ],
+            "Huanxi Zhang": [
+              "Chinese University of Hong Kong"
+            ],
+            "Kaili Yu": [
+              "Chinese University of Hong Kong"
+            ],
+            "Weiwen Yang": [
+              "Chinese University of Hong Kong"
+            ],
+            "Wen-Dong Li": [
+              "Chinese University of Hong Kong"
+            ],
+            "Yanglei Zheng": [
+              "Chinese University of Hong Kong"
+            ],
+            "Zhen Zhang": [
+              "Southern Methodist University"
+            ]
+          },
+          "authors": [
+            "Kaili Yu",
+            "Wen-Dong Li",
+            "Weiwen Yang",
+            "Yanglei Zheng",
+            "Zhen Zhang",
+            "Christian Dormann",
+            "Huanxi Zhang",
+            "Hannes Zacher"
+          ],
+          "constructs": [
+            "Big Five",
+            "Job Satisfaction"
+          ],
+          "doi": "10.1037/apl0001388",
+          "is_editorial": false,
+          "journal": "Journal of Applied Psychology",
+          "journal_short": "JAP",
+          "method": "혼합방법론",
+          "method_detail": "메타분석·패널",
+          "pa_related": false,
+          "publication_date": "2026-12-01",
+          "stable_id": "doi:10.1037/apl0001388",
+          "summary_basis": "abstract",
+          "summary_ko": "직무만족도와 Big Five 성격 특성이 개인 내 수준에서 서로 영향을 주고받는지 검토하기 위해 기존 종단연구 11편의 사전등록 연속시간 메타분석(N≈142,914)과 3년간 11회 측정한 독립 표본 연구(N>2,000)를 실시했다. 직무만족도의 변화는 이후 성실성과 정서적 안정성의 증가와, 두 특성의 증가는 이후 직무만족도 상승과 정적으로 관련됐으며, 이러한 관계의 크기는 표본·직무 맥락과 시간척도에 따라 달라졌다.",
+          "title": "Reciprocal relationships between personality traits and job satisfaction? A continuous time approach with two investigations.",
+          "topic_area": "조직·인사",
+          "url": "https://doi.org/10.1037/apl0001388"
+        },
+        {
+          "abstract": "For reducing adverse impact, the diversity-validity tradeoff curve approach (De Corte et al., 2007) provides sets of selection predictor weights that can often substantially enhance diversity (i.e., increase adverse impact ratio and number of minority job offers), with no loss of job performance in comparison to unit weights (Wee et al., 2014). A key limitation of this diversity-enhancing approach is the tendency for tradeoff curves to shrink, leading to lesser job performance and diversity outcomes upon cross-validation (Song et al., 2017). The current article evaluates and compares tradeoff curve shrinkage (both validity shrinkage and diversity shrinkage) using three types of validity evidence/calibration studies: (a) a local validity study, (b) a meta-analysis (Schmidt & Hunter, 1977), and (c) a Bayes analysis with empirical priors, which is a weighted combination of a local study with a meta-analysis (Newman et al., 2007). Using simulation, we show conditions where each approach performs best, offering recommendations on ideal methods for diversity improvement (reducing shrinkage and maximizing cross-validity) in local selection settings. Results guide selection practitioners in novel methods (integrating the advantages of meta-analysis, Bayes analysis, and Pareto-optimal weighting) to best combine predictors to simultaneously achieve job performance and diversity objectives in local selection settings.",
+          "abstract_source": "OpenAlex",
+          "ai_related": false,
+          "author_affiliations": {
+            "Chen Tang": [
+              "American University"
+            ],
+            "Daniel A. Newman": [
+              "University of Illinois Urbana-Champaign"
+            ],
+            "Q. Chelsea Song": [
+              "Indiana University Bloomington",
+              "Indiana University"
+            ],
+            "Serena Wee": [
+              "The University of Western Australia"
+            ]
+          },
+          "authors": [
+            "Chen Tang",
+            "Daniel A. Newman",
+            "Q. Chelsea Song",
+            "Serena Wee"
+          ],
+          "constructs": [
+            "Adverse Impact",
+            "Cross-Validation"
+          ],
+          "doi": "10.1037/apl0001376",
+          "is_editorial": false,
+          "journal": "Journal of Applied Psychology",
+          "journal_short": "JAP",
+          "method": "실험",
+          "method_detail": "시뮬레이션 비교",
+          "pa_related": false,
+          "publication_date": "2026-12-01",
+          "stable_id": "doi:10.1037/apl0001376",
+          "summary_basis": "abstract",
+          "summary_ko": "인사선발에서 다양성·타당도 절충곡선의 교차검증상 축소를 줄이는 방안을 검토하고, 지역 타당화 연구, 메타분석, 경험적 사전분포를 활용한 Bayes 분석을 시뮬레이션으로 비교했다. 조건별로 성과가 달랐으며, 결과는 지역 선발 상황에서 메타분석·Bayes 분석과 Pareto-최적 가중치를 결합하면 직무성과와 다양성 목표를 함께 추구하면서 교차타당도를 높일 수 있음을 제시했다.",
+          "title": "Reducing shrinkage in diversity tradeoff curves for personnel selection: Comparing local validity studies, meta-analysis, and Bayes analysis.",
+          "topic_area": "조직·인사",
+          "url": "https://doi.org/10.1037/apl0001376"
+        },
+        {
+          "abstract": "Workplace reentry affects millions of workers annually, with over 15 million Americans supported by the Family and Medical Leave Act in 2024 alone. Yet research remains fragmented across contexts and lacks theoretical coherence. This integrative conceptual review synthesizes 264 articles spanning diverse reentry contexts following career breaks or leaves of absence, including family, medical, military redeployment, unemployment, retirement, sabbaticals, expatriation, and incarceration. We develop a unified theoretical framework grounded in resocialization theory that addresses the unique complexity of workplace reentry, where individuals must simultaneously unlearn outdated information, update existing knowledge, and navigate changed relationships while managing their dual insider-outsider status-processes fundamentally different from newcomer socialization. Our framework includes a five-stage recursive process: anticipatory resocialization, encountering, coping, assimilating, and evaluation. Four contextual factors-societal expectations, workplace practices, professional resources, and personal circumstances-influence all stages. We provide a comprehensive research agenda emphasizing stage-specific priorities while also noting important methodological challenges and opportunities. As the workforce becomes increasingly diverse and work-life integration more complex, understanding workplace reentry transitions is essential for advancing research and practice in the hopes of influencing organizational success and individual well-being.",
+          "abstract_source": "OpenAlex",
+          "ai_related": false,
+          "author_affiliations": {
+            "Audrey L. Holm": [
+              "HEC Paris"
+            ],
+            "Gabriel R. Sala": [
+              "University of Georgia"
+            ],
+            "Jamie J. Ladge": [
+              "Boston College"
+            ]
+          },
+          "authors": [
+            "Jamie J. Ladge",
+            "Gabriel R. Sala",
+            "Audrey L. Holm"
+          ],
+          "constructs": [
+            "Resocialization",
+            "Workplace Reentry"
+          ],
+          "doi": "10.1037/apl0001384",
+          "is_editorial": false,
+          "journal": "Journal of Applied Psychology",
+          "journal_short": "JAP",
+          "method": "이론/개념",
+          "method_detail": "통합적 문헌검토",
+          "pa_related": false,
+          "publication_date": "2026-12-01",
+          "stable_id": "doi:10.1037/apl0001384",
+          "summary_basis": "abstract",
+          "summary_ko": "경력 단절이나 휴직 뒤 직장에 복귀하는 전환을 다룬 264편의 문헌을 통합적 개념 검토로 종합하고, 신입사원 사회화와 구별되는 재사회화 관점의 통합 이론 틀을 제시했다. 틀은 예비 재사회화, 조우, 대처, 동화, 평가의 5단계 순환 과정과 사회적 기대, 직장 관행, 전문적 자원, 개인적 상황이라는 맥락 요인을 포함했다.",
+          "title": "Resocialization as a lens to understanding workplace reentry transitions: An integrative conceptual review.",
+          "topic_area": "조직·인사",
+          "url": "https://doi.org/10.1037/apl0001384"
+        },
+        {
+          "abstract": "Perceptions of motivation play a critical role in shaping workplace treatment, yet little is known about how such perceptions are socially constructed. Drawing on social exchange theories and perspectives on interdependent versus independent self, we propose an ethnic-stereotype perspective of perceived motivation, suggesting that Asian employees are perceived as having higher controlled motivation-being driven by external pressures and expectations rather than personal volition-which leads supervisors to anticipate greater conformity from Asian employees and subsequently exploit them. Across one experiment (Study 1), one multiwave survey (Study 2), and one preregistered experiment with a behavioral measure (Study 3a), we consistently found that Asian employees were perceived as having higher controlled motivation compared to White and Black employees, leading to greater anticipated conformity and exploitation. A second preregistered experiment (Study 3b), in which we directly manipulated perceived controlled motivation, provided causal evidence that higher perceived controlled motivation increased exploitation through anticipated conformity, whereas lower perceived controlled motivation reversed this effect relative to a neutral baseline. We conclude by discussing theoretical implications for research on workplace mistreatment, Asian employees' work experiences, and motivation.",
+          "abstract_source": "OpenAlex",
+          "ai_related": false,
+          "author_affiliations": {
+            "Anjier Chen": [
+              "National University of Singapore"
+            ],
+            "Liuxin Yan": [
+              "Tsinghua University"
+            ]
+          },
+          "authors": [
+            "Liuxin Yan",
+            "Anjier Chen"
+          ],
+          "constructs": [
+            "Controlled Motivation",
+            "Anticipated Conformity"
+          ],
+          "doi": "10.1037/apl0001380",
+          "is_editorial": false,
+          "journal": "Journal of Applied Psychology",
+          "journal_short": "JAP",
+          "method": "혼합방법론",
+          "method_detail": "실험·다파동 설문",
+          "pa_related": false,
+          "publication_date": "2026-12-01",
+          "stable_id": "doi:10.1037/apl0001380",
+          "summary_basis": "abstract",
+          "summary_ko": "아시아계 직원이 백인·흑인 직원보다 외부 압력과 기대에 따른 통제된 동기가 높다고 지각되는지, 이것이 상사의 순응 기대와 착취로 이어지는지를 실험 2건과 다파동 설문 1건으로 검토했다. 세 연구에서 이러한 지각이 더 큰 순응 기대와 착취로 이어졌고, 통제된 동기를 조작한 실험에서는 순응 기대를 통한 착취의 인과 경로가 나타났다.",
+          "title": "They’ll conform anyway: A motivation stereotype perspective on the exploitation of Asian employees.",
+          "topic_area": "조직·인사",
+          "url": "https://doi.org/10.1037/apl0001380"
+        },
+        {
+          "abstract": "Despite transformational leadership's (TFL) prominence as a universally effective leadership approach for almost 4 decades, theoretical tensions persist regarding its contextual contingency and temporal stability. To address these tensions, we build on Johns' (2006) conceptualization of context and examine whether occupation, location, and time shape the use and effectiveness of TFL. Synthesizing 625 samples conducted globally over 4 decades (937 TFL-outcome correlations; N = 200,732), we meta-analytically assess whether TFL's foundational assumptions of generalizability hold or whether its use and effectiveness depend on broader contextual features. Results show that while TFL continues to positively predict attitudinal (e.g., commitment, trust) and performance (e.g., task, creative) outcomes, significant contextual differences exist. Specifically, TFL levels and effects vary by occupational (i.e., leader position and job type), cultural, and temporal contexts, with mixed support for compensation versus congruence perspectives. Notably, moderator effects vary across outcome domains, with occupational and cultural moderators exerting stronger effects on attitudinal outcomes than on performance outcomes. These patterns suggest that the mechanisms underlying TFL effects differ across outcome domains and challenge the assumption that transformational leaders universally motivate followers to go beyond expectations. These findings extend TFL theory by clarifying its boundary conditions and highlighting the importance of integrating omnibus contextual features into TFL models. Practically, our study informs evidence-based leadership development by underscoring that transformational approaches are not universally applicable and require contextual tailoring to maximize their effectiveness.",
+          "abstract_source": "OpenAlex",
+          "ai_related": false,
+          "author_affiliations": {
+            "Dongyuan Wu": [
+              "Fudan University"
+            ],
+            "Dustin Maneethai": [
+              "University of Houston"
+            ],
+            "Robert Eisenberger": [
+              "University of Houston"
+            ],
+            "Thomas Rockstuhl": [
+              "Nanyang Technological University"
+            ]
+          },
+          "authors": [
+            "Dustin Maneethai",
+            "Robert Eisenberger",
+            "Thomas Rockstuhl",
+            "Dongyuan Wu",
+            "Blaine A. Lewis"
+          ],
+          "constructs": [
+            "Transformational Leadership",
+            "Context"
+          ],
+          "doi": "10.1037/apl0001389",
+          "is_editorial": false,
+          "journal": "Journal of Applied Psychology",
+          "journal_short": "JAP",
+          "method": "이론/개념",
+          "method_detail": "메타분석",
+          "pa_related": false,
+          "publication_date": "2026-12-01",
+          "stable_id": "doi:10.1037/apl0001389",
+          "summary_basis": "abstract",
+          "summary_ko": "40년간 전 세계에서 수행된 625개 표본, TFL-결과 상관 937개, 총 200,732명을 종합해 직업·문화적 위치·시간 맥락이 변혁적 리더십(TFL)의 수준과 효과를 조절하는지 메타분석했다. TFL은 태도 및 성과 결과를 긍정적으로 예측했지만, 조절 효과는 결과 영역에 따라 달랐고 직업·문화적 맥락은 성과보다 태도 결과에서 더 강하게 나타나 TFL의 보편적 적용 가정을 제한했다.",
+          "title": "Transformational leadership in context: A meta-analysis of 40 years of research.",
+          "topic_area": "조직·인사",
+          "url": "https://doi.org/10.1037/apl0001389"
+        },
+        {
+          "abstract": "Drawing from social role theory and ideas tied to the implied communality deficit, we develop a theoretical model explicating that higher cognitive ability women-but not men-are potentially more likely to experience interpersonal detriments. Specifically, we theorize that as an agentic competence attribute, higher cognitive ability is viewed as a gender norm violation for women (but not for men), contributing to perceptions of both heightened interpersonal hostility and lowered communality by their peers; these perceptions, in turn, are theorized to be associated with greater levels of victimization and lower levels of received task- and person-focused help from teammates. Across two multisource studies comprised of 826 individuals nested within 140 work groups, utilizing objective cognitive ability ratings and a mixture of round robin and self-report data, results demonstrated the detrimental interpersonal ramifications associated with higher cognitive ability for women but not for men. Our results paint an important, and difficult, picture for higher cognitive ability women, highlighting several theoretical issues that warrant further investigation and practical challenges to be addressed by organizations.",
+          "abstract_source": "Semantic Scholar",
+          "ai_related": false,
+          "author_affiliations": {
+            "Aleksander P. J. Ellis": [
+              "University of Arizona"
+            ],
+            "Allison S. Gabriel": [
+              "Purdue University West Lafayette"
+            ],
+            "Nitya Chawla": [
+              "University of Minnesota"
+            ],
+            "Seo-Hyun Kwon": [
+              "University of Minnesota"
+            ],
+            "Trevor M. Spoelma": [
+              "University of Iowa"
+            ],
+            "Wen Wu": [
+              "Beijing Jiaotong University"
+            ]
+          },
+          "authors": [
+            "Nitya Chawla",
+            "Trevor M. Spoelma",
+            "Seo-Hyun Kwon",
+            "Allison S. Gabriel",
+            "Aleksander P. J. Ellis",
+            "Wen Wu"
+          ],
+          "constructs": [
+            "Social Role Theory",
+            "Communality Deficit"
+          ],
+          "doi": "10.1037/apl0001391",
+          "is_editorial": false,
+          "journal": "Journal of Applied Psychology",
+          "journal_short": "JAP",
+          "method": "혼합방법론",
+          "method_detail": "다원천 라운드로빈",
+          "pa_related": false,
+          "publication_date": "2026-12-01",
+          "stable_id": "doi:10.1037/apl0001391",
+          "summary_basis": "abstract",
+          "summary_ko": "인지능력과 성별이 동료와의 대인관계 결과에 어떻게 결합하는지, 140개 작업집단에 속한 826명을 대상으로 한 두 개의 다원천 연구에서 객관적 인지능력 평정, 라운드로빈 자료, 자기보고 자료로 분석했다. 높은 인지능력은 남성이 아닌 여성에게서 동료가 지각한 대인적 적대감과 낮은 공동체성, 더 큰 피해 경험, 팀원의 과업·개인 초점 도움 수령 감소와 관련된 것으로 나타났다.",
+          "title": "Understanding the intersection of gender and cognitive ability on interpersonal outcomes: A multistudy investigation.",
+          "topic_area": "조직·인사",
+          "url": "https://doi.org/10.1037/apl0001391"
+        },
+        {
+          "abstract": "Null results are hard to interpret in close-election regression discontinuity (RD) designs, where a local estimand and few effective observations make a true null hard to separate from an underpowered one. We ask whether electing a left-wing mayor changes municipal per-capita spending on health, education, and social assistance in Brazil, using a sharp RD on the left candidate's vote margin over the 2012, 2016, and 2020 cycles (N=6,249 races). Estimates are near zero and insignificant for all three functions. To judge whether these nulls are credible rather than merely imprecise, we combine a smallest effect size of interest calibrated on the dispersion of the outcome across all Brazilian municipalities, power analysis, equivalence tests, and Bayes factors. For the two constitutionally floored functions the nulls are credible: the design rules out effects larger than 7.8% (health) and 5.0% (education), against small-effect benchmarks of 9.3% and 7.8%. For unfloored social assistance the null is conventional but not credible, its bound (14.2%) exceeding the benchmark (13.3%). No outcome rules out very small effects, such as the one-percent increase reported by earlier work. The cross-function pattern is consistent with constitutional floors compressing the scope for partisan variation.",
+          "abstract_source": "Crossref",
+          "ai_related": false,
+          "author_affiliations": {},
+          "authors": [
+            "Bruno Alexandre Freitas"
+          ],
+          "constructs": [
+            "Fiscal Policy",
+            "Political Ideology"
+          ],
+          "doi": "10.30636/jbpa.91.435",
+          "is_editorial": false,
+          "journal": "Journal of Behavioral Public Administration",
+          "journal_short": "JBPA",
+          "method": "준실험",
+          "method_detail": "회귀불연속 분석",
+          "pa_related": true,
+          "publication_date": "2026-12-01",
+          "stable_id": "doi:10.30636/jbpa.91.435",
+          "summary_basis": "abstract",
+          "summary_ko": "브라질 지방자치단체의 2012·2016·2020년 시장 선거 6,249건을 대상으로, 좌파 후보의 득표율 격차를 활용한 sharp RD로 좌파 시장 당선이 보건·교육·사회부조의 1인당 지출을 바꾸는지 분석했다. 세 기능의 추정치는 모두 0에 가깝고 유의하지 않았으며, 보건과 교육에서는 각각 7.8%와 5.0%보다 큰 효과를 배제해 영효과가 신뢰할 만했지만 사회부조에서는 영효과가 정밀하지 않았고 1% 수준의 매우 작은 효과는 어느 결과에서도 배제하지 못했다.",
+          "title": "Credible Nulls in Close-Election Regression Discontinuity: Mayoral Ideology and Municipal Social Spending in Brazil",
+          "topic_area": "재무·예산",
+          "url": "https://doi.org/10.30636/jbpa.91.435"
+        },
+        {
+          "abstract": "Experimental studies suggest that women are, on average, more egalitarian, more risk averse, and less inclined to compete than men. Experimental evidence also suggests that women in managerial roles are more likely to face backlash than men when they make unpopular allocation decisions. Taken together, this work implies that female managers in field settings will distribute performance awards more evenly than male managers do. We test this implication in the U.S. federal government, using Office of Personnel Management records of 51,757 team cash-award allocations made by 16,376 supervisors from 2001 to 2013. Female and male supervisors give equal awards at similar rates (52.0% and 52.9%). Comparing supervisors within the same subagency and year and holding team and supervisor characteristics constant, female supervisors are 1.36 percentage points more likely to give unequal awards (90% CI [0.37, 2.34]), contrary to our expectation. The within-team standard deviation of awards differs by only $1.08 (90% CI [−$2.97, $5.14]) on a base of $111.51. Equivalence tests rule out differences of 2.34 percentage points or more in any allocation pattern. We examine how sorting across agencies and teams affects these comparisons and consider why the expected differences may not emerge in federal supervisors’ performance pay decisions.",
+          "abstract_source": "Crossref",
+          "ai_related": false,
+          "author_affiliations": {},
+          "authors": [
+            "John David Marvel"
+          ],
+          "constructs": [
+            "Gender Differences",
+            "Pay Equality"
+          ],
+          "doi": "10.30636/jbpa.91.437",
+          "is_editorial": false,
+          "journal": "Journal of Behavioral Public Administration",
+          "journal_short": "JBPA",
+          "method": "준실험",
+          "method_detail": "행정자료 비교분석",
+          "pa_related": true,
+          "publication_date": "2026-12-01",
+          "stable_id": "doi:10.30636/jbpa.91.437",
+          "summary_basis": "abstract",
+          "summary_ko": "2001~2013년 미국 연방정부에서 16,376명의 감독자가 배정한 팀 현금 성과상 51,757건을 분석해 여성·남성 감독자의 성과상 평등성을 비교했다. 같은 하위기관과 연도에서 팀·감독자 특성을 통제하면 여성 감독자가 불평등한 상을 배정할 가능성이 1.36%포인트 높았지만, 팀 내 상금 표준편차 차이는 $1.08에 그쳐 큰 배분 차이는 나타나지 않았다.",
+          "title": "Sex of Federal Managers and Observed Differences in Performance Pay Equality",
+          "topic_area": "조직·인사",
+          "url": "https://doi.org/10.30636/jbpa.91.437"
+        },
+        {
+          "abstract": "ABSTRACT We examine consumer responses to the public disclosure of PFAS testing results in California public drinking water systems, focusing on changes in household bottled water demand after contamination information became available. We combine PFAS detection data from the California State Water Resources Control Board with NielsenIQ household purchase data and estimate effects using difference‐in‐differences and triple‐difference models. We find that the public disclosure of PFAS detections increased monthly bottled water purchases by 14.27 gallons per household, a 215.5% increase relative to the treated group's pre‐disclosure mean. Monthly bottled water spending also increased by $17.57, or 189.4%. These findings suggest that households respond to drinking water safety information by taking costly avoidance actions to reduce perceived exposure risks, and that associated bottled water expenditures provide an informative but incomplete revealed‐preference measure of willingness to pay to reduce such risks. We also find larger increases in bottled water purchases among lower‐income households. This heterogeneity is consistent with environmental justice research showing that lower‐income communities often face greater baseline distrust in tap water quality and are more financially vulnerable to the costs of avoidance behavior. As states and public water systems consider strategies and funding mechanisms to address PFAS contamination, our findings provide evidence on how consumers respond to perceived drinking water risks and public safety information. The disproportionately large increase in bottled water spending among lower‐income households is particularly concerning, given growing policy attention to water affordability in California and nationally, as PFAS detection may compound existing financial burdens for households least able to absorb them.",
+          "abstract_source": "Crossref",
+          "ai_related": false,
+          "author_affiliations": {
+            "Kurt Schwabe": [
+              "School of Public Policy University of California Riverside Riverside California USA"
+            ],
+            "Lingxiao Wang": [
+              "Department of Agricultural Economics, Agribusiness, Food, and Consumer Economics Research Center Texas A&amp;M University College Station Texas USA"
+            ],
+            "Mehdi Nemati": [
+              "School of Public Policy University of California Riverside Riverside California USA"
+            ]
+          },
+          "authors": [
+            "Mehdi Nemati",
+            "Lingxiao Wang",
+            "Kurt Schwabe"
+          ],
+          "constructs": [
+            "Willingness To Pay",
+            "Environmental Justice"
+          ],
+          "doi": "10.1002/pam.70146",
+          "is_editorial": false,
+          "journal": "Journal of Policy Analysis and Management",
+          "journal_short": "JPAM",
+          "method": "준실험",
+          "method_detail": "이중차분·삼중차분",
+          "pa_related": true,
+          "publication_date": "2026-12-01",
+          "stable_id": "doi:10.1002/pam.70146",
+          "summary_basis": "abstract",
+          "summary_ko": "캘리포니아 공공 식수체계의 PFAS 검사 결과 공개가 가구의 생수 구매와 지출에 미친 영향을 California State Water Resources Control Board의 PFAS 검출 자료와 NielsenIQ 가구 구매 자료로 분석하고, 이중차분 및 삼중차분 모형을 적용했다. PFAS 검출 공개 후 월 생수 구매량은 가구당 14.27갤런, 지출은 17.57달러 증가했으며, 저소득 가구에서 증가폭이 더 크게 나타났다.",
+          "title": "Forever Chemicals, Finite Trust: PFAS Detection and the Shift in California's Drinking Water Choices",
+          "topic_area": "시민·민주성",
+          "url": "https://doi.org/10.1002/pam.70146"
+        },
+        {
+          "abstract": "Organizations increasingly rely on social media bots for real-time monitoring. Yet, configuring bots for effective information retrieval remains challenging. Too much data creates noise; too little risks missing insights. We address this trade-off by examining how “action triggers”—the search terms bots use—shape retrieval outcomes. We introduce volume-adjusted relevance, which weights relevance against retrieved volume, and explore three design dimensions: semiotic specificity (hashtags vs. no-hashtags), semantic specificity (hypernyms vs. hyponyms), and trigger expansion (single vs. paired terms). In a large-scale randomized field experiment on X, a custom-built master bot retrieved over 8 million posts using 204 triggers across 50 objectives for one week. Results show that hashtags improved volume-adjusted relevance, semantic specificity provided a limited benefit, and combining semantically related hashtags yielded the best performance. These findings advance understanding of bot-based retrieval and offer a framework for reducing noise, avoiding blind spots, and enhancing social media monitoring.",
+          "abstract_source": "Crossref",
+          "ai_related": true,
+          "author_affiliations": {
+            "Aaron Schecter": [
+              "MIS Department, Terry College of Business, University of Georgia, Athens, GA, U.S.A."
+            ],
+            "Carolina Alves de Lima Salge": [
+              "MIS Department, Terry College of Business, University of Georgia, Athens, GA, U.S.A."
+            ],
+            "Elena Karahanna": [
+              "MIS Department, Terry College of Business, University of Georgia, Athens, GA, U.S.A."
+            ],
+            "Weifeng Li": [
+              "MIS Department, Terry College of Business, University of Georgia, Athens, GA, U.S.A."
+            ]
+          },
+          "authors": [
+            "Carolina Alves de Lima Salge",
+            "Weifeng Li",
+            "Aaron Schecter",
+            "Elena Karahanna"
+          ],
+          "constructs": [
+            "Information Retrieval",
+            "Search Specificity"
+          ],
+          "doi": "10.25300/misq/2026/18998",
+          "is_editorial": false,
+          "journal": "MIS Quarterly",
+          "journal_short": "MISQ",
+          "method": "실험",
+          "method_detail": "무작위 현장실험",
+          "pa_related": false,
+          "publication_date": "2026-12-01",
+          "stable_id": "doi:10.25300/misq/2026/18998",
+          "summary_basis": "abstract",
+          "summary_ko": "소셜미디어 봇의 검색어인 action trigger의 구체성이 정보 검색 결과에 미치는 영향을 X에서 204개 trigger와 50개 목표를 사용해 1주일간 800만 개가 넘는 게시물을 수집한 무작위 현장실험으로 분석했다. 해시태그가 volume-adjusted relevance를 높였고, 의미적 구체성의 효과는 제한적이었으며, 의미적으로 관련된 해시태그를 결합했을 때 성과가 가장 좋았다.",
+          "title": "Action Trigger Specificity and Its Impact on Information Retrieval by Social Media Bots",
+          "topic_area": "디지털정부",
+          "url": "https://doi.org/10.25300/misq/2026/18998"
+        },
+        {
+          "abstract": "The burgeoning innovations in financial technology (fintech) are bringing powerful investment tools from Wall Street to Main Street. Among these tools, digital engagement practices (DEPs), such as price tracking alerts, have seen widespread adoption across online investment platforms. While the fintech industry positions these alerts as neutral, informational tools that enhance investor autonomy, the U.S. Securities and Exchange Commission (SEC) has raised concerns that such features may exploit behavioral biases and unintentionally harm retail investors. Motivated by this regulatory challenge, we introduce a regulation-centric framework (“what – why – who – how”) that explicitly links empirical analysis to the policy questions confronting regulators. This framework structures our analysis around four sequential questions: What is the effect of alerts on investor outcomes? Why do these effects arise—specifically, through which behavioral mechanisms? Who is most affected, based on investor characteristics and context? How should regulation respond in a targeted and enforceable manner? Using detailed account-level data from a major digital mutual fund platform, we found that alerts tend to reduce investor performance by increasing trading frequency and observed no evidence of increased risk-taking. With tracking alerts, investors are more likely to sell when prices rise with no corresponding change in selling when prices fall, a pattern consistent with the disposition effect. These effects were most pronounced among inexperienced and financially less literate investors, particularly when tracking volatile or unfamiliar assets. Our findings support a regulator-led model in which digital brokers are required to monitor, report, and refine DEPs under auditable, behaviorally informed standards. We offer evidence-based policy recommendations that balance investor protection with the continued advancement of fintech innovation.",
+          "abstract_source": "Crossref",
+          "ai_related": false,
+          "author_affiliations": {
+            "Che-Wei Liu": [
+              "Department of Information Systems, W. P. Carey School of Business Arizona State University, Tempe, Arizona, U.S.A."
+            ],
+            "Ming-Hui Wen": [
+              "Department of Commercial Design and Management, School of Innovative Design and Management National Taipei University of Business, Taipei, Taiwan"
+            ],
+            "Yanzhen Chen": [
+              "Department of Information Systems, Business Statistics and Operations Management, School of Business and Management The Hong Kong University of Science and Technology, Hong Kong, China"
+            ]
+          },
+          "authors": [
+            "Yanzhen Chen",
+            "Che-Wei Liu",
+            "Ming-Hui Wen"
+          ],
+          "constructs": [
+            "Disposition Effect",
+            "Digital Engagement Practices"
+          ],
+          "doi": "10.25300/misq/2025/18827",
+          "is_editorial": false,
+          "journal": "MIS Quarterly",
+          "journal_short": "MISQ",
+          "method": "준실험",
+          "method_detail": "계정 패널 분석",
+          "pa_related": false,
+          "publication_date": "2026-12-01",
+          "stable_id": "doi:10.25300/misq/2025/18827",
+          "summary_basis": "abstract",
+          "summary_ko": "주요 디지털 뮤추얼펀드 플랫폼의 계정 수준 자료로 가격 추적 알림이 투자자 성과에 미치는 영향과 행동 메커니즘, 영향을 크게 받는 투자자 특성을 분석했다. 알림은 거래 빈도를 높여 투자 성과를 낮췄고, 가격이 오를 때 매도하는 처분효과와 일치하는 패턴이 나타났으며, 경험이 적고 금융 이해도가 낮은 투자자와 변동성이 크거나 익숙하지 않은 자산을 추적한 경우에 효과가 두드러졌다.",
+          "title": "Alert for Alerts: How Investment Price Tracking Alerts Affect Retail Investors",
+          "topic_area": "재무·예산",
+          "url": "https://doi.org/10.25300/misq/2025/18827"
+        },
+        {
+          "abstract": "The advance of artificial intelligence (AI) technologies has enabled chatbots to be emotionally responsive. In customer service, expressing empathy is a critical component of employees’ emotional responsiveness and a popular recovery strategy following service failure. However, the impact of empathy expressed by a chatbot is less clear. In this research, we investigate how and why chatbot-expressed empathy after service failure may influence customers’ service evaluations differently from human-expressed empathy. Extending the psychological reactance literature, we propose that an empathetic chatbot may trigger customer reactance due to the unique nature of AI. We further propose that this reactance can undermine perceptions of a chatbot’s competence and warmth, ultimately leading to lower service evaluations. We conducted three experiments to test these predictions. The results support the predicted path through reactance and competence, while the evidence for warmth is mixed. Our theoretical framework and findings illuminate the nuanced and distinct role of empathy expressed by AI chatbots, and they suggest a critical need for chatbot developers and companies deploying emotional AI to be aware of customer reactance.",
+          "abstract_source": "Crossref",
+          "ai_related": true,
+          "author_affiliations": {
+            "Dezhi Yin": [
+              "Muma College of Business, University of South Florida Tampa, FL, U.S.A."
+            ],
+            "Elizabeth Han": [
+              "Desautels Faculty of Management, McGill University Montréal, Canada"
+            ],
+            "Han Zhang": [
+              "School of Business, Hong Kong Baptist University Hong Kong, China"
+            ]
+          },
+          "authors": [
+            "Elizabeth Han",
+            "Dezhi Yin",
+            "Han Zhang"
+          ],
+          "constructs": [
+            "Psychological Reactance",
+            "Perceived Competence"
+          ],
+          "doi": "10.25300/misq/2026/18683",
+          "is_editorial": false,
+          "journal": "MIS Quarterly",
+          "journal_short": "MISQ",
+          "method": "실험",
+          "method_detail": "세 차례 실험",
+          "pa_related": false,
+          "publication_date": "2026-12-01",
+          "stable_id": "doi:10.25300/misq/2026/18683",
+          "summary_basis": "abstract",
+          "summary_ko": "서비스 실패 뒤 챗봇이 표현한 공감이 인간의 공감 표현과 달리 고객 평가에 미치는 경로를 세 차례 실험으로 검증했다. 챗봇의 공감 표현은 고객의 심리적 reactance를 유발해 챗봇의 competence 인식을 낮추고 서비스 평가를 떨어뜨렸으며, warmth 경로에 대한 증거는 혼합적으로 나타났다.",
+          "title": "Bots With Empathy: Reactance Against Emotion-Aware AI Agents In Customer Service",
+          "topic_area": "디지털정부",
+          "url": "https://doi.org/10.25300/misq/2026/18683"
+        },
+        {
+          "abstract": "This study examines how the extent of business intelligence (BI) systems within business enterprises is associated with compliance risk. BI tools promote a risk-aware culture by providing real-time data and analytics, helping establish objectives aligned with compliance, and ensuring transparent communication of compliance information across the organization. Using BI, organizations can better address compliance challenges, strengthen risk management practices, and adhere to regulatory requirements more effectively. Based on a BI implementation dataset, we find that firms with more widespread BI implementation in the organization have lower compliance risk and report fewer regulatory violations and lawsuits. We also provide evidence that some measures of strategic IT focus moderate the association between BI implementation and compliance risk outcomes. Delving into the particularities of the association between BI implementation and compliance risk, we find that greater BI implementation is associated with lower lawsuit settlement amounts, fewer lawsuit types, and shorter lawsuits. Further, the beneficial association of BI implementation with compliance risk is mainly related to operational compliance risk rather than financial accounting compliance risk. Our findings have crucial implications for the value of BI in corporate compliance risk management.",
+          "abstract_source": "Crossref",
+          "ai_related": false,
+          "author_affiliations": {
+            "Adi Masli": [
+              "Department of Accounting, School of Business, University of Kansas Lawrence, KS, U.S.A."
+            ],
+            "Stephanie Walton": [
+              "Department of Accounting, E. J. Ourso College of Business, Louisiana State University Baton Rouge, LA, U.S.A."
+            ],
+            "Xu (Joyce) Cheng": [
+              "Department of Accounting, Lee Business School, University of Nevada, Las Vegas Las Vegas, NV, U.S.A."
+            ],
+            "Yiyang Zhang": [
+              "Lariccia School of Accounting & Finance, Williamson College of Business Administration, Youngstown State University Youngstown, OH, U.S.A."
+            ]
+          },
+          "authors": [
+            "Xu (Joyce) Cheng",
+            "Adi Masli",
+            "Stephanie Walton",
+            "Yiyang Zhang"
+          ],
+          "constructs": [
+            "Business Intelligence",
+            "Compliance Risk"
+          ],
+          "doi": "10.25300/misq/2026/19073",
+          "is_editorial": false,
+          "journal": "MIS Quarterly",
+          "journal_short": "MISQ",
+          "method": "준실험",
+          "method_detail": "기업 데이터 분석",
+          "pa_related": false,
+          "publication_date": "2026-12-01",
+          "stable_id": "doi:10.25300/misq/2026/19073",
+          "summary_basis": "abstract",
+          "summary_ko": "기업 내 Business Intelligence(BI) 시스템 도입 범위와 compliance risk의 관계를 BI 도입 데이터로 분석했다. 조직 전반에 BI를 널리 도입한 기업은 규제 위반과 소송이 적었고, 소송 합의금·소송 유형·소송 기간도 낮았으며, 이 관계는 주로 operational compliance risk에서 나타났다.",
+          "title": "Can Business Intelligence Help Companies Avoid Compliance Troubles?",
+          "topic_area": "디지털정부",
+          "url": "https://doi.org/10.25300/misq/2026/19073"
+        },
+        {
+          "abstract": "Open source software (OSS) is an important component in the development of modern technologies, such as cloud computing and artificial intelligence algorithms. The OSS development process is characterized by diverse voluntary contributors and open membership to build software in a decentralized manner. As a result, variation in programming styles emerges in the software codebase. In this study, we introduce the concept of programming style inconsistency and argue for its importance in OSS development. As a characteristic of the codebase, programming style inconsistency arises naturally from diverse contributions and fluid membership in OSS, but it presents challenges to effective artifact-centric coordination. We propose that programming style inconsistency, which is reflected in the differences in programming styles within software components (i.e., the component level) and across the entire codebase of the software system (i.e., the system level), is negatively associated with the technical success of OSS. Furthermore, such negative associations are moderated by two artifact-centric coordination mechanisms; namely, they are mitigated at the system level by modularity (coordination through codebase) and strengthened at the component and system levels by open superposition (coordination through production patterns). We tested our research model with digital trace data from 1,817 JavaScript OSS projects on GitHub and measures of programming style inconsistency in the source code. Our results support the proposed hypotheses. Our study contributes to OSS coordination research by demonstrating the importance of programming style inconsistency in shaping coordination and OSS development success.",
+          "abstract_source": "Crossref",
+          "ai_related": false,
+          "author_affiliations": {
+            "Jungpil Hahn": [
+              "School of Computing, National University of Singapore Singapore"
+            ],
+            "Steven L. Johnson": [
+              "McIntire School of Commerce, University of Virginia Charlottesville, VA, U.S.A."
+            ],
+            "Zhiyi Wang": [
+              "Leeds School of Business, University of Colorado Boulder Boulder, CO, U.S.A."
+            ]
+          },
+          "authors": [
+            "Zhiyi Wang",
+            "Steven L. Johnson",
+            "Jungpil Hahn"
+          ],
+          "constructs": [
+            "Programming Style Inconsistency",
+            "Modularity"
+          ],
+          "doi": "10.25300/misq/2026/17840",
+          "is_editorial": false,
+          "journal": "MIS Quarterly",
+          "journal_short": "MISQ",
+          "method": "준실험",
+          "method_detail": "디지털 추적 분석",
+          "pa_related": false,
+          "publication_date": "2026-12-01",
+          "stable_id": "doi:10.25300/misq/2026/17840",
+          "summary_basis": "abstract",
+          "summary_ko": "GitHub의 JavaScript 오픈소스 프로젝트 1,817개의 디지털 추적 자료와 소스코드 측정치를 분석해 프로그래밍 스타일 불일치가 오픈소스의 기술적 성공과 어떤 관련이 있는지 검토했다. 프로그래밍 스타일 불일치는 기술적 성공과 부의 관련을 보였고, 시스템 수준에서는 모듈성이 그 부정적 관련을 완화했으며 컴포넌트와 시스템 수준에서는 open superposition이 이를 강화했다.",
+          "title": "Can I Touch Your Code? The Effects of Programming Style on Open Source Software Development",
+          "topic_area": "디지털정부",
+          "url": "https://doi.org/10.25300/misq/2026/17840"
+        },
+        {
+          "abstract": "The issue of smartphone addiction has been extensively studied, yet there is a lack of exploration into effective solutions to mitigate the impulsivity and temptation induced by these addictive technologies. Despite the proliferation of precommitment-based blocking apps introduced by major smartphone manufacturers, little is known about their effectiveness in curbing compulsive indulgence in smartphones—particularly among users with varying capacities for self-regulation. Drawing on a rational habit-formation framework, this study investigates how precommitment measures reduce susceptibility to smartphone temptation over time, with particular attention paid to app characteristics, precommitment modes, and individual differences. To empirically validate our framework, we employed a structural model using a multiple discrete-continuous extreme value (MDCEV) approach, which endogenized individuals’ choices of blocker modes (rigid vs. flexible) and simultaneously examined their app usage behaviors. Our unique dataset—capturing consumer app usage with and without blocking features active—revealed that consistent use of precommitment apps not only fostered positive habit formation but also significantly reduced compulsive app usage across both hedonic and utilitarian categories. Furthermore, we found that flexible precommitment strategies outperformed their rigid counterparts in reducing utilitarian app usage. Individual factors, such as gender and age, were found to play a moderating role in the efficacy of these strategies. Counterfactual simulations revealed that users who built a stronger habit stock through repeated blocker use exhibited significantly lower app usage even after the tool was removed. Scaling the analysis to the population level further showed that expanding access to precommitment tools meaningfully reduced overall smartphone engagement and enhanced digital well-being. Based on these empirical findings, we derived implications that can guide policymakers and managers in addressing excessive dependence on smartphones in public and workplace environments.",
+          "abstract_source": "Crossref",
+          "ai_related": false,
+          "author_affiliations": {
+            "Hyunji So": [
+              "Desautels Faculty of Management, McGill University Montreal, Canada"
+            ],
+            "Jinpyo Hong": [
+              "Eigene Korea Co., Ltd., Seoul, Republic of Korea"
+            ],
+            "Sang Pil Han": [
+              "Department of Information Systems, W.P. Carey School of Business, Arizona State University, Tempe, AZ, U.S.A."
+            ],
+            "Wonseok Oh": [
+              "College of Business, Korea Advanced Institute of Science and Technology, Seoul, Republic of Korea"
+            ]
+          },
+          "authors": [
+            "Hyunji So",
+            "Sang Pil Han",
+            "Jinpyo Hong",
+            "Wonseok Oh"
+          ],
+          "constructs": [
+            "Precommitment",
+            "Habit Formation"
+          ],
+          "doi": "10.25300/misq/2025/17699",
+          "is_editorial": false,
+          "journal": "MIS Quarterly",
+          "journal_short": "MISQ",
+          "method": "혼합방법론",
+          "method_detail": "MDCEV 구조모형",
+          "pa_related": false,
+          "publication_date": "2026-12-01",
+          "stable_id": "doi:10.25300/misq/2025/17699",
+          "summary_basis": "abstract",
+          "summary_ko": "스마트폰 사용 차단 앱의 사전약속 방식과 개인차가 충동적 앱 사용을 어떻게 줄이는지, MDCEV 모형으로 차단 기능 사용 전후의 앱 이용 자료를 분석했다. 차단 앱을 지속적으로 사용하면 쾌락적·실용적 앱의 강박적 사용이 감소했고, 유연한 방식은 실용적 앱 사용을 경직된 방식보다 더 줄였으며, 반복 사용으로 형성된 습관은 도구를 제거한 뒤에도 사용량을 낮췄다.",
+          "title": "Curbing Excessive Smartphone Use Through Precommitment Apps: A Multiple Discrete-Continuous Extreme Value Approach",
+          "topic_area": "디지털정부",
+          "url": "https://doi.org/10.25300/misq/2025/17699"
+        },
+        {
+          "abstract": "Digital resilience has become increasingly crucial for organizations and professionals in times of major exogenous shocks and escalating crises. Complementing capability-oriented accounts of digital resilience, we examined how resources are created through evolving relations, offering a process view of digital resilience. Through a longitudinal, qualitative study of Greek primary school teachers, we explored how digital resilience emerges through evolving relations despite limited organizational support. Drawing on a resourcing lens, our study establishes that digital resilience emerges and is sustained when professionals, motivated by value-laden beliefs that make them assume responsibility for turning potential resources into resources-in-use to respond to a shock, engage in a process we call relational resourcing. Our model of relational resourcing shows how resourcing convictions are enacted through processes including appropriating personal digital technologies, enlarging relational functionalities, and routinizing new enactments of resourcing convictions. Our findings expand resourcing theory by showing how resourcing activities entail new ways of relating from which resource value derives. Furthermore, the findings add to the relational view of technology by theorizing how and why entities or professionals learn to relate.",
+          "abstract_source": "Crossref",
+          "ai_related": false,
+          "author_affiliations": {
+            "Angelos Kostis": [
+              "Umeå School of Business, Economics and Statistics, Umeå University, Umeå, Sweden",
+              "Management Science and Engineering, Stanford University, Stanford, CA, U.S.A."
+            ],
+            "Jonny Holmström": [
+              "Swedish Center for Digital Innovation, Department of Informatics, Umeå University Umeå, Sweden"
+            ],
+            "Stefan Haefliger": [
+              "House of Innovation, Stockholm School of Economics, Stockholm, Sweden",
+              "Bayes Business School, City St. George’s University of London, London, UK"
+            ]
+          },
+          "authors": [
+            "Angelos Kostis",
+            "Jonny Holmström",
+            "Stefan Haefliger"
+          ],
+          "constructs": [
+            "Digital Resilience",
+            "Relational Resourcing"
+          ],
+          "doi": "10.25300/misq/2026/18349",
+          "is_editorial": false,
+          "journal": "MIS Quarterly",
+          "journal_short": "MISQ",
+          "method": "질적연구",
+          "method_detail": "종단 사례연구",
+          "pa_related": true,
+          "publication_date": "2026-12-01",
+          "stable_id": "doi:10.25300/misq/2026/18349",
+          "summary_basis": "abstract",
+          "summary_ko": "그리스 초등학교 교사들을 대상으로 조직 지원이 제한된 상황에서 디지털 회복탄력성이 어떻게 형성되는지 종단적 질적 연구로 살폈다. 가치관에 이끌려 잠재적 자원을 실제 사용 자원으로 전환하는 관계적 자원화 과정에서 디지털 회복탄력성이 형성되고 지속되며, 개인 디지털 기술의 전유와 관계적 기능의 확장, 새로운 자원화 실천의 일상화가 그 과정을 구성하는 것으로 나타났다.",
+          "title": "Digital Resilience as a Process of Relational Resourcing",
+          "topic_area": "디지털정부",
+          "url": "https://doi.org/10.25300/misq/2026/18349"
+        },
+        {
+          "abstract": "We examine the methodological problem in which information systems (IS) research that describes itself as interpretive does not interpret meaning—in particular, the subjective meanings with which people come to understand not only the technologies they are using and managing, but also the overall lifeworld in which they live and work—with the result that meaning-related phenomena go undetected, uninvestigated, and therefore untheorized. We provide a review of how IS scholars originally emphasized meaning when interpretive research was first introduced to the IS discipline, and we offer some motivating ideas pertaining to meaning that come from the phenomenology of Martin Heidegger and the phenomenology of Alfred Schutz. We cite Orlikowski (1993) as an exemplar with which to illustrate the difference that the interpretation of meaning makes to theory and to point out the problem that would result if meaning were not interpreted or even acknowledged. We then examine how a study published by Califf et al. (2020) in MIS Quarterly can be considered to neglect meaning, and we give additional examples of published articles that describe themselves as interpretive but are not transparent in reporting the details of any interpretation of meaning. We offer paths to correcting the methodological problem by returning to and restoring the importance of the basics of meaning.",
+          "abstract_source": "Crossref",
+          "ai_related": false,
+          "author_affiliations": {
+            "Allen S. Lee": [
+              "Department of Information Systems, School of Business, Virginia Commonwealth University Richmond, VA, U.S.A."
+            ],
+            "Dirk S. Hovorka": [
+              "Discipline of Business Information Systems, Business School, University of Sydney Sydney, Australia"
+            ]
+          },
+          "authors": [
+            "Allen S. Lee",
+            "Dirk S. Hovorka"
+          ],
+          "constructs": [
+            "Interpretive Research",
+            "Phenomenology"
+          ],
+          "doi": "10.25300/misq/2026/19977",
+          "is_editorial": false,
+          "journal": "MIS Quarterly",
+          "journal_short": "MISQ",
+          "method": "이론/개념",
+          "method_detail": "문헌 및 사례 검토",
+          "pa_related": false,
+          "publication_date": "2026-12-01",
+          "stable_id": "doi:10.25300/misq/2026/19977",
+          "summary_basis": "abstract",
+          "summary_ko": "IS 연구에서 해석적 연구로 표방하면서도 사람들이 기술과 생활세계에 부여하는 주관적 의미를 해석하지 않는 방법론적 문제를 검토했다. 초기 IS 해석적 연구와 Heidegger·Schutz의 현상학을 검토하고 Orlikowski(1993)와 Califf et al.(2020) 및 관련 논문을 사례로 분석해, 의미 해석의 부재가 의미 관련 현상의 발견과 이론화를 막는다고 주장하며 의미 연구의 기본으로 돌아갈 경로를 제시했다.",
+          "title": "Going Back to Basics: A Call for Interpretive Research To Interpret Meaning",
+          "topic_area": "행정이론·윤리",
+          "url": "https://doi.org/10.25300/misq/2026/19977"
+        },
+        {
+          "abstract": "Previous research on recommender systems has primarily focused on the short-term effects of recommendations on customer search and purchase behaviors. This study investigates the effect of a recommender system on customer loyalty and long-run retail sales using a randomized field experiment. We manipulated the presence vs. absence of product recommendations from an item-based collaborative filtering recommender system at an online retailer. The results reveal that displaying recommendations increases consumers’ purchases of recommended products, but at the cost of reduced sales of non-recommended products, potentially failing to increase total sales in the short run. Nevertheless, consumers’ shift of focus (to recommended products) due to the presence of recommendations plays an important role in enhancing customer loyalty. When recommendations are disabled, our findings suggest that long-term sales decrease significantly due to reduced customer loyalty. The results show that the loyalty effect is primarily driven by a preference effect, in which displaying recommendations induces consumers to view more recommended products, enhancing their shopping experience and increasing repeat visits. For returning customers, who may consider product recommendations a necessary element of a desirable shopping experience, a one-time disablement of recommendations can directly lead to defection. The findings provide insights into the true value of recommender systems.",
+          "abstract_source": "Crossref",
+          "ai_related": true,
+          "author_affiliations": {
+            "Luping Sun": [
+              "Department of Marketing, Business School, Central University of Finance and Economics Beijing, China"
+            ],
+            "Meng Su": [
+              "Chairman and CEO, Percent Technology Group, Ltd. Beijing, China"
+            ],
+            "Xiaona Zheng": [
+              "Department of Management Science and Information Systems, Guanghua School of Management Peking University, Beijing, China"
+            ],
+            "Xiaoquan (Michael) Zhang": [
+              "Department of Decisions, Operations and Technology, Business School, The Chinese University of Hong Kong Hong Kong, China"
+            ],
+            "Yuxin Chen": [
+              "Business Division, NYU Shanghai Shanghai, China"
+            ]
+          },
+          "authors": [
+            "Luping Sun",
+            "Yuxin Chen",
+            "Xiaona Zheng",
+            "Meng Su",
+            "Xiaoquan (Michael) Zhang"
+          ],
+          "constructs": [
+            "Customer Loyalty",
+            "Repeat Visits"
+          ],
+          "doi": "10.25300/misq/2026/18885",
+          "is_editorial": false,
+          "journal": "MIS Quarterly",
+          "journal_short": "MISQ",
+          "method": "실험",
+          "method_detail": "무작위 현장실험",
+          "pa_related": false,
+          "publication_date": "2026-12-01",
+          "stable_id": "doi:10.25300/misq/2026/18885",
+          "summary_basis": "abstract",
+          "summary_ko": "온라인 소매업체에서 item-based collaborative filtering 추천 시스템의 표시 여부를 무작위 현장실험으로 조작해 고객 충성도와 장기 매출 효과를 분석했다. 추천 상품 매출은 늘었지만 비추천 상품 매출이 줄어 단기 총매출 증가는 제한됐고, 추천 상품에 대한 관심과 반복 방문이 고객 충성도를 높여 추천을 중단하면 장기 매출과 재방문 고객 유지가 감소했다.",
+          "title": "How Do Recommender Systems Benefit Online Retailers in the Long Run? Evidence from a Field Experiment",
+          "topic_area": "디지털정부",
+          "url": "https://doi.org/10.25300/misq/2026/18885"
+        },
+        {
+          "abstract": "Depression is a common mental disorder involving a depressed mood or the loss of pleasure for long periods, which can have serious societal and financial impacts. Social media-based depression detection is an effective method for facilitating early intervention to mitigate these impacts. Because decisions about whether to intervene based on such detection can have significant consequences for individuals, the reliability and interpretability of the detection process are essential. Although a few studies have explained such decisions based on the importance of linguistic or demographic features, these explanations do not directly relate to depression diagnostic criteria that are based on symptoms. To fill this gap, we developed a “focused temporal prototype network” (FTPNet) to detect depression and provide interpretations based on depressive symptoms as well as their temporal distribution. Extensive evaluations using large-scale datasets show that FTPNet outperformed comprehensive benchmark methods with an F1-score of 0.864. Our results also reveal fine-grained and emerging manifestations of depressive symptoms, such as “sharing admiration for a different life,” that are unnoted in traditional depression surveys like the Patient Health Questionnaire-9 (PHQ-9). We further conducted a user study to demonstrate improved interpretability over the benchmark. This study contributes to the information systems literature by introducing an interpretable approach to depression detection that models the temporal distribution of depressive symptoms. In practice, multiple stakeholders, such as social media platforms and volunteers, could apply our approach to identify depressed users and deliver targeted assistance.",
+          "abstract_source": "Crossref",
+          "ai_related": false,
+          "author_affiliations": {
+            "Jiaheng Xie": [
+              "Department of Business Analytics, Operations & Information Technology, Lerner College of Business & Economics University of Delaware, Newark, DE, U.S.A."
+            ],
+            "Junwei Kuang": [
+              "School of Business Administration, South China University of Technology Guangzhou, China"
+            ],
+            "Zhijun Yan": [
+              "School of Management, Beijing Institute of Technology, Beijing",
+              "Social Science Domain, Beijing Institute of Technology, Zhuhai, China"
+            ]
+          },
+          "authors": [
+            "Junwei Kuang",
+            "Jiaheng Xie",
+            "Zhijun Yan"
+          ],
+          "constructs": [
+            "Depression Detection",
+            "Temporal Distribution"
+          ],
+          "doi": "10.25300/misq/2025/18897",
+          "is_editorial": false,
+          "journal": "MIS Quarterly",
+          "journal_short": "MISQ",
+          "method": "실험",
+          "method_detail": "모델 비교 평가",
+          "pa_related": false,
+          "publication_date": "2026-12-01",
+          "stable_id": "doi:10.25300/misq/2025/18897",
+          "summary_basis": "abstract",
+          "summary_ko": "소셜미디어에서 우울증을 탐지할 때 우울 증상과 시간적 분포를 해석 가능한 방식으로 포착할 수 있는지 검토하기 위해 FTPNet을 개발하고 대규모 데이터셋과 사용자 연구로 평가했다. FTPNet은 F1-score 0.864로 벤치마크 방법보다 높은 성능을 보였고, PHQ-9에 없는 ‘다른 삶에 대한 동경 공유’ 같은 세분화된 증상 표현도 식별했으며 벤치마크보다 해석 가능성이 높게 나타났다.",
+          "title": "Symptoms and Their Temporal Distribution: An Interpretable AI Approach for Depression Detection On Social Media",
+          "topic_area": "디지털정부",
+          "url": "https://doi.org/10.25300/misq/2025/18897"
+        },
+        {
+          "abstract": "As new technologies diffuse within an industry, they impact the value of worker skills and, in turn, may influence the mobility of workers between firms in that industry. This effect may be particularly pronounced for individuals with skills that are complementary to these new technologies and therefore in greater demand. In this paper, we investigate the impact of a small set of development tools diffusing within an industry and investigate whether this was associated with an increase in worker mobility for individuals with complementary skills, compared to those with (partly) substitutable ones. Specifically, we studied the diffusion of middleware tools within the video game industry, which made human capital more general by making it industry-specific (rather than firm-specific) and which was complementary to the tasks being performed by creatives (but less so for programmers) in this industry. We exploited the uneven diffusion of these tools across game genres to investigate whether workers experienced greater mobility in the genre where the technologies diffused more broadly. We also found greater mobility between projects that used the same middleware components. We found that the diffusion of these tools was associated with greater mobility for creatives than for programmers. These results are robust to a variety of empirical checks and speak to the impact of broad diffusion of IT tools, which may enable workers to more easily move between companies.",
+          "abstract_source": "Crossref",
+          "ai_related": false,
+          "author_affiliations": {
+            "Hakan Ozalp": [
+              "Amsterdam Business School, University of Amsterdam, Amsterdam, The Netherlands"
+            ],
+            "Milan Miric": [
+              "Marshall School of Business, University of Southern California, Los Angeles, CA, U.S.A."
+            ]
+          },
+          "authors": [
+            "Milan Miric",
+            "Hakan Ozalp"
+          ],
+          "constructs": [
+            "Technology Diffusion",
+            "Human Capital"
+          ],
+          "doi": "10.25300/misq/2026/17887",
+          "is_editorial": false,
+          "journal": "MIS Quarterly",
+          "journal_short": "MISQ",
+          "method": "준실험",
+          "method_detail": "장르별 확산 비교",
+          "pa_related": false,
+          "publication_date": "2026-12-01",
+          "stable_id": "doi:10.25300/misq/2026/17887",
+          "summary_basis": "abstract",
+          "summary_ko": "비디오게임 산업에서 middleware 도구의 장르별 확산이 창작자와 프로그래머의 기업·프로젝트 간 이동성에 미친 영향을, 장르별 확산 차이와 동일 middleware 구성요소를 사용하는 프로젝트 간 이동을 비교해 분석했다. 도구 확산은 프로그래머보다 창작자의 이동 증가와 관련됐고, 동일한 middleware 구성요소를 사용하는 프로젝트 사이에서도 이동성이 더 크게 나타났다.",
+          "title": "Technology Diffusion, Human Capital, and Employee Mobility",
+          "topic_area": "조직·인사",
+          "url": "https://doi.org/10.25300/misq/2026/17887"
+        },
+        {
+          "abstract": "Despite the prevalence of single average ratings on online rating platforms, they mask nuanced insights in online ratings. This paper contributes to the burgeoning literature on this topic by illustrating the importance of critical yet overlooked information obscured by single average ratings: trend information in online ratings. Online ratings are not static; they change over time as product/service quality changes and consumer expectations and preferences shift. The trend information embedded in online ratings enables consumers to go beyond past ratings to extrapolate expected ratings in the future. I focus on this aspect of online ratings and investigate (1) the effects of displaying trends in online ratings on consumer purchase decisions, (2) the mechanism mediating these trend effects, and (3) the situational contingency factors moderating these trend effects. Drawing on psychological momentum theory and four randomized controlled experiments (total n = 2,015), this paper shows that the presence and explicit presentation of trends in online ratings create a psychological momentum experience that sways consumer decisions. It further demonstrates that the potency of these trend effects depends on the trend’s norm alignment, valence, surface forms of online ratings, and trend continuity. I will discuss the contributions of these findings to the research and practice of online ratings.",
+          "abstract_source": "Crossref",
+          "ai_related": false,
+          "author_affiliations": {
+            "Hamed Qahri-Saremi": [
+              "Department of Computer Information Systems, College of Business Colorado State University, Fort Collins, CO, U.S.A."
+            ]
+          },
+          "authors": [
+            "Hamed Qahri-Saremi"
+          ],
+          "constructs": [
+            "Psychological Momentum",
+            "Online Rating Trends"
+          ],
+          "doi": "10.25300/misq/2025/19559",
+          "is_editorial": false,
+          "journal": "MIS Quarterly",
+          "journal_short": "MISQ",
+          "method": "실험",
+          "method_detail": "무작위 통제 실험",
+          "pa_related": false,
+          "publication_date": "2026-12-01",
+          "stable_id": "doi:10.25300/misq/2025/19559",
+          "summary_basis": "abstract",
+          "summary_ko": "온라인 평점 추세를 표시하는 것이 소비자의 구매 결정에 미치는 영향과 그 심리적 기제 및 조절 요인을 네 차례 무작위 통제 실험(n=2,015)으로 검증했다. 평점 추세를 명시적으로 제시하면 심리적 모멘텀 경험이 형성되어 소비자 결정을 흔들었고, 효과의 크기는 추세의 규범 부합성, 정서적 방향, 평점의 표면 형식, 추세의 연속성에 따라 달라졌다.",
+          "title": "The Rise and Fall of Stars: The Swaying Effects of Displaying Online Rating Trends",
+          "topic_area": "디지털정부",
+          "url": "https://doi.org/10.25300/misq/2025/19559"
+        },
+        {
+          "abstract": "Information systems scholars typically frame the delegation of tasks to AI-based bots as a means of improving efficiency and supporting decision-making. Yet when evaluative tasks are delegated to supervisory bots, authority is transferred to them as well. This study examines how such authority, once conferred on bots, is contested and redistributed by humans whose work is subject to the bot’s evaluation. We investigate this process in the context of Wikipedia, an online peer-production community in which an antivandalism bot was given the task of autonomously reverting vandalized, i.e., maliciously edited, contributions. Drawing on the concept of performative authority, we traced how community members negotiated the enactment of the bot’s newfound authority with the bot’s developers through authority-negotiation design moves. We found that these moves were the outcome of a recursive process marked by the redistribution of authority among actors in decisions about vandalism, the institutionalization of structures that shaped influence over authority, and the evolving actions of the bot itself, which triggered renewed contestation over time. Within the context of a peer-production community, our study offers fresh insight into how authority delegated to bots evolves as a dynamic co-creation process after delegation and how humans reclaim authority once it has been ceded to a supervisory bot. We shed light on how humans preserve authority, professional discretion, and the meaningfulness of their work in AI-mediated settings.",
+          "abstract_source": "Crossref",
+          "ai_related": true,
+          "author_affiliations": {
+            "Jason Bennett Thatcher": [
+              "Leeds School of Business, University of Colorado Boulder, Boulder, CO, U.S.A.",
+              "Alliance Manchester Business School, University of Manchester, Manchester, UK"
+            ],
+            "Jörg Weking": [
+              "TUM School for Computation, Information and Technology, Technical University of Munich Munich, Germany"
+            ],
+            "Likoebe M. Maruping": [
+              "Center for Digital Innovation, Department of Computer Information Systems, J. Mack Robinson College of Business Georgia State University, Atlanta, GA, U.S.A."
+            ],
+            "Marek Kowalkiewicz": [
+              "Centre for Future Enterprise, School of Management, Queensland University of Technology Brisbane, Australia"
+            ],
+            "Nadine Kathrin Ostern": [
+              "Centre for Future Enterprise, School of Management, Queensland University of Technology Brisbane, Australia"
+            ]
+          },
+          "authors": [
+            "Nadine Kathrin Ostern",
+            "Likoebe M. Maruping",
+            "Marek Kowalkiewicz",
+            "Jörg Weking",
+            "Jason Bennett Thatcher"
+          ],
+          "constructs": [
+            "Performative Authority",
+            "Authority Negotiation"
+          ],
+          "doi": "10.25300/misq/2026/18708",
+          "is_editorial": false,
+          "journal": "MIS Quarterly",
+          "journal_short": "MISQ",
+          "method": "질적연구",
+          "method_detail": "권한 협상 추적",
+          "pa_related": false,
+          "publication_date": "2026-12-01",
+          "stable_id": "doi:10.25300/misq/2026/18708",
+          "summary_basis": "abstract",
+          "summary_ko": "Wikipedia에서 반달리즘 기여를 자동으로 되돌리도록 위임된 감독 봇의 권한이 개발자와 커뮤니티 구성원 사이에서 어떻게 협상되고 재분배되는지 추적했다. 권한 협상 설계 행위는 반달리즘 판단 권한의 재분배, 영향력을 형성하는 구조의 제도화, 봇의 변화하는 행동이 되풀이되는 과정에서 나타났으며, 인간은 위임한 권한을 다시 주장하면서 재량과 일의 의미를 보존했다.",
+          "title": "When Bots Evaluate Humans: Delegation to Bots and the Reshaping of Authority",
+          "topic_area": "거버넌스·협력",
+          "url": "https://doi.org/10.25300/misq/2026/18708"
+        },
+        {
+          "abstract": "Machine learning has long held intuitive appeal in aiding theory building, owing to its capacity to automatically uncover intricate patterns from vast amounts of observed data. Yet recent literature in organizational research has acknowledged a potential hurdle in utilizing machine learning for theory building: a lack of consistency in the machine learning output. This means that the same machine learning algorithm could learn predictively accurate yet theoretically contradictory patterns when applied to different samples from the same population, or even when run multiple times on the same sample. This article aims to address the fundamental question of whether, when, and how predictive accuracy implies theoretical pertinence in the context of using machine learning to support inductive theory building. Specifically, we offer theoretical arguments to establish the importance of ensuring that a machine learning algorithm’s assumptions regarding input data are properly aligned with the phenomena being studied. Building on these arguments, we develop a 2×2 framework that outlines the conditions under which four distinct types of machine learning algorithms may be better suited to facilitate inductive theory building in behavioral and organizational research.",
+          "abstract_source": "Crossref",
+          "ai_related": false,
+          "author_affiliations": {
+            "Heng Xu": [
+              "Department of Information Technology, Analytics, and Operations, Mendoza College of Business University of Notre Dame, Notre Dame, IN, U.S.A."
+            ],
+            "Mo Wang": [
+              "Department of Management, Warrington College of Business University of Florida, Gainesville, FL, U.S.A."
+            ],
+            "Nan Zhang": [
+              "Department of Information Technology, Analytics, and Operations, Mendoza College of Business University of Notre Dame, Notre Dame, IN, U.S.A."
+            ]
+          },
+          "authors": [
+            "Heng Xu",
+            "Nan Zhang",
+            "Mo Wang"
+          ],
+          "constructs": [
+            "theory building",
+            "predictive accuracy"
+          ],
+          "doi": "10.25300/misq/2025/18900",
+          "is_editorial": false,
+          "journal": "MIS Quarterly",
+          "journal_short": "MISQ",
+          "method": "이론/개념",
+          "method_detail": "개념적 모형",
+          "pa_related": false,
+          "publication_date": "2026-12-01",
+          "stable_id": "doi:10.25300/misq/2025/18900",
+          "summary_basis": "abstract",
+          "summary_ko": "머신러닝의 예측 정확도가 귀납적 이론 구축에서 이론적 적합성을 언제, 어떻게 함의하는지 검토하고, 입력자료에 대한 알고리즘의 가정과 연구 현상의 정렬이 필요하다는 이론적 논거를 제시했다. 이를 바탕으로 행동·조직 연구에서 네 유형의 머신러닝 알고리즘이 이론 구축에 적합한 조건을 제시하는 2×2 틀을 개발했다.",
+          "title": "Why Machine Learning Needs Theoretical Guidance to Support Future Theory Building",
+          "topic_area": "행정이론·윤리",
+          "url": "https://doi.org/10.25300/misq/2025/18900"
+        },
+        {
+          "abstract": "Technology-driven tools, such as augmented reality (AR) and virtual reality (VR), bring products to life in a virtual space for online consumers and are poised to become the new standard. With more effective tools, consumers are more likely to find the products that best meet their needs. While these tools enhance online purchasing decisions, consumers vary in their ability to use them effectively. As e-shopping continues to grow, firms must carefully consider whether and how to offer these tools. In this paper, we analytically study the firm’s (1) tool provision, (2) the optimization of a tool that brings a physical experience to e-shopping, and how they differ depending on (3) the heterogeneity of consumer expertise in using the tool. We also consider (4) pricing decisions, different channel contracts, and (5) the alignment of profits with the platform through which the firm sells its products with respect to tool optimization and tailoring incentives. We find that a tool need not always be perfect; experienced users can be given an imperfect tool. Although optimal effectiveness can be higher when a tool is tailored to inexperienced users, sellers do not pursue this strategy, as it primarily benefits the platform. While the platform does not always have the same incentives as the seller in dimensions such as tool provision, pricing contracts, and tailoring preferences, we find that this misalignment in tailoring preferences can be mitigated for certain product categories. Additionally, our results show that optimal tool effectiveness is always higher under a sell-on contract, making it a potential win-win solution. Furthermore, we demonstrate that tool provision can shift the platform’s preference from a sell-to to a sell-on contract, which generally benefits the seller. Altogether, we show that tool provision should be considered jointly with tailoring to different consumer experience levels. Our results remain robust when accounting for a mix of inexperienced and experienced consumers, product returns, risk-averse consumers, and cost barriers.",
+          "abstract_source": "Crossref",
+          "ai_related": false,
+          "author_affiliations": {
+            "Hongseok Jang": [
+              "Freeman School of Business, Tulane University New Orleans, LA, U.S.A."
+            ],
+            "Kyung Sung Jung": [
+              "Department of Information Systems, Korea University Business School (KUBS), Korea University Seoul, Republic of Korea"
+            ],
+            "Young Kwark": [
+              "Department of Business Information and Analytics, Daniels College of Business, University of Denver, Denver, CO, U.S.A."
+            ]
+          },
+          "authors": [
+            "Hongseok Jang",
+            "Kyung Sung Jung",
+            "Young Kwark"
+          ],
+          "constructs": [
+            "Consumer Expertise",
+            "Contract Design"
+          ],
+          "doi": "10.25300/misq/2026/19254",
+          "is_editorial": false,
+          "journal": "MIS Quarterly",
+          "journal_short": "MISQ",
+          "method": "이론/개념",
+          "method_detail": "분석적 모형",
+          "pa_related": false,
+          "publication_date": "2026-12-01",
+          "stable_id": "doi:10.25300/misq/2026/19254",
+          "summary_basis": "abstract",
+          "summary_ko": "AR·VR 같은 도구의 제공과 최적화가 소비자 전문성의 이질성, 가격 및 계약 유형에 따라 어떻게 달라지는지 분석적 모형으로 검토했다. 경험이 많은 소비자에게는 불완전한 도구를 제공할 수 있고, 초보자 맞춤 최적화는 주로 플랫폼에 이익이 되어 판매자가 추구하지 않았으며, sell-on 계약에서는 도구 효과성이 항상 더 높게 나타났다.",
+          "title": "“Phygital” Experiences: Optimization, Tailoring, and Pricing Contract Strategies on Online Platforms",
+          "topic_area": "재무·예산",
+          "url": "https://doi.org/10.25300/misq/2026/19254"
+        },
+        {
+          "abstract": "ABSTRACT This study offers a new perspective on public service motivation (PSM) by examining its relationship with cumulative physiological stress exposure. We use cumulative cortisol exposure, measured through hair cortisol concentration (HCC), to capture sustained activation of the stress system among municipal officials. While PSM is often viewed as a positive force, prior research also links it to stress and burnout. Rather than treating stress exclusively as an outcome, we examine whether variation in physiological stress exposure is associated with different dimensions of PSM. Using longitudinal survey data, we find a U‐shaped association between cortisol exposure and affective PSM. No significant relationship emerges for nonaffective PSM. These findings suggest that sustained physiological stress exposure may correspond with both lower and higher levels of motivation, depending on its emotional component. By combining biological and attitudinal data, this study highlights the value of integrating neurobiological perspectives into public administration research.",
+          "abstract_source": "Crossref",
+          "ai_related": false,
+          "author_affiliations": {
+            "Christophe De Block": [
+              "Department of Endocrinology, Diabetology and Metabolism Antwerp University Hospital, University of Antwerp Edegem Belgium"
+            ],
+            "Dries Van Doninck": [
+              "Department of Management University of Antwerp Antwerp Belgium"
+            ],
+            "Jan Wynen": [
+              "Department of Management University of Antwerp Antwerp Belgium"
+            ],
+            "Laurence Roosens": [
+              "Laboratory of Clinical Biology Antwerp University Hospital Edegem Belgium"
+            ],
+            "Wouter Vandenabeele": [
+              "Utrecht University &amp; KU Leuven University Utrecht the Netherlands"
+            ]
+          },
+          "authors": [
+            "Jan Wynen",
+            "Wouter Vandenabeele",
+            "Dries Van Doninck",
+            "Laurence Roosens",
+            "Christophe De Block"
+          ],
+          "constructs": [
+            "PSM",
+            "Cortisol Exposure"
+          ],
+          "doi": "10.1111/puar.70244",
+          "is_editorial": false,
+          "journal": "Public Administration Review",
+          "journal_short": "PAR",
+          "method": "서베이",
+          "method_detail": "종단 설문",
+          "pa_related": true,
+          "publication_date": "2026-12-01",
+          "stable_id": "doi:10.1111/puar.70244",
+          "summary_basis": "abstract",
+          "summary_ko": "지방정부 공무원의 누적 생리적 스트레스 노출과 공공봉사동기(PSM)의 관계를 종단 설문자료와 모발 코르티솔 농도(HCC)로 분석했다. 코르티솔 노출과 정서적 PSM 사이에는 U자형 관계가 나타났지만, 비정서적 PSM과는 유의한 관계가 나타나지 않았다.",
+          "title": "Cumulative Physiological Stress Exposure and Public Service Motivation: Evidence From Hair Cortisol Concentrations",
+          "topic_area": "조직·인사",
+          "url": "https://doi.org/10.1111/puar.70244"
+        }
+      ],
+      "status": "prepared"
     }
   },
   "pending": {
@@ -35173,7 +37035,7 @@
         "title": "Titans of Industrial Agriculture: How a Few Giant Corporations Came to Dominate the Farm Sector and Why It Matters",
         "url": "https://doi.org/10.1002/pam.70127"
       },
-      "last_checked_at": "2026-11-30T16:41:37.967640+00:00"
+      "last_checked_at": "2026-12-01T23:35:58.538215+00:00"
     },
     "doi:10.1002/pam.70138": {
       "first_seen_at": "2026-10-28T12:48:28.930203+00:00",
@@ -35188,7 +37050,7 @@
         "title": "Issue Information",
         "url": "https://doi.org/10.1002/pam.70138"
       },
-      "last_checked_at": "2026-11-30T16:41:37.967640+00:00"
+      "last_checked_at": "2026-12-01T23:35:58.538215+00:00"
     },
     "doi:10.1002/pam.70141": {
       "first_seen_at": "2026-10-27T12:06:36.550371+00:00",
@@ -35209,7 +37071,7 @@
         "title": "Democracy in Power: A History of Electrification in the United States",
         "url": "https://doi.org/10.1002/pam.70141"
       },
-      "last_checked_at": "2026-11-30T16:41:37.967640+00:00"
+      "last_checked_at": "2026-12-01T23:35:58.538215+00:00"
     },
     "doi:10.1002/pam.70142": {
       "first_seen_at": "2026-11-14T13:28:37.257982+00:00",
@@ -35224,7 +37086,7 @@
         "title": "Excellence in Refereeing Award Announcement",
         "url": "https://doi.org/10.1002/pam.70142"
       },
-      "last_checked_at": "2026-11-30T16:41:37.967640+00:00"
+      "last_checked_at": "2026-12-01T23:35:58.538215+00:00"
     },
     "doi:10.1002/pam.70145": {
       "first_seen_at": "2026-11-27T16:37:06.391953+00:00",
@@ -35239,7 +37101,7 @@
         "title": "APPAM Announcements",
         "url": "https://doi.org/10.1002/pam.70145"
       },
-      "last_checked_at": "2026-11-30T16:41:37.967640+00:00"
+      "last_checked_at": "2026-12-01T23:35:58.538215+00:00"
     },
     "doi:10.1002/smj.70058": {
       "first_seen_at": "2026-11-11T02:29:12.970223+00:00",
@@ -35254,7 +37116,7 @@
         "title": "Issue Information",
         "url": "https://doi.org/10.1002/smj.70058"
       },
-      "last_checked_at": "2026-11-30T16:41:37.967640+00:00"
+      "last_checked_at": "2026-12-01T23:35:58.538215+00:00"
     },
     "doi:10.1002/smj.70059": {
       "first_seen_at": "2026-11-11T02:29:12.970223+00:00",
@@ -35269,7 +37131,7 @@
         "title": "Issue Information",
         "url": "https://doi.org/10.1002/smj.70059"
       },
-      "last_checked_at": "2026-11-30T16:41:37.967640+00:00"
+      "last_checked_at": "2026-12-01T23:35:58.538215+00:00"
     },
     "doi:10.1007/s11109-026-10212-0": {
       "first_seen_at": "2026-10-25T11:21:30.815109+00:00",
@@ -35294,7 +37156,7 @@
         "title": "Do Political Elites Evaluate Election Outcomes More Favourably than Citizens? Evidence from Parallel Surveys",
         "url": "https://doi.org/10.1007/s11109-026-10212-0"
       },
-      "last_checked_at": "2026-11-30T16:41:37.967640+00:00"
+      "last_checked_at": "2026-12-01T23:35:58.538215+00:00"
     },
     "doi:10.1007/s11109-026-10222-y": {
       "first_seen_at": "2026-11-20T15:24:54.225756+00:00",
@@ -35315,7 +37177,109 @@
         "title": "Punishment for Being Posh? Politicians’ Lifestyle Cues, Class Signals, and Voter Evaluations",
         "url": "https://doi.org/10.1007/s11109-026-10222-y"
       },
-      "last_checked_at": "2026-11-30T16:41:37.967640+00:00"
+      "last_checked_at": "2026-12-01T23:35:58.538215+00:00"
+    },
+    "doi:10.1016/j.chb.2026.109082": {
+      "first_seen_at": "2026-12-01T23:35:58.538215+00:00",
+      "item": {
+        "author_affiliations": {
+          "Jianping Liang": [
+            "Sun Yat-sen University"
+          ],
+          "Liwei Zhang": [
+            "Sun Yat-sen University"
+          ],
+          "Xiaoyu Zhou": [
+            "Sun Yat-sen University"
+          ],
+          "Yuxuan Chu": [
+            "Sun Yat-sen University"
+          ]
+        },
+        "authors": [
+          "Xiaoyu Zhou",
+          "Yuxuan Chu",
+          "Liwei Zhang",
+          "Jianping Liang"
+        ],
+        "doi": "10.1016/j.chb.2026.109082",
+        "journal": "Computers in Human Behavior",
+        "journal_short": "CHB",
+        "publication_date": "2026-12-01",
+        "stable_id": "doi:10.1016/j.chb.2026.109082",
+        "title": "Too tired to be judged by humans: Social jetlag increases preference for AI through social anxiety",
+        "url": "https://doi.org/10.1016/j.chb.2026.109082"
+      },
+      "last_checked_at": "2026-12-01T23:35:58.538215+00:00"
+    },
+    "doi:10.1016/j.chb.2026.109109": {
+      "first_seen_at": "2026-12-01T23:35:58.538215+00:00",
+      "item": {
+        "author_affiliations": {
+          "Katelyn Smith": [
+            "University of Massachusetts Lowell"
+          ],
+          "Neil Shortland": [
+            "University of Massachusetts Lowell"
+          ]
+        },
+        "authors": [
+          "Neil Shortland",
+          "Katelyn Smith"
+        ],
+        "doi": "10.1016/j.chb.2026.109109",
+        "journal": "Computers in Human Behavior",
+        "journal_short": "CHB",
+        "publication_date": "2026-12-01",
+        "stable_id": "doi:10.1016/j.chb.2026.109109",
+        "title": "Uncanny valley: Reinforcement sensitivity theory and vulnerability to influence by artificial intelligence-generated images online",
+        "url": "https://doi.org/10.1016/j.chb.2026.109109"
+      },
+      "last_checked_at": "2026-12-01T23:35:58.538215+00:00"
+    },
+    "doi:10.1016/j.chb.2026.109111": {
+      "first_seen_at": "2026-12-01T23:35:58.538215+00:00",
+      "item": {
+        "author_affiliations": {
+          "Lei Mingpeng": [
+            "Guangxi University"
+          ],
+          "Xu Zengzhan": [
+            "Guangxi University"
+          ]
+        },
+        "authors": [
+          "Xu Zengzhan",
+          "Lei Mingpeng"
+        ],
+        "doi": "10.1016/j.chb.2026.109111",
+        "journal": "Computers in Human Behavior",
+        "journal_short": "CHB",
+        "publication_date": "2026-12-01",
+        "stable_id": "doi:10.1016/j.chb.2026.109111",
+        "title": "The impact of affordances for emotional human–chatbot interaction on users’ willingness to self-disclose",
+        "url": "https://doi.org/10.1016/j.chb.2026.109111"
+      },
+      "last_checked_at": "2026-12-01T23:35:58.538215+00:00"
+    },
+    "doi:10.1016/j.chb.2026.109265": {
+      "first_seen_at": "2026-12-01T23:35:58.538215+00:00",
+      "item": {
+        "author_affiliations": {},
+        "authors": [
+          "Faria Huq",
+          "Elijah L. Claggett",
+          "Hirokazu Shirado"
+        ],
+        "doi": "10.1016/j.chb.2026.109265",
+        "journal": "Computers in Human Behavior",
+        "journal_short": "CHB",
+        "publication_date": "2026-12-01",
+        "stable_id": "doi:10.1016/j.chb.2026.109265",
+        "title": "AI-mediated communication can reduce opinion-based network segregation",
+        "url": "https://doi.org/10.1016/j.chb.2026.109265"
+      },
+      "last_checked_at": "2026-12-01T23:35:58.538215+00:00"
     },
     "doi:10.1016/j.giq.2026.102161": {
       "first_seen_at": "2026-09-01T15:27:42.583028+00:00",
@@ -35350,7 +37314,7 @@
         "title": "Building trust through messaging and new e-government services in Kenya",
         "url": "https://doi.org/10.1016/j.giq.2026.102161"
       },
-      "last_checked_at": "2026-11-30T16:41:37.967640+00:00"
+      "last_checked_at": "2026-12-01T23:35:58.538215+00:00"
     },
     "doi:10.1016/j.giq.2026.102172": {
       "first_seen_at": "2026-09-01T15:27:42.583028+00:00",
@@ -35371,7 +37335,110 @@
         "title": "Digital resilience in delivering public services. A conceptual model",
         "url": "https://doi.org/10.1016/j.giq.2026.102172"
       },
-      "last_checked_at": "2026-11-30T16:41:37.967640+00:00"
+      "last_checked_at": "2026-12-01T23:35:58.538215+00:00"
+    },
+    "doi:10.1016/j.giq.2026.102174": {
+      "first_seen_at": "2026-12-01T23:35:58.538215+00:00",
+      "item": {
+        "author_affiliations": {
+          "Chuanshen Qin": [
+            "Shanghai Jiao Tong University"
+          ],
+          "Jingjing Li": [
+            "Shanghai Jiao Tong University"
+          ],
+          "Lan Xue": [
+            "Tsinghua University"
+          ]
+        },
+        "authors": [
+          "Jingjing Li",
+          "Chuanshen Qin",
+          "Lan Xue"
+        ],
+        "doi": "10.1016/j.giq.2026.102174",
+        "journal": "Government Information Quarterly",
+        "journal_short": "GIQ",
+        "publication_date": "2026-12-01",
+        "stable_id": "doi:10.1016/j.giq.2026.102174",
+        "title": "Does AI erode street-level discretion? A mixed-methods study on automated decision-making in China's tax authorities",
+        "url": "https://doi.org/10.1016/j.giq.2026.102174"
+      },
+      "last_checked_at": "2026-12-01T23:35:58.538215+00:00"
+    },
+    "doi:10.1016/j.giq.2026.102189": {
+      "first_seen_at": "2026-12-01T23:35:58.538215+00:00",
+      "item": {
+        "author_affiliations": {
+          "Tzuhao Chen": [
+            "Florida International University"
+          ]
+        },
+        "authors": [
+          "Tzuhao Chen",
+          "J. Ramon Gil-Garcia",
+          "Mila Gasco-Hernandez"
+        ],
+        "doi": "10.1016/j.giq.2026.102189",
+        "journal": "Government Information Quarterly",
+        "journal_short": "GIQ",
+        "publication_date": "2026-12-01",
+        "stable_id": "doi:10.1016/j.giq.2026.102189",
+        "title": "Citizens' perceptions of accountability in AI-based public sector decision making",
+        "url": "https://doi.org/10.1016/j.giq.2026.102189"
+      },
+      "last_checked_at": "2026-12-01T23:35:58.538215+00:00"
+    },
+    "doi:10.1016/j.giq.2026.102190": {
+      "first_seen_at": "2026-12-01T23:35:58.538215+00:00",
+      "item": {
+        "author_affiliations": {
+          "Dae Woong Lee": [
+            "Kangwon National University"
+          ]
+        },
+        "authors": [
+          "Dae Woong Lee",
+          "Da Sol Lee"
+        ],
+        "doi": "10.1016/j.giq.2026.102190",
+        "journal": "Government Information Quarterly",
+        "journal_short": "GIQ",
+        "publication_date": "2026-12-01",
+        "stable_id": "doi:10.1016/j.giq.2026.102190",
+        "title": "Do data-driven decision-making factors enhance policy capacity? Examining the moderating role of data utilization capability",
+        "url": "https://doi.org/10.1016/j.giq.2026.102190"
+      },
+      "last_checked_at": "2026-12-01T23:35:58.538215+00:00"
+    },
+    "doi:10.1016/j.giq.2026.102191": {
+      "first_seen_at": "2026-12-01T23:35:58.538215+00:00",
+      "item": {
+        "author_affiliations": {
+          "Cíntia Melchiori": [
+            "Escola de Administração de Empresas de São Paulo"
+          ],
+          "Fernando Burgos": [
+            "Escola de Administração de Empresas de São Paulo"
+          ],
+          "Maria Alexandra Cunha": [
+            "Escola de Administração de Empresas de São Paulo"
+          ]
+        },
+        "authors": [
+          "Cíntia Melchiori",
+          "Maria Alexandra Cunha",
+          "Fernando Burgos"
+        ],
+        "doi": "10.1016/j.giq.2026.102191",
+        "journal": "Government Information Quarterly",
+        "journal_short": "GIQ",
+        "publication_date": "2026-12-01",
+        "stable_id": "doi:10.1016/j.giq.2026.102191",
+        "title": "Ambivalent experiences in digital social services: An interpretative phenomenological analysis of disadvantaged women's interaction with digital welfare",
+        "url": "https://doi.org/10.1016/j.giq.2026.102191"
+      },
+      "last_checked_at": "2026-12-01T23:35:58.538215+00:00"
     },
     "doi:10.1037/apl0001426.supp": {
       "first_seen_at": "2026-11-11T02:29:12.970223+00:00",
@@ -35386,7 +37453,7 @@
         "title": "Supplemental Material for On Criterion Weighting to Reduce Adverse Impact",
         "url": "https://doi.org/10.1037/apl0001426.supp"
       },
-      "last_checked_at": "2026-11-30T16:41:37.967640+00:00"
+      "last_checked_at": "2026-12-01T23:35:58.538215+00:00"
     },
     "doi:10.1037/apl0001435.supp": {
       "first_seen_at": "2026-11-30T16:41:37.967640+00:00",
@@ -35401,7 +37468,7 @@
         "title": "Supplemental Material for Blessing in Disguise: Membership Change and Human Capital Resource Utilization",
         "url": "https://doi.org/10.1037/apl0001435.supp"
       },
-      "last_checked_at": "2026-11-30T16:41:37.967640+00:00"
+      "last_checked_at": "2026-12-01T23:35:58.538215+00:00"
     },
     "doi:10.1037/apl0001437.supp": {
       "first_seen_at": "2026-11-23T18:01:44.296307+00:00",
@@ -35416,7 +37483,7 @@
         "title": "Supplemental Material for Revisiting the Assumption of a Self-Regulatory Loop: A Cross-Lagged Study of the Relationship Between Role Ambiguity and Feedback Seeking",
         "url": "https://doi.org/10.1037/apl0001437.supp"
       },
-      "last_checked_at": "2026-11-30T16:41:37.967640+00:00"
+      "last_checked_at": "2026-12-01T23:35:58.538215+00:00"
     },
     "doi:10.1037/apl0001442.supp": {
       "first_seen_at": "2026-11-11T02:29:12.970223+00:00",
@@ -35431,26 +37498,7 @@
         "title": "Supplemental Material for A Meta-Analysis of Three Decades of Construct Measurement Research on Situational Judgment Tests: Toward a Balance Between Construct Clarity and Predictive Power",
         "url": "https://doi.org/10.1037/apl0001442.supp"
       },
-      "last_checked_at": "2026-11-30T16:41:37.967640+00:00"
-    },
-    "doi:10.1037/apl0001446": {
-      "first_seen_at": "2026-11-30T16:41:37.967640+00:00",
-      "item": {
-        "author_affiliations": {},
-        "authors": [
-          "Liyan Xi",
-          "Filip Lievens",
-          "Qingxiong (Derek) Weng"
-        ],
-        "doi": "10.1037/apl0001446",
-        "journal": "Journal of Applied Psychology",
-        "journal_short": "JAP",
-        "publication_date": "2026-11-30",
-        "stable_id": "doi:10.1037/apl0001446",
-        "title": "Are situational judgment tests really less fakable? A meta-analysis.",
-        "url": "https://doi.org/10.1037/apl0001446"
-      },
-      "last_checked_at": "2026-11-30T16:41:37.967640+00:00"
+      "last_checked_at": "2026-12-01T23:35:58.538215+00:00"
     },
     "doi:10.1037/apl0001446.supp": {
       "first_seen_at": "2026-11-19T15:42:45.728772+00:00",
@@ -35465,7 +37513,7 @@
         "title": "Supplemental Material for Are Situational Judgment Tests Really Less Fakable? A Meta-Analysis",
         "url": "https://doi.org/10.1037/apl0001446.supp"
       },
-      "last_checked_at": "2026-11-30T16:41:37.967640+00:00"
+      "last_checked_at": "2026-12-01T23:35:58.538215+00:00"
     },
     "doi:10.1037/apl0001448.supp": {
       "first_seen_at": "2026-11-30T16:41:37.967640+00:00",
@@ -35480,7 +37528,7 @@
         "title": "Supplemental Material for Continuous-Time Mega-Analyses of Short-Term Reciprocal Relationships Between Job Stressors and Affect",
         "url": "https://doi.org/10.1037/apl0001448.supp"
       },
-      "last_checked_at": "2026-11-30T16:41:37.967640+00:00"
+      "last_checked_at": "2026-12-01T23:35:58.538215+00:00"
     },
     "doi:10.1037/apl0001456.supp": {
       "first_seen_at": "2026-11-30T16:41:37.967640+00:00",
@@ -35495,7 +37543,7 @@
         "title": "Supplemental Material for Exploring the Asymmetric Reciprocal Relationship Between Job Attitudes and Performance: A 50-Year Continuous Time Meta-Analysis of Panel Studies",
         "url": "https://doi.org/10.1037/apl0001456.supp"
       },
-      "last_checked_at": "2026-11-30T16:41:37.967640+00:00"
+      "last_checked_at": "2026-12-01T23:35:58.538215+00:00"
     },
     "doi:10.1037/pspa0000505.supp": {
       "first_seen_at": "2026-11-11T02:29:12.970223+00:00",
@@ -35510,7 +37558,7 @@
         "title": "Supplemental Material for A Systematic Investigation of Age–Gender Intersectional Stereotypes and Their Consequences",
         "url": "https://doi.org/10.1037/pspa0000505.supp"
       },
-      "last_checked_at": "2026-11-30T16:41:37.967640+00:00"
+      "last_checked_at": "2026-12-01T23:35:58.538215+00:00"
     },
     "doi:10.1037/pspi0000537.supp": {
       "first_seen_at": "2026-11-11T02:29:12.970223+00:00",
@@ -35525,7 +37573,7 @@
         "title": "Supplemental Material for Individual, Interpersonal, and Socioeconomic Predictors of Divorce: A 12-Year Prospective Study",
         "url": "https://doi.org/10.1037/pspi0000537.supp"
       },
-      "last_checked_at": "2026-11-30T16:41:37.967640+00:00"
+      "last_checked_at": "2026-12-01T23:35:58.538215+00:00"
     },
     "doi:10.1037/pspi0000538.supp": {
       "first_seen_at": "2026-11-11T02:29:12.970223+00:00",
@@ -35540,7 +37588,7 @@
         "title": "Supplemental Material for The More, the Better? Evidence of Parallel Growth in Intergroup Contact Quantity and Quality Over Time",
         "url": "https://doi.org/10.1037/pspi0000538.supp"
       },
-      "last_checked_at": "2026-11-30T16:41:37.967640+00:00"
+      "last_checked_at": "2026-12-01T23:35:58.538215+00:00"
     },
     "doi:10.1037/pspp0000620.supp": {
       "first_seen_at": "2026-11-11T02:29:12.970223+00:00",
@@ -35555,7 +37603,7 @@
         "title": "Supplemental Material for Navigating Divorce and Partner Bereavement: Personality and Trajectories of Change in Life Satisfaction and Mental Health",
         "url": "https://doi.org/10.1037/pspp0000620.supp"
       },
-      "last_checked_at": "2026-11-30T16:41:37.967640+00:00"
+      "last_checked_at": "2026-12-01T23:35:58.538215+00:00"
     },
     "doi:10.1037/pspp0000623.supp": {
       "first_seen_at": "2026-11-11T02:29:12.970223+00:00",
@@ -35570,7 +37618,7 @@
         "title": "Supplemental Material for Examining the Gender-Equality Paradox in Values Using a New Measure of Value-Based Gender Typicality",
         "url": "https://doi.org/10.1037/pspp0000623.supp"
       },
-      "last_checked_at": "2026-11-30T16:41:37.967640+00:00"
+      "last_checked_at": "2026-12-01T23:35:58.538215+00:00"
     },
     "doi:10.1037/pspp0000627.supp": {
       "first_seen_at": "2026-11-11T02:29:12.970223+00:00",
@@ -35585,7 +37633,7 @@
         "title": "Supplemental Material for The Structure and History of English Words That Describe People",
         "url": "https://doi.org/10.1037/pspp0000627.supp"
       },
-      "last_checked_at": "2026-11-30T16:41:37.967640+00:00"
+      "last_checked_at": "2026-12-01T23:35:58.538215+00:00"
     },
     "doi:10.1038/d41586-026-03578-y": {
       "first_seen_at": "2026-11-11T14:17:32.796666+00:00",
@@ -35602,7 +37650,7 @@
         "title": "The public trusts scientists with AI — more than it does anyone else",
         "url": "https://doi.org/10.1038/d41586-026-03578-y"
       },
-      "last_checked_at": "2026-11-30T16:41:37.967640+00:00"
+      "last_checked_at": "2026-12-01T23:35:58.538215+00:00"
     },
     "doi:10.1038/s41562-026-02639-6": {
       "first_seen_at": "2026-11-11T14:17:32.796666+00:00",
@@ -35655,7 +37703,7 @@
         "title": "AI ‘slop’ is a social judgement",
         "url": "https://doi.org/10.1038/s41562-026-02639-6"
       },
-      "last_checked_at": "2026-11-30T16:41:37.967640+00:00"
+      "last_checked_at": "2026-12-01T23:35:58.538215+00:00"
     },
     "doi:10.1038/s41562-026-02644-9": {
       "first_seen_at": "2026-11-26T16:51:00.526607+00:00",
@@ -35676,7 +37724,7 @@
         "title": "Exposure matters more than persuasiveness for digital mass persuasion",
         "url": "https://doi.org/10.1038/s41562-026-02644-9"
       },
-      "last_checked_at": "2026-11-30T16:41:37.967640+00:00"
+      "last_checked_at": "2026-12-01T23:35:58.538215+00:00"
     },
     "doi:10.1038/s41562-026-02646-7": {
       "first_seen_at": "2026-11-26T16:51:00.526607+00:00",
@@ -35697,66 +37745,7 @@
         "title": "Deepfakes pollute digital space and need upstream safeguards",
         "url": "https://doi.org/10.1038/s41562-026-02646-7"
       },
-      "last_checked_at": "2026-11-30T16:41:37.967640+00:00"
-    },
-    "doi:10.1080/10967494.2026.2744427": {
-      "first_seen_at": "2026-11-30T16:41:37.967640+00:00",
-      "item": {
-        "author_affiliations": {
-          "Canyu Gao": [
-            "Rutgers University-Newark"
-          ],
-          "Kaifeng Yang": [
-            "Rutgers University-Newark",
-            "Renmin University of China"
-          ]
-        },
-        "authors": [
-          "Canyu Gao",
-          "Kaifeng Yang"
-        ],
-        "doi": "10.1080/10967494.2026.2744427",
-        "journal": "International Public Management Journal",
-        "journal_short": "IPMJ",
-        "publication_date": "2026-11-30",
-        "stable_id": "doi:10.1080/10967494.2026.2744427",
-        "title": "Identity threat and affective commitment after reorganization: the moderating role of public service motivation among Chinese firefighters",
-        "url": "https://doi.org/10.1080/10967494.2026.2744427"
-      },
-      "last_checked_at": "2026-11-30T16:41:37.967640+00:00"
-    },
-    "doi:10.1080/10967494.2026.2760986": {
-      "first_seen_at": "2026-11-30T16:41:37.967640+00:00",
-      "item": {
-        "author_affiliations": {
-          "Christian Vandenberghe": [
-            "HEC Montréal"
-          ],
-          "Kathleen Bentein": [
-            "ESG-UQAM"
-          ],
-          "Marie-Ève Lapalme": [
-            "ESG-UQAM"
-          ],
-          "Sylvie Guerrero": [
-            "ESG-UQAM"
-          ]
-        },
-        "authors": [
-          "Marie-Ève Lapalme",
-          "Sylvie Guerrero",
-          "Kathleen Bentein",
-          "Christian Vandenberghe"
-        ],
-        "doi": "10.1080/10967494.2026.2760986",
-        "journal": "International Public Management Journal",
-        "journal_short": "IPMJ",
-        "publication_date": "2026-11-30",
-        "stable_id": "doi:10.1080/10967494.2026.2760986",
-        "title": "Reading red tape differently: how leader-employee (mis)alignment shapes mission valence",
-        "url": "https://doi.org/10.1080/10967494.2026.2760986"
-      },
-      "last_checked_at": "2026-11-30T16:41:37.967640+00:00"
+      "last_checked_at": "2026-12-01T23:35:58.538215+00:00"
     },
     "doi:10.1086/736804": {
       "first_seen_at": "2026-10-01T13:08:20.983834+00:00",
@@ -35785,7 +37774,7 @@
         "title": "Special Interest Trade-Offs: Campaign Finance Reforms and Religious Influence in Politics in Brazil",
         "url": "https://doi.org/10.1086/736804"
       },
-      "last_checked_at": "2026-11-30T16:41:37.967640+00:00"
+      "last_checked_at": "2026-12-01T23:35:58.538215+00:00"
     },
     "doi:10.1086/743911": {
       "first_seen_at": "2026-08-31T18:00:06.600986+00:00",
@@ -35805,7 +37794,7 @@
         "title": "Politicians and Daughters: A Large-Sample Preregistered Multiverse Test",
         "url": "https://doi.org/10.1086/743911"
       },
-      "last_checked_at": "2026-11-30T16:41:37.967640+00:00"
+      "last_checked_at": "2026-12-01T23:35:58.538215+00:00"
     },
     "doi:10.1086/743912": {
       "first_seen_at": "2026-08-31T18:00:06.600986+00:00",
@@ -35822,7 +37811,7 @@
         "title": "On Republican Domination: Weibo as History and Concept",
         "url": "https://doi.org/10.1086/743912"
       },
-      "last_checked_at": "2026-11-30T16:41:37.967640+00:00"
+      "last_checked_at": "2026-12-01T23:35:58.538215+00:00"
     },
     "doi:10.1086/744063": {
       "first_seen_at": "2026-09-15T11:41:33.512995+00:00",
@@ -35839,7 +37828,7 @@
         "title": "The Politics of Criminalized Places: Aggressive Policing and Political Mobilization",
         "url": "https://doi.org/10.1086/744063"
       },
-      "last_checked_at": "2026-11-30T16:41:37.967640+00:00"
+      "last_checked_at": "2026-12-01T23:35:58.538215+00:00"
     },
     "doi:10.1086/744064": {
       "first_seen_at": "2026-09-15T11:41:33.512995+00:00",
@@ -35857,7 +37846,7 @@
         "title": "What's in a name? Name recognition, place-based identities, and candidate success",
         "url": "https://doi.org/10.1086/744064"
       },
-      "last_checked_at": "2026-11-30T16:41:37.967640+00:00"
+      "last_checked_at": "2026-12-01T23:35:58.538215+00:00"
     },
     "doi:10.1086/744128": {
       "first_seen_at": "2026-09-30T12:30:45.555578+00:00",
@@ -35874,7 +37863,7 @@
         "title": "Exclusionary Backlash to Job Loss: Evidence from Germany",
         "url": "https://doi.org/10.1086/744128"
       },
-      "last_checked_at": "2026-11-30T16:41:37.967640+00:00"
+      "last_checked_at": "2026-12-01T23:35:58.538215+00:00"
     },
     "doi:10.1086/744218": {
       "first_seen_at": "2026-09-30T12:30:45.555578+00:00",
@@ -35893,7 +37882,7 @@
         "title": "Consequential histories: A field experiment at the US Holocaust Memorial Museum",
         "url": "https://doi.org/10.1086/744218"
       },
-      "last_checked_at": "2026-11-30T16:41:37.967640+00:00"
+      "last_checked_at": "2026-12-01T23:35:58.538215+00:00"
     },
     "doi:10.1086/744219": {
       "first_seen_at": "2026-09-30T12:30:45.555578+00:00",
@@ -35911,7 +37900,7 @@
         "title": "The Evolution of Collective Action: Evidence from Mexico",
         "url": "https://doi.org/10.1086/744219"
       },
-      "last_checked_at": "2026-11-30T16:41:37.967640+00:00"
+      "last_checked_at": "2026-12-01T23:35:58.538215+00:00"
     },
     "doi:10.1086/744221": {
       "first_seen_at": "2026-09-30T12:30:45.555578+00:00",
@@ -35930,7 +37919,7 @@
         "title": "Surveil Thy Neighbor: Priming Policy Preferences and Support for State Surveillance",
         "url": "https://doi.org/10.1086/744221"
       },
-      "last_checked_at": "2026-11-30T16:41:37.967640+00:00"
+      "last_checked_at": "2026-12-01T23:35:58.538215+00:00"
     },
     "doi:10.1086/744412": {
       "first_seen_at": "2026-10-14T11:47:57.221501+00:00",
@@ -35948,7 +37937,7 @@
         "title": "“Rights Talk” Can Inhibit Persuasion and Compromise",
         "url": "https://doi.org/10.1086/744412"
       },
-      "last_checked_at": "2026-11-30T16:41:37.967640+00:00"
+      "last_checked_at": "2026-12-01T23:35:58.538215+00:00"
     },
     "doi:10.1086/744414": {
       "first_seen_at": "2026-10-14T11:47:57.221501+00:00",
@@ -35965,7 +37954,7 @@
         "title": "The Ground of Judgment",
         "url": "https://doi.org/10.1086/744414"
       },
-      "last_checked_at": "2026-11-30T16:41:37.967640+00:00"
+      "last_checked_at": "2026-12-01T23:35:58.538215+00:00"
     },
     "doi:10.1086/744415": {
       "first_seen_at": "2026-10-14T11:47:57.221501+00:00",
@@ -35984,7 +37973,7 @@
         "title": "Diffuse Review, Diminished Accountability: Public Reactions to Judicial Checks on Executives",
         "url": "https://doi.org/10.1086/744415"
       },
-      "last_checked_at": "2026-11-30T16:41:37.967640+00:00"
+      "last_checked_at": "2026-12-01T23:35:58.538215+00:00"
     },
     "doi:10.1086/744573": {
       "first_seen_at": "2026-10-21T11:44:33.182624+00:00",
@@ -36002,7 +37991,7 @@
         "title": "The Distinctive Nature of Non-Partisanship: How Independents Pursue and Prioritize Political Information",
         "url": "https://doi.org/10.1086/744573"
       },
-      "last_checked_at": "2026-11-30T16:41:37.967640+00:00"
+      "last_checked_at": "2026-12-01T23:35:58.538215+00:00"
     },
     "doi:10.1086/744871": {
       "first_seen_at": "2026-11-11T02:29:12.970223+00:00",
@@ -36019,7 +38008,7 @@
         "title": "Running in Context: Marginalization, Political Ambition, and Candidate Emergence",
         "url": "https://doi.org/10.1086/744871"
       },
-      "last_checked_at": "2026-11-30T16:41:37.967640+00:00"
+      "last_checked_at": "2026-12-01T23:35:58.538215+00:00"
     },
     "doi:10.1086/744929": {
       "first_seen_at": "2026-11-14T13:28:37.257982+00:00",
@@ -36066,7 +38055,7 @@
         "title": "Political Unfriending on Facebook: Evidence from over 180 Million Users",
         "url": "https://doi.org/10.1086/744929"
       },
-      "last_checked_at": "2026-11-30T16:41:37.967640+00:00"
+      "last_checked_at": "2026-12-01T23:35:58.538215+00:00"
     },
     "doi:10.1086/744971": {
       "first_seen_at": "2026-11-17T15:57:19.481357+00:00",
@@ -36085,7 +38074,79 @@
         "title": "Breaking the Legal Stalemate: How Membership Changes and Position Uncertainty Shift Attorney Strategies at the U.S. Supreme Court",
         "url": "https://doi.org/10.1086/744971"
       },
-      "last_checked_at": "2026-11-30T16:41:37.967640+00:00"
+      "last_checked_at": "2026-12-01T23:35:58.538215+00:00"
+    },
+    "doi:10.1086/745129": {
+      "first_seen_at": "2026-12-01T23:35:58.538215+00:00",
+      "item": {
+        "author_affiliations": {},
+        "authors": [
+          "Byron D'Andra Orey"
+        ],
+        "doi": "10.1086/745129",
+        "journal": "The Journal of Politics",
+        "journal_short": "JOP",
+        "publication_date": "2026-12-01",
+        "stable_id": "doi:10.1086/745129",
+        "title": "Two Warring Ideals: In-group Resentment, Racial Solidarity, and Black Racial Conservatism",
+        "url": "https://doi.org/10.1086/745129"
+      },
+      "last_checked_at": "2026-12-01T23:35:58.538215+00:00"
+    },
+    "doi:10.1086/745130": {
+      "first_seen_at": "2026-12-01T23:35:58.538215+00:00",
+      "item": {
+        "author_affiliations": {},
+        "authors": [
+          "Elias Dinas",
+          "Anna Getmansky",
+          "Biljana Meiske",
+          "Julian Wucherpfennig"
+        ],
+        "doi": "10.1086/745130",
+        "journal": "The Journal of Politics",
+        "journal_short": "JOP",
+        "publication_date": "2026-12-01",
+        "stable_id": "doi:10.1086/745130",
+        "title": "A Grip on the Mind: Stereotypes and Information Recognition Failure",
+        "url": "https://doi.org/10.1086/745130"
+      },
+      "last_checked_at": "2026-12-01T23:35:58.538215+00:00"
+    },
+    "doi:10.1086/745199": {
+      "first_seen_at": "2026-12-01T23:35:58.538215+00:00",
+      "item": {
+        "author_affiliations": {},
+        "authors": [
+          "Logan Strother"
+        ],
+        "doi": "10.1086/745199",
+        "journal": "The Journal of Politics",
+        "journal_short": "JOP",
+        "publication_date": "2026-12-01",
+        "stable_id": "doi:10.1086/745199",
+        "title": "Supreme Court Policymaking and the Limits of Electoral Accountability",
+        "url": "https://doi.org/10.1086/745199"
+      },
+      "last_checked_at": "2026-12-01T23:35:58.538215+00:00"
+    },
+    "doi:10.1086/745200": {
+      "first_seen_at": "2026-12-01T23:35:58.538215+00:00",
+      "item": {
+        "author_affiliations": {},
+        "authors": [
+          "Yesola Kweon",
+          "Hanzhang Liu"
+        ],
+        "doi": "10.1086/745200",
+        "journal": "The Journal of Politics",
+        "journal_short": "JOP",
+        "publication_date": "2026-12-01",
+        "stable_id": "doi:10.1086/745200",
+        "title": "Trusting an Authoritarian Government without Women? Gender Representation and Regime Legitimacy in China",
+        "url": "https://doi.org/10.1086/745200"
+      },
+      "last_checked_at": "2026-12-01T23:35:58.538215+00:00"
     },
     "doi:10.1093/poq/nfag065": {
       "first_seen_at": "2026-08-27T21:01:23.767507+00:00",
@@ -36106,7 +38167,7 @@
         "title": "Larry M. Bartels and Katherine J. Cramer. The Politics of Social Change: From the Sixties to the Present Through the Eyes of a Generation",
         "url": "https://doi.org/10.1093/poq/nfag065"
       },
-      "last_checked_at": "2026-11-30T16:41:37.967640+00:00"
+      "last_checked_at": "2026-12-01T23:35:58.538215+00:00"
     },
     "doi:10.1111/pops.70156": {
       "first_seen_at": "2026-10-01T13:08:20.983834+00:00",
@@ -36121,7 +38182,7 @@
         "title": "Issue Information",
         "url": "https://doi.org/10.1111/pops.70156"
       },
-      "last_checked_at": "2026-11-30T16:41:37.967640+00:00"
+      "last_checked_at": "2026-12-01T23:35:58.538215+00:00"
     },
     "doi:10.1111/psj.70163": {
       "first_seen_at": "2026-08-29T15:37:50.345702+00:00",
@@ -36136,7 +38197,7 @@
         "title": "Issue Information",
         "url": "https://doi.org/10.1111/psj.70163"
       },
-      "last_checked_at": "2026-11-30T16:41:37.967640+00:00"
+      "last_checked_at": "2026-12-01T23:35:58.538215+00:00"
     },
     "doi:10.1111/puar.70170": {
       "first_seen_at": "2026-08-12T11:57:06.455809+00:00",
@@ -36157,7 +38218,7 @@
         "title": "Public Administration in the 21st Century: A Global South Perspective, 2nd ed. By RumkiBasu, London: Routledge, 2025. 182 pp.",
         "url": "https://doi.org/10.1111/puar.70170"
       },
-      "last_checked_at": "2026-11-30T16:41:37.967640+00:00"
+      "last_checked_at": "2026-12-01T23:35:58.538215+00:00"
     },
     "doi:10.1111/puar.70182": {
       "first_seen_at": "2026-08-28T21:21:22.563180+00:00",
@@ -36172,7 +38233,7 @@
         "title": "American Society for Public Administration Code of Ethics",
         "url": "https://doi.org/10.1111/puar.70182"
       },
-      "last_checked_at": "2026-11-30T16:41:37.967640+00:00"
+      "last_checked_at": "2026-12-01T23:35:58.538215+00:00"
     },
     "doi:10.1111/puar.70183": {
       "first_seen_at": "2026-08-28T21:21:22.563180+00:00",
@@ -36187,7 +38248,61 @@
         "title": "Celebrating 86 Years",
         "url": "https://doi.org/10.1111/puar.70183"
       },
-      "last_checked_at": "2026-11-30T16:41:37.967640+00:00"
+      "last_checked_at": "2026-12-01T23:35:58.538215+00:00"
+    },
+    "doi:10.25300/misq/2026/504e1": {
+      "first_seen_at": "2026-12-01T23:35:58.538215+00:00",
+      "item": {
+        "author_affiliations": {},
+        "authors": [
+          "Susan Brown"
+        ],
+        "doi": "10.25300/misq/2026/504e1",
+        "journal": "MIS Quarterly",
+        "journal_short": "MISQ",
+        "publication_date": "2026-12-01",
+        "stable_id": "doi:10.25300/misq/2026/504e1",
+        "title": "Editor’s Comments",
+        "url": "https://doi.org/10.25300/misq/2026/504e1"
+      },
+      "last_checked_at": "2026-12-01T23:35:58.538215+00:00"
+    },
+    "doi:10.5465/annals.2022.0199": {
+      "first_seen_at": "2026-12-01T23:35:58.538215+00:00",
+      "item": {
+        "author_affiliations": {
+          "Ashley Fulmer": [
+            "Georgia State University"
+          ],
+          "Jeewon Gwak": [
+            "Georgia State University"
+          ],
+          "Leigh Anne Liu": [
+            "Georgia State University"
+          ],
+          "Nicole Gillespie": [
+            "University of Melbourne"
+          ],
+          "Sung Hyoun Hong": [
+            "Georgia State University"
+          ]
+        },
+        "authors": [
+          "Ashley Fulmer",
+          "Nicole Gillespie",
+          "Jeewon Gwak",
+          "Sung Hyoun Hong",
+          "Leigh Anne Liu"
+        ],
+        "doi": "10.5465/annals.2022.0199",
+        "journal": "Academy of Management Annals",
+        "journal_short": "AMA",
+        "publication_date": "2026-12-01",
+        "stable_id": "doi:10.5465/annals.2022.0199",
+        "title": "Navigating Vulnerability at Work: Conceptual Clarification and an Integrated Framework",
+        "url": "https://doi.org/10.5465/annals.2022.0199"
+      },
+      "last_checked_at": "2026-12-01T23:35:58.538215+00:00"
     }
   },
   "skipped": {
@@ -36196,6 +38311,12 @@
       "journal": "Proceedings of the National Academy of Sciences",
       "reason": "not_ai",
       "title": "Short-term flexibility and long-term stability in models of mind perception"
+    },
+    "doi:10.1073/pnas.2631358123": {
+      "checked_at": "2026-12-01T23:35:58.538215+00:00",
+      "journal": "Proceedings of the National Academy of Sciences",
+      "reason": "not_ai",
+      "title": "Errors in AI and human reasoning"
     }
   },
   "version": 1
