@@ -128,6 +128,14 @@
       "sent_at": "2026-11-28T16:54:49.165224+00:00",
       "title": "Can Organ Allocation Policy Changes Improve Pediatric Kidney Transplant Outcomes? Evidence From Share 35"
     },
+    "doi:10.1002/pam.70146": {
+      "batch_id": "2026-12-01-dcb2b374c8c0b92e",
+      "doi": "10.1002/pam.70146",
+      "journal": "Journal of Policy Analysis and Management",
+      "publication_date": "2026-12-01",
+      "sent_at": "2026-12-01T23:51:05.506654+00:00",
+      "title": "Forever Chemicals, Finite Trust: PFAS Detection and the Shift in California's Drinking Water Choices"
+    },
     "doi:10.1002/smj.70140": {
       "batch_id": "2026-11-28-f48b7c13b5c2835e-resend-recent-20261128T164450Z",
       "doi": "10.1002/smj.70140",
@@ -440,6 +448,38 @@
       "sent_at": "2026-11-27T16:46:46.769125+00:00",
       "title": "Conceptions of Democracy and Affective Polarization: Evidence from Political Social Distance in Europe"
     },
+    "doi:10.1016/j.chb.2026.109093": {
+      "batch_id": "2026-12-01-dcb2b374c8c0b92e",
+      "doi": "10.1016/j.chb.2026.109093",
+      "journal": "Computers in Human Behavior",
+      "publication_date": "2026-12-01",
+      "sent_at": "2026-12-01T23:51:05.506654+00:00",
+      "title": "Enhancing human detection of real and hyperrealistic AI-generated faces"
+    },
+    "doi:10.1016/j.chb.2026.109096": {
+      "batch_id": "2026-12-01-dcb2b374c8c0b92e",
+      "doi": "10.1016/j.chb.2026.109096",
+      "journal": "Computers in Human Behavior",
+      "publication_date": "2026-12-01",
+      "sent_at": "2026-12-01T23:51:05.506654+00:00",
+      "title": "Empathy in leadership communication: Experimental evidence from two vignette studies on AI's role in message improvement and observers' perceptions"
+    },
+    "doi:10.1016/j.chb.2026.109113": {
+      "batch_id": "2026-12-01-dcb2b374c8c0b92e",
+      "doi": "10.1016/j.chb.2026.109113",
+      "journal": "Computers in Human Behavior",
+      "publication_date": "2026-12-01",
+      "sent_at": "2026-12-01T23:51:05.506654+00:00",
+      "title": "AI disclosure formats and user responses to AI-generated video: Evidence from a cross-national experiment"
+    },
+    "doi:10.1016/j.chb.2026.109120": {
+      "batch_id": "2026-12-01-dcb2b374c8c0b92e",
+      "doi": "10.1016/j.chb.2026.109120",
+      "journal": "Computers in Human Behavior",
+      "publication_date": "2026-12-01",
+      "sent_at": "2026-12-01T23:51:05.506654+00:00",
+      "title": "Substratism: Conceptualizing and measuring moral bias against AI"
+    },
     "doi:10.1016/j.giq.2026.102149": {
       "batch_id": "2026-09-01-1560b88b8d2d7127",
       "doi": "10.1016/j.giq.2026.102149",
@@ -559,6 +599,70 @@
       "publication_date": "2026-09-01",
       "sent_at": "2026-09-02T15:13:16.383214+00:00",
       "title": "AI ambivalence and digital civic engagement: Dual pathways of hindrance and capability development"
+    },
+    "doi:10.1016/j.giq.2026.102173": {
+      "batch_id": "2026-12-01-dcb2b374c8c0b92e",
+      "doi": "10.1016/j.giq.2026.102173",
+      "journal": "Government Information Quarterly",
+      "publication_date": "2026-12-01",
+      "sent_at": "2026-12-01T23:51:05.506654+00:00",
+      "title": "Digital transformation in the global south: Balancing risks and building resilience"
+    },
+    "doi:10.1016/j.giq.2026.102185": {
+      "batch_id": "2026-12-01-dcb2b374c8c0b92e",
+      "doi": "10.1016/j.giq.2026.102185",
+      "journal": "Government Information Quarterly",
+      "publication_date": "2026-12-01",
+      "sent_at": "2026-12-01T23:51:05.506654+00:00",
+      "title": "The paradox of experience: Public procurement and delivery timelines across digital solution types"
+    },
+    "doi:10.1016/j.giq.2026.102186": {
+      "batch_id": "2026-12-01-dcb2b374c8c0b92e",
+      "doi": "10.1016/j.giq.2026.102186",
+      "journal": "Government Information Quarterly",
+      "publication_date": "2026-12-01",
+      "sent_at": "2026-12-01T23:51:05.506654+00:00",
+      "title": "Shared digital leadership in government: a roles and competencies study"
+    },
+    "doi:10.1016/j.giq.2026.102187": {
+      "batch_id": "2026-12-01-dcb2b374c8c0b92e",
+      "doi": "10.1016/j.giq.2026.102187",
+      "journal": "Government Information Quarterly",
+      "publication_date": "2026-12-01",
+      "sent_at": "2026-12-01T23:51:05.506654+00:00",
+      "title": "Self-reinforcing barriers to municipal digital government: A system dynamics perspective"
+    },
+    "doi:10.1016/j.giq.2026.102188": {
+      "batch_id": "2026-12-01-dcb2b374c8c0b92e",
+      "doi": "10.1016/j.giq.2026.102188",
+      "journal": "Government Information Quarterly",
+      "publication_date": "2026-12-01",
+      "sent_at": "2026-12-01T23:51:05.506654+00:00",
+      "title": "Mandating business-to-government data sharing for public interest: Coalitions and their policy beliefs in the shaping of the EU Data Act"
+    },
+    "doi:10.1016/j.giq.2026.102192": {
+      "batch_id": "2026-12-01-dcb2b374c8c0b92e",
+      "doi": "10.1016/j.giq.2026.102192",
+      "journal": "Government Information Quarterly",
+      "publication_date": "2026-12-01",
+      "sent_at": "2026-12-01T23:51:05.506654+00:00",
+      "title": "A perceived tax on privacy? AI misuse concerns as legitimacy deficits in mandatory governance"
+    },
+    "doi:10.1016/j.giq.2026.102193": {
+      "batch_id": "2026-12-01-dcb2b374c8c0b92e",
+      "doi": "10.1016/j.giq.2026.102193",
+      "journal": "Government Information Quarterly",
+      "publication_date": "2026-12-01",
+      "sent_at": "2026-12-01T23:51:05.506654+00:00",
+      "title": "Decoding AI sovereignty"
+    },
+    "doi:10.1016/j.giq.2026.102194": {
+      "batch_id": "2026-12-01-dcb2b374c8c0b92e",
+      "doi": "10.1016/j.giq.2026.102194",
+      "journal": "Government Information Quarterly",
+      "publication_date": "2026-12-01",
+      "sent_at": "2026-12-01T23:51:05.506654+00:00",
+      "title": "Detecting digital dependence: Inferring government use of hyperscale cloud from internet infrastructure data"
     },
     "doi:10.1017/pan.2026.10052": {
       "batch_id": "2026-10-06-5276ba1beeee03e4",
@@ -776,6 +880,14 @@
       "sent_at": "2026-10-08T13:32:22.735438+00:00",
       "title": "The Idea of a Counter-Structure: Rethinking Collective Action against Climate Injustice"
     },
+    "doi:10.1017/s0003055426101932": {
+      "batch_id": "2026-12-01-dcb2b374c8c0b92e",
+      "doi": "10.1017/s0003055426101932",
+      "journal": "American Political Science Review",
+      "publication_date": "2026-12-01",
+      "sent_at": "2026-12-01T23:51:05.506654+00:00",
+      "title": "Do Incumbents Still Enjoy a Financial Advantage?"
+    },
     "doi:10.1017/s0003055426101944": {
       "batch_id": "2026-10-13-a80e628f8ac1e1af",
       "doi": "10.1017/s0003055426101944",
@@ -856,6 +968,14 @@
       "sent_at": "2026-10-11T12:52:08.286961+00:00",
       "title": "Presidential Investment in the Administrative State – ERRATUM"
     },
+    "doi:10.1017/s0003055426102056": {
+      "batch_id": "2026-12-01-dcb2b374c8c0b92e",
+      "doi": "10.1017/s0003055426102056",
+      "journal": "American Political Science Review",
+      "publication_date": "2026-12-01",
+      "sent_at": "2026-12-01T23:51:05.506654+00:00",
+      "title": "From Ballot Box to Cabinet Table: Electoral Trajectories and Government Participation in Multiparty Democracies"
+    },
     "doi:10.1017/s000305542610207x": {
       "batch_id": "2026-10-28-76e232541b4242da",
       "doi": "10.1017/s000305542610207x",
@@ -871,6 +991,14 @@
       "publication_date": "2026-10-19",
       "sent_at": "2026-10-19T13:15:38.309437+00:00",
       "title": "On Liberalism’s Global Career: Dadabhai Naoroji and Representative Government"
+    },
+    "doi:10.1017/s0003055426102093": {
+      "batch_id": "2026-12-01-dcb2b374c8c0b92e",
+      "doi": "10.1017/s0003055426102093",
+      "journal": "American Political Science Review",
+      "publication_date": "2026-12-01",
+      "sent_at": "2026-12-01T23:51:05.506654+00:00",
+      "title": "Birds of a Feather Collude Together: Subnational Alignment and Corruption"
     },
     "doi:10.1017/s000305542610210x": {
       "batch_id": "2026-10-19-215b2057a24ea84e",
@@ -919,6 +1047,70 @@
       "publication_date": "2026-11-19",
       "sent_at": "2026-11-19T15:53:19.638200+00:00",
       "title": "The Limit of Nature: Thucydides and the Politics of Theory"
+    },
+    "doi:10.1037/apl0001376": {
+      "batch_id": "2026-12-01-dcb2b374c8c0b92e",
+      "doi": "10.1037/apl0001376",
+      "journal": "Journal of Applied Psychology",
+      "publication_date": "2026-12-01",
+      "sent_at": "2026-12-01T23:51:05.506654+00:00",
+      "title": "Reducing shrinkage in diversity tradeoff curves for personnel selection: Comparing local validity studies, meta-analysis, and Bayes analysis."
+    },
+    "doi:10.1037/apl0001379": {
+      "batch_id": "2026-12-01-dcb2b374c8c0b92e",
+      "doi": "10.1037/apl0001379",
+      "journal": "Journal of Applied Psychology",
+      "publication_date": "2026-12-01",
+      "sent_at": "2026-12-01T23:51:05.506654+00:00",
+      "title": "Bridging a gap in meta-analytical practices: A superior approach for converting standardized beta weights to correlations."
+    },
+    "doi:10.1037/apl0001380": {
+      "batch_id": "2026-12-01-dcb2b374c8c0b92e",
+      "doi": "10.1037/apl0001380",
+      "journal": "Journal of Applied Psychology",
+      "publication_date": "2026-12-01",
+      "sent_at": "2026-12-01T23:51:05.506654+00:00",
+      "title": "They’ll conform anyway: A motivation stereotype perspective on the exploitation of Asian employees."
+    },
+    "doi:10.1037/apl0001384": {
+      "batch_id": "2026-12-01-dcb2b374c8c0b92e",
+      "doi": "10.1037/apl0001384",
+      "journal": "Journal of Applied Psychology",
+      "publication_date": "2026-12-01",
+      "sent_at": "2026-12-01T23:51:05.506654+00:00",
+      "title": "Resocialization as a lens to understanding workplace reentry transitions: An integrative conceptual review."
+    },
+    "doi:10.1037/apl0001388": {
+      "batch_id": "2026-12-01-dcb2b374c8c0b92e",
+      "doi": "10.1037/apl0001388",
+      "journal": "Journal of Applied Psychology",
+      "publication_date": "2026-12-01",
+      "sent_at": "2026-12-01T23:51:05.506654+00:00",
+      "title": "Reciprocal relationships between personality traits and job satisfaction? A continuous time approach with two investigations."
+    },
+    "doi:10.1037/apl0001389": {
+      "batch_id": "2026-12-01-dcb2b374c8c0b92e",
+      "doi": "10.1037/apl0001389",
+      "journal": "Journal of Applied Psychology",
+      "publication_date": "2026-12-01",
+      "sent_at": "2026-12-01T23:51:05.506654+00:00",
+      "title": "Transformational leadership in context: A meta-analysis of 40 years of research."
+    },
+    "doi:10.1037/apl0001391": {
+      "batch_id": "2026-12-01-dcb2b374c8c0b92e",
+      "doi": "10.1037/apl0001391",
+      "journal": "Journal of Applied Psychology",
+      "publication_date": "2026-12-01",
+      "sent_at": "2026-12-01T23:51:05.506654+00:00",
+      "title": "Understanding the intersection of gender and cognitive ability on interpersonal outcomes: A multistudy investigation."
+    },
+    "doi:10.1037/apl0001394": {
+      "batch_id": "2026-12-01-dcb2b374c8c0b92e",
+      "doi": "10.1037/apl0001394",
+      "journal": "Journal of Applied Psychology",
+      "publication_date": "2026-12-01",
+      "sent_at": "2026-12-01T23:51:05.506654+00:00",
+      "title": "From road to rage: Why commute demands are associated with interpersonal counterproductive work behaviors (and what to do about it)."
     },
     "doi:10.1037/apl0001422": {
       "batch_id": "2026-11-10-418e643876e0e943-resend-20261111T030859Z-resend-20261111T032511Z",
@@ -975,6 +1167,14 @@
       "publication_date": "2026-11-12",
       "sent_at": "2026-11-14T21:19:08.147291+00:00",
       "title": "From patient to purpose: How a cancer diagnosis creates existential liminality to motivate crafting for work-related generativity."
+    },
+    "doi:10.1037/apl0001446": {
+      "batch_id": "2026-12-01-dcb2b374c8c0b92e",
+      "doi": "10.1037/apl0001446",
+      "journal": "Journal of Applied Psychology",
+      "publication_date": "2026-11-30",
+      "sent_at": "2026-12-01T23:51:05.506654+00:00",
+      "title": "Are situational judgment tests really less fakable? A meta-analysis."
     },
     "doi:10.1037/pspi0000537": {
       "batch_id": "2026-11-10-418e643876e0e943-resend-20261111T030859Z-resend-20261111T032511Z",
@@ -1752,6 +1952,14 @@
       "sent_at": "2026-10-01T13:22:13.347574+00:00",
       "title": "From human touch to aI-based self-service: antecedents of business users’ switching intention in government-to-business services"
     },
+    "doi:10.1080/10967494.2026.2744427": {
+      "batch_id": "2026-12-01-dcb2b374c8c0b92e",
+      "doi": "10.1080/10967494.2026.2744427",
+      "journal": "International Public Management Journal",
+      "publication_date": "2026-11-30",
+      "sent_at": "2026-12-01T23:51:05.506654+00:00",
+      "title": "Identity threat and affective commitment after reorganization: the moderating role of public service motivation among Chinese firefighters"
+    },
     "doi:10.1080/10967494.2026.2758171": {
       "batch_id": "2026-11-22-b56a96bb7f807c25",
       "doi": "10.1080/10967494.2026.2758171",
@@ -1759,6 +1967,14 @@
       "publication_date": "2026-11-19",
       "sent_at": "2026-11-22T14:40:39.618301+00:00",
       "title": "Representative bureaucracy and the career trajectories of female STEM students: a retrospective interview study"
+    },
+    "doi:10.1080/10967494.2026.2760986": {
+      "batch_id": "2026-12-01-dcb2b374c8c0b92e",
+      "doi": "10.1080/10967494.2026.2760986",
+      "journal": "International Public Management Journal",
+      "publication_date": "2026-11-30",
+      "sent_at": "2026-12-01T23:51:05.506654+00:00",
+      "title": "Reading red tape differently: how leader-employee (mis)alignment shapes mission valence"
     },
     "doi:10.1080/14719037.2026.2708842": {
       "batch_id": "2026-08-08-2d7215eaa0cc04f8-resend-20260808T072605Z",
@@ -3320,6 +3536,14 @@
       "sent_at": "2026-11-28T16:54:49.165224+00:00",
       "title": "Linking Women’s Equality With Government Integrity: Can Gender Budgeting Curb Corruption?"
     },
+    "doi:10.1111/gove.70167": {
+      "batch_id": "2026-12-01-dcb2b374c8c0b92e",
+      "doi": "10.1111/gove.70167",
+      "journal": "Governance",
+      "publication_date": "2026-11-30",
+      "sent_at": "2026-12-01T23:51:05.506654+00:00",
+      "title": "State Capture in Latin America: A New Measurement Proposal and Evidence (2012–2024)"
+    },
     "doi:10.1111/padm.70076": {
       "batch_id": "2026-08-07-e44e788bbaf25d83-resend-20260807T091716Z-resend-20260807T092548Z",
       "doi": "10.1111/padm.70076",
@@ -4408,6 +4632,14 @@
       "sent_at": "2026-11-30T16:51:13.325862+00:00",
       "title": "Media Reactions to Municipal Financial Performance: The Role of Informal and Formal Reference Points"
     },
+    "doi:10.1111/puar.70244": {
+      "batch_id": "2026-12-01-dcb2b374c8c0b92e",
+      "doi": "10.1111/puar.70244",
+      "journal": "Public Administration Review",
+      "publication_date": "2026-12-01",
+      "sent_at": "2026-12-01T23:51:05.506654+00:00",
+      "title": "Cumulative Physiological Stress Exposure and Public Service Motivation: Evidence From Hair Cortisol Concentrations"
+    },
     "doi:10.1111/puar.70245": {
       "batch_id": "2026-11-29-d975045c44958418",
       "doi": "10.1111/puar.70245",
@@ -5320,6 +5552,126 @@
       "sent_at": "2026-11-14T21:19:08.147291+00:00",
       "title": "Can Voluntary Corporate Transparency Curb Corruption? Community-Level Evidence from Oil and Gas Fields in Africa"
     },
+    "doi:10.25300/misq/2025/17699": {
+      "batch_id": "2026-12-01-dcb2b374c8c0b92e",
+      "doi": "10.25300/misq/2025/17699",
+      "journal": "MIS Quarterly",
+      "publication_date": "2026-12-01",
+      "sent_at": "2026-12-01T23:51:05.506654+00:00",
+      "title": "Curbing Excessive Smartphone Use Through Precommitment Apps: A Multiple Discrete-Continuous Extreme Value Approach"
+    },
+    "doi:10.25300/misq/2025/18827": {
+      "batch_id": "2026-12-01-dcb2b374c8c0b92e",
+      "doi": "10.25300/misq/2025/18827",
+      "journal": "MIS Quarterly",
+      "publication_date": "2026-12-01",
+      "sent_at": "2026-12-01T23:51:05.506654+00:00",
+      "title": "Alert for Alerts: How Investment Price Tracking Alerts Affect Retail Investors"
+    },
+    "doi:10.25300/misq/2025/18897": {
+      "batch_id": "2026-12-01-dcb2b374c8c0b92e",
+      "doi": "10.25300/misq/2025/18897",
+      "journal": "MIS Quarterly",
+      "publication_date": "2026-12-01",
+      "sent_at": "2026-12-01T23:51:05.506654+00:00",
+      "title": "Symptoms and Their Temporal Distribution: An Interpretable AI Approach for Depression Detection On Social Media"
+    },
+    "doi:10.25300/misq/2025/18900": {
+      "batch_id": "2026-12-01-dcb2b374c8c0b92e",
+      "doi": "10.25300/misq/2025/18900",
+      "journal": "MIS Quarterly",
+      "publication_date": "2026-12-01",
+      "sent_at": "2026-12-01T23:51:05.506654+00:00",
+      "title": "Why Machine Learning Needs Theoretical Guidance to Support Future Theory Building"
+    },
+    "doi:10.25300/misq/2025/19559": {
+      "batch_id": "2026-12-01-dcb2b374c8c0b92e",
+      "doi": "10.25300/misq/2025/19559",
+      "journal": "MIS Quarterly",
+      "publication_date": "2026-12-01",
+      "sent_at": "2026-12-01T23:51:05.506654+00:00",
+      "title": "The Rise and Fall of Stars: The Swaying Effects of Displaying Online Rating Trends"
+    },
+    "doi:10.25300/misq/2026/17840": {
+      "batch_id": "2026-12-01-dcb2b374c8c0b92e",
+      "doi": "10.25300/misq/2026/17840",
+      "journal": "MIS Quarterly",
+      "publication_date": "2026-12-01",
+      "sent_at": "2026-12-01T23:51:05.506654+00:00",
+      "title": "Can I Touch Your Code? The Effects of Programming Style on Open Source Software Development"
+    },
+    "doi:10.25300/misq/2026/17887": {
+      "batch_id": "2026-12-01-dcb2b374c8c0b92e",
+      "doi": "10.25300/misq/2026/17887",
+      "journal": "MIS Quarterly",
+      "publication_date": "2026-12-01",
+      "sent_at": "2026-12-01T23:51:05.506654+00:00",
+      "title": "Technology Diffusion, Human Capital, and Employee Mobility"
+    },
+    "doi:10.25300/misq/2026/18349": {
+      "batch_id": "2026-12-01-dcb2b374c8c0b92e",
+      "doi": "10.25300/misq/2026/18349",
+      "journal": "MIS Quarterly",
+      "publication_date": "2026-12-01",
+      "sent_at": "2026-12-01T23:51:05.506654+00:00",
+      "title": "Digital Resilience as a Process of Relational Resourcing"
+    },
+    "doi:10.25300/misq/2026/18683": {
+      "batch_id": "2026-12-01-dcb2b374c8c0b92e",
+      "doi": "10.25300/misq/2026/18683",
+      "journal": "MIS Quarterly",
+      "publication_date": "2026-12-01",
+      "sent_at": "2026-12-01T23:51:05.506654+00:00",
+      "title": "Bots With Empathy: Reactance Against Emotion-Aware AI Agents In Customer Service"
+    },
+    "doi:10.25300/misq/2026/18708": {
+      "batch_id": "2026-12-01-dcb2b374c8c0b92e",
+      "doi": "10.25300/misq/2026/18708",
+      "journal": "MIS Quarterly",
+      "publication_date": "2026-12-01",
+      "sent_at": "2026-12-01T23:51:05.506654+00:00",
+      "title": "When Bots Evaluate Humans: Delegation to Bots and the Reshaping of Authority"
+    },
+    "doi:10.25300/misq/2026/18885": {
+      "batch_id": "2026-12-01-dcb2b374c8c0b92e",
+      "doi": "10.25300/misq/2026/18885",
+      "journal": "MIS Quarterly",
+      "publication_date": "2026-12-01",
+      "sent_at": "2026-12-01T23:51:05.506654+00:00",
+      "title": "How Do Recommender Systems Benefit Online Retailers in the Long Run? Evidence from a Field Experiment"
+    },
+    "doi:10.25300/misq/2026/18998": {
+      "batch_id": "2026-12-01-dcb2b374c8c0b92e",
+      "doi": "10.25300/misq/2026/18998",
+      "journal": "MIS Quarterly",
+      "publication_date": "2026-12-01",
+      "sent_at": "2026-12-01T23:51:05.506654+00:00",
+      "title": "Action Trigger Specificity and Its Impact on Information Retrieval by Social Media Bots"
+    },
+    "doi:10.25300/misq/2026/19073": {
+      "batch_id": "2026-12-01-dcb2b374c8c0b92e",
+      "doi": "10.25300/misq/2026/19073",
+      "journal": "MIS Quarterly",
+      "publication_date": "2026-12-01",
+      "sent_at": "2026-12-01T23:51:05.506654+00:00",
+      "title": "Can Business Intelligence Help Companies Avoid Compliance Troubles?"
+    },
+    "doi:10.25300/misq/2026/19254": {
+      "batch_id": "2026-12-01-dcb2b374c8c0b92e",
+      "doi": "10.25300/misq/2026/19254",
+      "journal": "MIS Quarterly",
+      "publication_date": "2026-12-01",
+      "sent_at": "2026-12-01T23:51:05.506654+00:00",
+      "title": "“Phygital” Experiences: Optimization, Tailoring, and Pricing Contract Strategies on Online Platforms"
+    },
+    "doi:10.25300/misq/2026/19977": {
+      "batch_id": "2026-12-01-dcb2b374c8c0b92e",
+      "doi": "10.25300/misq/2026/19977",
+      "journal": "MIS Quarterly",
+      "publication_date": "2026-12-01",
+      "sent_at": "2026-12-01T23:51:05.506654+00:00",
+      "title": "Going Back to Basics: A Call for Interpretive Research To Interpret Meaning"
+    },
     "doi:10.30636/jbpa.91.400": {
       "batch_id": "2026-11-10-418e643876e0e943-resend-20261111T030859Z-resend-20261111T032511Z",
       "doi": "10.30636/jbpa.91.400",
@@ -5327,6 +5679,22 @@
       "publication_date": "2026-11-05",
       "sent_at": "2026-11-11T03:27:06.737718+00:00",
       "title": "Who Gets to Coproduce? Frontline Discretion and the Interpretation of Client Performance Information"
+    },
+    "doi:10.30636/jbpa.91.435": {
+      "batch_id": "2026-12-01-dcb2b374c8c0b92e",
+      "doi": "10.30636/jbpa.91.435",
+      "journal": "Journal of Behavioral Public Administration",
+      "publication_date": "2026-12-01",
+      "sent_at": "2026-12-01T23:51:05.506654+00:00",
+      "title": "Credible Nulls in Close-Election Regression Discontinuity: Mayoral Ideology and Municipal Social Spending in Brazil"
+    },
+    "doi:10.30636/jbpa.91.437": {
+      "batch_id": "2026-12-01-dcb2b374c8c0b92e",
+      "doi": "10.30636/jbpa.91.437",
+      "journal": "Journal of Behavioral Public Administration",
+      "publication_date": "2026-12-01",
+      "sent_at": "2026-12-01T23:51:05.506654+00:00",
+      "title": "Sex of Federal Managers and Observed Differences in Performance Pay Equality"
     },
     "doi:10.5465/amj.2024.0699": {
       "batch_id": "2026-11-14-0ee96efc673753b5-resend-recent-20261114T211039Z",
@@ -37012,7 +37380,8 @@
           "url": "https://doi.org/10.1111/puar.70244"
         }
       ],
-      "status": "prepared"
+      "sent_at": "2026-12-01T23:51:05.506654+00:00",
+      "status": "sent"
     }
   },
   "pending": {
