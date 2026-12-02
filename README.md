@@ -145,6 +145,28 @@ to an address on that domain.
 Under the repository's **Settings → Actions → General → Workflow permissions**, **Read and write
 permissions** must be allowed so that Actions can commit the delivery ledger.
 
+## External scheduler
+
+A free scheduler such as [cron-job.org](https://cron-job.org) starts the daily delivery on time by
+calling the GitHub API at 6:40 a.m. Eastern Time.
+
+1. Create a fine-grained personal access token at **GitHub → Settings → Developer settings →
+   Personal access tokens → Fine-grained tokens**. Under **Repository access** choose only this
+   repository, and under **Repository permissions** set **Actions** to **Read and write**. Nothing
+   else is needed. Fine-grained tokens expire, so note the date and renew it before then.
+2. In the scheduler, create a job with:
+   - URL: `https://api.github.com/repos/SangwonJu/pa-journal-digest/actions/workflows/daily-digest.yml/dispatches`
+   - Method: `POST`
+   - Headers: `Authorization: Bearer <token>`, `Accept: application/vnd.github+json`,
+     `X-GitHub-Api-Version: 2022-11-28`, `Content-Type: application/json`
+   - Body: `{"ref": "main", "inputs": {"scheduled": "true"}}`
+   - Schedule: every day at 06:40, time zone `America/New_York`
+3. A successful call returns HTTP `204` and a new run appears in the Actions tab within seconds.
+
+`scheduled=true` makes the run behave exactly like a scheduled one: it sends for real, skips the
+rebuild options, and goes through the once-a-day guard. Keep the token only in the scheduler; never
+paste it into code, commits, issues, or chats.
+
 ## First run
 
 1. In the Actions tab, select **Daily PA Journal Digest**.
@@ -169,12 +191,13 @@ If a job stops after the send request but before the ledger commit, the batch is
 `prepared` state. Within 24 hours it is retried safely with the same Resend idempotency key. After 24
 hours, automatic sending stops.
 
-GitHub has been starting scheduled runs 7–12 hours late (in late November 2026, emails arrived
-between about 9:30 a.m. and 1:40 p.m. ET), so the workflow is scheduled three times, at 12:05,
-12:25, and 12:45 a.m. Eastern Time, just after midnight so that every run still falls on the same
-Eastern date. The cron entries use `timezone: "America/New_York"`, so they follow daylight saving
-time. When a new scheduled run starts, any earlier run still in progress is cancelled so runs do
-not pile up. Only the first successful run sends; later runs exit through the once-a-day guard.
+GitHub's own schedule is best effort, and it has been starting runs 9–18 hours late (the 12:05 a.m.
+run on 2026-12-01 started at 6:35 p.m.). The daily delivery is therefore started by an external
+scheduler (see [External scheduler](#external-scheduler)) at 6:40 a.m. Eastern Time. The cron
+entries at 12:05, 12:25, and 12:45 a.m. Eastern Time stay as a backup; they use
+`timezone: "America/New_York"`, so they follow daylight saving time. A run that starts while another
+is in progress waits for it rather than cancelling it, so a delivery is never cut off midway. Only
+the first successful run of the day sends; later runs exit through the once-a-day guard.
 
 If you confirm in the Resend dashboard that the email was not delivered:
 

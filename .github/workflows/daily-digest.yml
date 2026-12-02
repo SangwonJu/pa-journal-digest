@@ -1,5 +1,9 @@
 name: Daily PA Journal Digest
 
+# GitHub starts scheduled runs many hours late (9-18 hours in late November 2026), so the
+# daily delivery is started by an external scheduler at 6:40 a.m. ET through workflow_dispatch
+# with scheduled=true. The cron entries stay as a backup; the once-a-day guard stops a
+# second email.
 on:
   schedule:
     - cron: "5 0 * * *"
@@ -10,6 +14,11 @@ on:
       timezone: "America/New_York"
   workflow_dispatch:
     inputs:
+      scheduled:
+        description: Run as the daily scheduled delivery (sends email once a day; used by the external scheduler)
+        required: false
+        default: false
+        type: boolean
       dry_run:
         description: Render a preview without changing state or sending email
         required: true
@@ -41,7 +50,7 @@ permissions:
 
 concurrency:
   group: pa-journal-digest-delivery
-  cancel-in-progress: true
+  cancel-in-progress: false
 
 jobs:
   digest:
@@ -71,20 +80,20 @@ jobs:
         id: prepare
         shell: bash
         run: |
-          if [[ "${{ github.event_name == 'workflow_dispatch' && inputs.backfill_archive }}" == "true" ]]; then
+          if [[ "${{ github.event_name == 'workflow_dispatch' && !inputs.scheduled && inputs.backfill_archive }}" == "true" ]]; then
             pa-digest backfill-archive
           else
             args=(prepare --lookback-days "${{ inputs.lookback_days || '7' }}")
-            if [[ "${{ github.event_name == 'workflow_dispatch' && inputs.dry_run }}" == "true" ]]; then
+            if [[ "${{ github.event_name == 'workflow_dispatch' && inputs.dry_run && !inputs.scheduled }}" == "true" ]]; then
               args+=(--dry-run)
             fi
-            if [[ "${{ github.event_name == 'workflow_dispatch' && inputs.resend_latest }}" == "true" ]]; then
+            if [[ "${{ github.event_name == 'workflow_dispatch' && !inputs.scheduled && inputs.resend_latest }}" == "true" ]]; then
               args+=(--resend-latest)
             fi
-            if [[ "${{ github.event_name == 'workflow_dispatch' && inputs.include_sent }}" == "true" ]]; then
+            if [[ "${{ github.event_name == 'workflow_dispatch' && !inputs.scheduled && inputs.include_sent }}" == "true" ]]; then
               args+=(--include-sent)
             fi
-            if [[ "${{ github.event_name }}" == "schedule" ]]; then
+            if [[ "${{ github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.scheduled) }}" == "true" ]]; then
               args+=(--daily-once)
             fi
             pa-digest "${args[@]}"
@@ -101,7 +110,7 @@ jobs:
           retention-days: 7
 
       - name: Persist prepared state
-        if: (steps.prepare.outputs.has_batch == 'true' || steps.prepare.outputs.state_changed == 'true') && !(github.event_name == 'workflow_dispatch' && inputs.dry_run)
+        if: (steps.prepare.outputs.has_batch == 'true' || steps.prepare.outputs.state_changed == 'true') && !(github.event_name == 'workflow_dispatch' && inputs.dry_run && !inputs.scheduled)
         shell: bash
         run: |
           if git diff --quiet -- data/state.json data/PA_Journal_Digest_Archive.xlsx; then exit 0; fi
@@ -113,11 +122,11 @@ jobs:
           git push
 
       - name: Deliver newsletter
-        if: steps.prepare.outputs.has_batch == 'true' && !(github.event_name == 'workflow_dispatch' && inputs.dry_run)
+        if: steps.prepare.outputs.has_batch == 'true' && !(github.event_name == 'workflow_dispatch' && inputs.dry_run && !inputs.scheduled)
         run: pa-digest deliver
 
       - name: Persist delivery ledger
-        if: steps.prepare.outputs.has_batch == 'true' && !(github.event_name == 'workflow_dispatch' && inputs.dry_run)
+        if: steps.prepare.outputs.has_batch == 'true' && !(github.event_name == 'workflow_dispatch' && inputs.dry_run && !inputs.scheduled)
         shell: bash
         run: |
           if git diff --quiet -- data/state.json; then exit 0; fi
