@@ -336,11 +336,8 @@ class MetadataClient:
             if abstract:
                 article.abstract = abstract
                 article.abstract_source = "Europe PMC"
-        if not article.abstract:
-            abstract = complete_abstract(self._publisher_abstract(article.doi, article.title))
-            if abstract:
-                article.abstract = abstract
-                article.abstract_source = "Publisher"
+        # Three lookups only (Semantic Scholar, OpenAlex, Europe PMC). Publisher-page scraping was
+        # dropped: it rarely found an abstract and each miss cost up to a minute of timeouts.
 
     def _europe_pmc_abstract(self, doi: str) -> str | None:
         """PubMed and other Europe PMC records carry abstracts for many psychology and policy papers."""
@@ -387,59 +384,6 @@ class MetadataClient:
             apply_openalex_affiliations(article, payload.get("authorships") or [])
         except (httpx.HTTPError, KeyError, TypeError, ValueError):
             return
-
-    def _publisher_abstract(self, doi: str, title: str) -> str | None:
-        publisher_url = self._resolve_publisher_url(doi)
-        if not publisher_url:
-            return None
-        try:
-            response = self._get(
-                publisher_url,
-                headers={
-                    "Accept": "text/html,application/xhtml+xml",
-                    "User-Agent": (
-                        "Mozilla/5.0 (compatible; pa-journal-digest/0.1; "
-                        f"mailto:{self.mailto})"
-                    ),
-                },
-            )
-            content_type = response.headers.get("content-type", "").casefold()
-            if "html" not in content_type:
-                return None
-            abstract = publisher_abstract_from_html(response.text, title)
-            if abstract:
-                return abstract
-        except (httpx.HTTPError, UnicodeError, ValueError):
-            pass
-        return self._publisher_reader_abstract(publisher_url, title)
-
-    def _resolve_publisher_url(self, doi: str) -> str | None:
-        try:
-            response = self.client.get(
-                f"https://doi.org/{quote(doi, safe='/')}",
-                follow_redirects=False,
-                headers={"Accept": "text/html"},
-            )
-            location = response.headers.get("location")
-            if not location:
-                return None
-            resolved = str(response.url.join(location))
-            if not resolved.startswith(("http://", "https://")):
-                return None
-            return resolved
-        except (httpx.HTTPError, ValueError):
-            return None
-
-    def _publisher_reader_abstract(self, publisher_url: str, title: str) -> str | None:
-        target = re.sub(r"^https?://", "", publisher_url, flags=re.IGNORECASE)
-        try:
-            response = self._get(
-                f"{PUBLISHER_READER_API}{target}",
-                headers={"Accept": "text/plain"},
-            )
-            return publisher_abstract_from_markdown(response.text, title)
-        except (httpx.HTTPError, UnicodeError, ValueError):
-            return None
 
 
 def _json_ld_articles(value: Any) -> list[dict[str, Any]]:
