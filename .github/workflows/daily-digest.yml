@@ -32,6 +32,11 @@ on:
         required: true
         default: false
         type: boolean
+      send_waiting:
+        description: Send every unsent paper in the lookback window now (no abstract wait), plus papers already sent today
+        required: true
+        default: false
+        type: boolean
       backfill_archive:
         description: Rebuild full archive fields for prior deliveries (does not send email)
         required: true
@@ -88,6 +93,9 @@ jobs:
             fi
             if [[ "${{ github.event_name == 'workflow_dispatch' && !inputs.scheduled && inputs.include_sent }}" == "true" ]]; then
               args+=(--include-sent)
+            fi
+            if [[ "${{ github.event_name == 'workflow_dispatch' && !inputs.scheduled && inputs.send_waiting }}" == "true" ]]; then
+              args+=(--send-waiting)
             fi
             if [[ "${{ github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.scheduled) }}" == "true" ]]; then
               args+=(--daily-once)

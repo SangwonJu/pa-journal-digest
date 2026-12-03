@@ -186,6 +186,9 @@ Turn on `resend_latest` in a manual run only when the latest batch that was alre
 sent again with the current design. To rebuild and resend the recent window (`lookback_days`) from
 scratch with the current filters, turn on `include_sent`. This re-screens and re-summarizes articles
 that were already sent, and it does not count toward the regular daily delivery.
+To send every paper in the window that has not been sent yet, right away and without the two-day
+abstract wait, turn on `send_waiting`. It also re-includes the papers delivered earlier the same
+day, so a bad daily email can be replaced, and it ignores waiting papers published before the window.
 Scheduled runs always have these options turned off, so they do not affect routine duplicate
 protection.
 

@@ -357,3 +357,72 @@ def test_ai_or_pa_journal_keeps_ai_and_public_administration_papers(tmp_path, mo
     batch = PreparedBatch.model_validate_json(args.output.read_text(encoding="utf-8"))
     assert sorted(item.title for item in batch.articles) == ["Bureaucrats and citizen trust", "LLM persuasion"]
     assert polbeh_article("Campaign ads and turnout").stable_id in StateStore(args.state).skipped_ids
+
+
+class WindowMetadataClient(EmptyMetadataClient):
+    def discover(self, start, end, relevance_filter=None):
+        from datetime import date, timedelta
+
+        return [
+            Article(
+                doi="10.1234/new-unsent",
+                title="A New Unsent Article",
+                journal="Governance",
+                journal_short="Governance",
+                publication_date=date.today() - timedelta(days=1),
+                url="https://doi.org/10.1234/new-unsent",
+            ),
+            Article(
+                doi="10.1234/sent-earlier",
+                title="An Article Sent Last Week",
+                journal="Governance",
+                journal_short="Governance",
+                publication_date=date.today() - timedelta(days=2),
+                url="https://doi.org/10.1234/sent-earlier",
+                abstract="Abstract text.",
+            ),
+        ]
+
+    def by_public_record(self, record):
+        return Article.model_validate(record)
+
+
+def test_send_waiting_sends_unsent_window_and_todays_papers(tmp_path, monkeypatch) -> None:
+    from datetime import date, timedelta
+
+    state_path = tmp_path / "state.json"
+    output_path = tmp_path / "build" / "batch.json"
+    store = StateStore(state_path)
+    now = datetime.now(UTC)
+    earlier = Article(
+        doi="10.1234/sent-earlier",
+        title="An Article Sent Last Week",
+        journal="Governance",
+        journal_short="Governance",
+        publication_date=date.today() - timedelta(days=2),
+        url="https://doi.org/10.1234/sent-earlier",
+    )
+    today_paper = Article(
+        doi="10.1234/sent-today",
+        title="An Article In Today's Email",
+        journal="Governance",
+        journal_short="Governance",
+        publication_date=date.today() - timedelta(days=40),
+        url="https://doi.org/10.1234/sent-today",
+        abstract="Abstract text.",
+    )
+    store.prepare("old-batch", "key-old", [earlier], (now - timedelta(days=7)).isoformat())
+    store.mark_sent("old-batch", [earlier], (now - timedelta(days=7)).isoformat())
+    store.prepare("today-batch", "key-today", [today_paper], now.isoformat())
+    store.mark_sent("today-batch", [today_paper], now.isoformat())
+    store.save()
+    monkeypatch.setenv("CROSSREF_MAILTO", "researcher@example.edu")
+    monkeypatch.setattr(cli, "MetadataClient", WindowMetadataClient)
+    monkeypatch.setattr(cli, "ArticleSummarizer", StubSummarizer)
+    args = _waiting_args(state_path, output_path)
+    args.send_waiting = True
+
+    assert cli.prepare(args) == 0
+    batch = PreparedBatch.model_validate_json(output_path.read_text(encoding="utf-8"))
+    assert sorted(item.doi for item in batch.articles) == ["10.1234/new-unsent", "10.1234/sent-today"]
+    assert "-resend-" in batch.batch_id

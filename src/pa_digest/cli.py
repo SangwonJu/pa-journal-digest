@@ -88,12 +88,25 @@ def prepare(args: argparse.Namespace) -> int:
             )
             candidates = {article.stable_id: article for article in discovered}
             include_sent = getattr(args, "include_sent", False)
+            # send_waiting: send every unsent paper in the window now (no abstract wait), plus the
+            # papers already delivered today, so a bad daily email can be replaced.
+            send_waiting = getattr(args, "send_waiting", False)
+            windowed = include_sent or send_waiting
             for record in state.pending_records:
                 pending_article = metadata.by_public_record(record)
-                if include_sent and pending_article.publication_date < start:
-                    continue  # a rebuild covers only its own window
+                if windowed and pending_article.publication_date < start:
+                    continue  # a manual rebuild covers only its own window
                 candidates[pending_article.stable_id] = pending_article
-            done_ids = state.skipped_ids if include_sent else state.sent_ids | state.skipped_ids
+            if send_waiting:
+                for record in state.records_sent_on(local_today, NEW_YORK):
+                    sent_today = metadata.by_public_record(record)
+                    candidates.setdefault(sent_today.stable_id, sent_today)
+            if include_sent:
+                done_ids = state.skipped_ids
+            elif send_waiting:
+                done_ids = (state.sent_ids - state.sent_ids_on(local_today, NEW_YORK)) | state.skipped_ids
+            else:
+                done_ids = state.sent_ids | state.skipped_ids
             unsent = [article for article in candidates.values() if article.stable_id not in done_ids]
             waiting = [article for article in unsent if not article.abstract]
             articles = [article for article in unsent if article.abstract]
@@ -107,7 +120,7 @@ def prepare(args: argparse.Namespace) -> int:
                 for article in waiting
                 if article not in stale
                 and (
-                    include_sent
+                    windowed
                     or (
                         (first_seen := state.pending_first_seen(article.stable_id)) is not None
                         and now - first_seen >= ABSTRACT_WAIT
@@ -128,7 +141,7 @@ def prepare(args: argparse.Namespace) -> int:
                     state.save()
                     _set_github_output("state_changed", "true")
             batch_id, idempotency_key = _batch_identity(articles, local_today.isoformat())
-            if include_sent:
+            if windowed:
                 # "-resend-" keeps this rebuild from counting as the day's scheduled delivery.
                 batch_id = f"{batch_id}-resend-recent-{now.strftime('%Y%m%dT%H%M%SZ')}"
                 idempotency_key = f"pa-journal-digest-{batch_id}"
@@ -146,7 +159,7 @@ def prepare(args: argparse.Namespace) -> int:
                 return 0
             created_at = now.isoformat()
             resumed = False
-            resent = include_sent
+            resent = windowed
     finally:
         metadata.close()
 
@@ -331,6 +344,14 @@ def build_parser() -> argparse.ArgumentParser:
         "--include-sent",
         action="store_true",
         help="Rebuild the lookback window from scratch, including papers already sent, with current filters",
+    )
+    prepare_parser.add_argument(
+        "--send-waiting",
+        action="store_true",
+        help=(
+            "Send every unsent paper in the lookback window now, without the abstract wait, "
+            "plus the papers already delivered today"
+        ),
     )
     prepare_parser.set_defaults(func=prepare)
 

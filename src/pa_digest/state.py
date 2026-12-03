@@ -1,7 +1,7 @@
 from __future__ import annotations
 
 import json
-from datetime import UTC, datetime, timedelta
+from datetime import UTC, date, datetime, timedelta, tzinfo
 from pathlib import Path
 from typing import Any
 
@@ -32,6 +32,31 @@ class StateStore:
     @property
     def sent_ids(self) -> set[str]:
         return set(self.data.get("articles", {}))
+
+    def sent_ids_on(self, local_date: date, tz: tzinfo) -> set[str]:
+        """Articles whose delivery happened on the given local calendar date."""
+        found: set[str] = set()
+        for stable_id, entry in self.data.get("articles", {}).items():
+            try:
+                sent_at = datetime.fromisoformat(str(entry.get("sent_at")))
+            except (TypeError, ValueError):
+                continue
+            if sent_at.tzinfo and sent_at.astimezone(tz).date() == local_date:
+                found.add(stable_id)
+        return found
+
+    def records_sent_on(self, local_date: date, tz: tzinfo) -> list[dict[str, Any]]:
+        """Public records of the papers in batches delivered on the given local calendar date."""
+        today_ids = self.sent_ids_on(local_date, tz)
+        records: dict[str, dict[str, Any]] = {}
+        for batch in self.data.get("batches", {}).values():
+            if batch.get("status") != "sent":
+                continue
+            for record in batch.get("items", []):
+                article = Article.model_validate(record)
+                if article.stable_id in today_ids:
+                    records[article.stable_id] = record
+        return list(records.values())
 
     @property
     def skipped_ids(self) -> set[str]:
