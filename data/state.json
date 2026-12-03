@@ -37433,6 +37433,359 @@
       ],
       "sent_at": "2026-12-02T12:17:19.064512+00:00",
       "status": "sent"
+    },
+    "2026-12-03-dcd4b4f08e2e36ff": {
+      "created_at": "2026-12-03T05:24:23.737961+00:00",
+      "idempotency_key": "pa-journal-digest-2026-12-03-dcd4b4f08e2e36ff",
+      "items": [
+        {
+          "abstract": "Vulnerability is a pervasive, widely experienced, yet under-theorized reality of organizational life. Despite its relevance across diverse areas of management, including organizational behavior, strategy, and entrepreneurship, research on vulnerability is fragmented, lacks a coherent conceptual foundation, and often conflates vulnerability with adjacent constructs. These limitations stunt theoretical integration and practical application. This article offers the first comprehensive review of vulnerability in management. Drawing on multidisciplinary insights, we critically evaluate prevailing external and internal conceptual approaches to vulnerability and advance an integrative definition of vulnerability as a state of being exposed or susceptible to harm or loss. We synthesize research on how individuals experience vulnerability, both voluntarily and involuntarily, and the strategies they use to respond to vulnerability: minimizing exposure, mitigating susceptibility, and accepting vulnerability. By clarifying the conceptual foundations of vulnerability and integrating previously disconnected perspectives into a coherent framework, this review positions vulnerability as a central construct in management that bridges research streams and informs organizational practices.",
+          "abstract_source": "OpenAlex",
+          "ai_related": false,
+          "author_affiliations": {
+            "Ashley Fulmer": [
+              "Georgia State University"
+            ],
+            "Jeewon Gwak": [
+              "Georgia State University"
+            ],
+            "Leigh Anne Liu": [
+              "Georgia State University"
+            ],
+            "Nicole Gillespie": [
+              "University of Melbourne"
+            ],
+            "Sung Hyoun Hong": [
+              "Georgia State University"
+            ]
+          },
+          "authors": [
+            "Ashley Fulmer",
+            "Nicole Gillespie",
+            "Jeewon Gwak",
+            "Sung Hyoun Hong",
+            "Leigh Anne Liu"
+          ],
+          "constructs": [
+            "Vulnerability",
+            "Organizational Behavior"
+          ],
+          "doi": "10.5465/annals.2022.0199",
+          "is_editorial": false,
+          "journal": "Academy of Management Annals",
+          "journal_short": "AMA",
+          "method": "이론/개념",
+          "method_detail": "문헌 통합 검토",
+          "pa_related": false,
+          "publication_date": "2026-12-01",
+          "stable_id": "doi:10.5465/annals.2022.0199",
+          "summary_basis": "abstract",
+          "summary_ko": "조직생활에서 취약성이 어떻게 개념화되고 경험되며 대응되는지를 다학문적 문헌 검토로 분석했다. 취약성을 해나 손실에 노출되거나 취약한 상태로 정의하고, 개인이 자발적·비자발적으로 취약성을 경험하며 노출 최소화, 취약성 완화, 취약성 수용 전략으로 대응한다는 통합 틀을 제시했다.",
+          "title": "Navigating Vulnerability at Work: Conceptual Clarification and an Integrated Framework",
+          "topic_area": "조직·인사",
+          "url": "https://doi.org/10.5465/annals.2022.0199"
+        },
+        {
+          "abstract": "Abstract Why do congressional candidates' platforms diverge from the median voter? Prevailing theories blame general election voters' ignorance, extreme primary voters, and organized groups. We argue that primary voters face challenges electing policy‐aligned candidates because primaries lack distinguishing party cues. We report an original four‐wave panel survey () spanning primary and general elections in 27 congressional districts in 2024, supplemented with candidate position and endorsement information. The findings support our argument. Both primary and general election voters are 14 percentage points more (less) likely to vote for a candidate after learning they (dis)agree with them on an issue. However, primary voters know less than general election voters about which candidate is closest to them. General election voters appear to more successfully select aligned candidates by inferring candidate positions from party reputations. Group endorsements may also affect choices. Our findings shed light on why candidates fail to converge to the median voter.",
+          "abstract_source": "Crossref",
+          "ai_related": false,
+          "author_affiliations": {
+            "David E. Broockman": [
+              "Associate Professor, Charles and Louise Travers Department of Political Science University of California, Berkeley Berkeley California USA"
+            ],
+            "Gregory A. Huber": [
+              "Forst Family Professor, Department of Political Science Yale University New Haven Connecticut USA"
+            ],
+            "Jacqueline Colao": [
+              "Postdoctoral Research Associate, Center for the Study of Democratic Politics Princeton University Princeton New Jersey USA"
+            ],
+            "Joshua L. Kalla": [
+              "Professor, Departments of Political Science and Statistics &amp; Data Science Yale University New Haven Connecticut USA"
+            ]
+          },
+          "authors": [
+            "Jacqueline Colao",
+            "David E. Broockman",
+            "Gregory A. Huber",
+            "Joshua L. Kalla"
+          ],
+          "constructs": [
+            "Issue Voting",
+            "Party Cues"
+          ],
+          "doi": "10.1111/ajps.70094",
+          "is_editorial": false,
+          "journal": "American Journal of Political Science",
+          "journal_short": "AJPS",
+          "method": "서베이",
+          "method_detail": "4차 패널 설문",
+          "pa_related": false,
+          "publication_date": "2026-12-02",
+          "stable_id": "doi:10.1111/ajps.70094",
+          "summary_basis": "abstract",
+          "summary_ko": "2024년 미국 27개 연방 하원의원 선거구에서 예비선거와 본선거를 아우른 4차례 패널 설문과 후보자 입장·지지 정보를 분석해, 유권자가 후보자와 쟁점에서 일치한다고 알면 해당 후보자를 선택할 확률이 예비선거와 본선거 모두 14%포인트 높아지거나 낮아졌음을 보였다. 예비선거 유권자는 본선거 유권자보다 자신과 가까운 후보자를 덜 정확히 알았고, 본선거 유권자는 정당 평판으로 후보자 입장을 추론해 더 잘 선택했으며, 단체 지지도 선택에 영향을 줄 수 있었다.",
+          "title": "Issues, endorsements, and vote choice: A panel study of congressional primary and general elections",
+          "topic_area": "시민·민주성",
+          "url": "https://doi.org/10.1111/ajps.70094"
+        },
+        {
+          "abstract": "Everyday communication is increasingly AI-mediated, with large language models (LLMs) suggesting wording, tone, and framing while humans decide whether to adopt them. Because communication can shape who people choose to interact with, the effects of AI mediation may extend beyond individual attitudes and perceptions to broader patterns of network segregation across opinion differences. Here, we examine this possibility through a preregistered online experiment ( N =711 across 80 sessions) in which participants discussed controversial political topics over multiple rounds and could freely reorganize into groups. During the discussions, participants received LLM-generated message suggestions under either individual AI assistance centered on participants’ own stances or relational AI assistance incorporating group members’ perspectives. We find that individual and relational AI assistance produced distinct trajectories of opinion-based network segregation. Segregation remained largely unchanged under individual AI assistance but decreased significantly under relational AI assistance. Even though many participants adopted few or no AI-generated suggestions, relational AI assistance significantly increased positive sentiment in group discussions. More positive conversations then helped sustain more opinion-diverse groups. The relational communication strategy had no detectable network-level effect when presented as direct instruction to participants, suggesting that AI scaffolding contributed to the observed reduction in segregation. Incorporating the perspectives of social partners into AI-mediated communication can reduce opinion-based network segregation.",
+          "abstract_source": "OpenAlex",
+          "ai_related": true,
+          "author_affiliations": {
+            "Elijah L. Claggett": [
+              "Carnegie Mellon University"
+            ],
+            "Faria Huq": [
+              "Carnegie Mellon University"
+            ],
+            "Hirokazu Shirado": [
+              "Carnegie Mellon University"
+            ]
+          },
+          "authors": [
+            "Faria Huq",
+            "Elijah L. Claggett",
+            "Hirokazu Shirado"
+          ],
+          "constructs": [
+            "Opinion Segregation",
+            "Positive Sentiment"
+          ],
+          "doi": "10.1016/j.chb.2026.109265",
+          "is_editorial": false,
+          "journal": "Computers in Human Behavior",
+          "journal_short": "CHB",
+          "method": "실험",
+          "method_detail": "온라인 실험",
+          "pa_related": false,
+          "publication_date": "2026-12-01",
+          "stable_id": "doi:10.1016/j.chb.2026.109265",
+          "summary_basis": "abstract",
+          "summary_ko": "LLM이 제안한 메시지 표현이 논쟁적 정치 주제의 의견 기반 네트워크 분리에 미치는 영향을 80개 세션, 711명이 참여한 사전등록 온라인 실험에서 검토했다. 참가자 입장만 반영한 개별 AI 지원에서는 분리가 대체로 변하지 않았지만, 집단 구성원의 관점을 반영한 관계적 AI 지원에서는 분리가 유의하게 감소했고 긍정적 대화와 의견이 다양한 집단의 유지가 늘어났다.",
+          "title": "AI-mediated communication can reduce opinion-based network segregation",
+          "topic_area": "시민·민주성",
+          "url": "https://doi.org/10.1016/j.chb.2026.109265"
+        },
+        {
+          "abstract": "Powered by generative artificial intelligence, chatbots are increasingly functioning as emotional communicators, making user self-disclosure a prevalent yet underexplored phenomenon. Existing research often examines the drivers of such disclosure from static and fragmented perspectives, lacking an integrated framework grounded in the dynamic co-construction of human–AI relationships. To address this gap, this study introduces a relational construct of “affordances for emotional human–chatbot interaction,” comprising five perceived dimensions: cognitive ability, empathetic ability, companionship ability, security, and controllability. Drawing on a survey of 541 Generation Z users, we examine how these affordances influence self-disclosure willingness, with social presence as a mediator. The results show that empathetic ability, companionship ability, and security significantly and positively predict self-disclosure willingness, with social presence playing a crucial mediating role. Perceived cognitive ability indirectly influences self-disclosure through the full mediation of social presence. Notably, controllability exhibits no significant effect, revealing an inherent tension between “control” and “immersion” in emotionally charged interactions. By adopting a dynamic relational perspective, this study extends affordance theory into the domain of affective interaction, offering an integrated framework for understanding the formation of human–AI social relationships. It also provides empirical insights for designing AI systems that balance emotional resonance with ethical safety.",
+          "abstract_source": "Publisher",
+          "ai_related": true,
+          "author_affiliations": {
+            "Lei Mingpeng": [
+              "Guangxi University"
+            ],
+            "Xu Zengzhan": [
+              "Guangxi University"
+            ]
+          },
+          "authors": [
+            "Xu Zengzhan",
+            "Lei Mingpeng"
+          ],
+          "constructs": [
+            "Affordance Theory",
+            "Social Presence"
+          ],
+          "doi": "10.1016/j.chb.2026.109111",
+          "is_editorial": false,
+          "journal": "Computers in Human Behavior",
+          "journal_short": "CHB",
+          "method": "서베이",
+          "method_detail": "횡단면 설문",
+          "pa_related": false,
+          "publication_date": "2026-12-01",
+          "stable_id": "doi:10.1016/j.chb.2026.109111",
+          "summary_basis": "abstract",
+          "summary_ko": "생성형 AI 챗봇의 정서적 상호작용 어포던스가 이용자의 자기개방 의향에 미치는 영향을 Z세대 이용자 541명 대상 설문으로 분석하고 사회적 실재감의 매개효과를 검토했다. 공감 능력, 동반자 능력, 보안성은 자기개방 의향을 높였고 사회적 실재감이 이를 매개했으며, 인지 능력은 사회적 실재감의 완전매개를 통해서만 영향을 미쳤고 통제 가능성은 유의한 효과를 보이지 않았다.",
+          "title": "The impact of affordances for emotional human–chatbot interaction on users’ willingness to self-disclose",
+          "topic_area": "디지털정부",
+          "url": "https://doi.org/10.1016/j.chb.2026.109111"
+        },
+        {
+          "abstract": "Geopolitical tensions and armed conflicts are rising, and organizations are increasingly embedded in war ecosystems where their activities can mitigate harm and support peace processes but also sustain coercive orders, finance armed actors, or expand conflict economies. Although multiple scholarly disciplines have examined the roles businesses play in conflict and peace, this literature has largely evolved in silos, producing fragmented and often incompatible accounts of what firms do, how and why they do it, and why ostensibly similar practices produce heterogeneous, sometimes dual outcomes. To advance our understanding of business roles in conflict settings, we conduct a bibliometric-systematic literature review of 636 articles in the interdisciplinary domain of business, conflict, and peace. Through co-citation analysis and cluster-informed thematic analysis, we first identify three epistemic communities rooted in business and international management, political science and international relations, and development and environmental science. We then integrate these communities’ business involvement portrayals around four involvement dimensions: conditions, posture, outcome orientation, and change bases. Building on these dimensions, we develop a boundary-spanning, dynamic role framework that conceptualizes five business role configurations—peace-transforming, peace-enabling, conflict-mitigating, conflict-accommodating, and conflict-exploiting—and explains how and why these roles vary, co-occur, and change over time through variation in two firm-level explanatory constructs: firm conflict agency and firm conflict stewardship. Our review advances management and organization theory by offering a platform for research on when, how, and why firms support peace, contain harm, or amplify conflict, opening a broader inquiry into business conduct under coercion, contested responsibility, and fragile institutions.",
+          "abstract_source": "Crossref",
+          "ai_related": false,
+          "author_affiliations": {
+            "François Maon": [
+              "IESEG School of Management, Univ. Lille, CNRS, UMR 9221 - LEM- Lille Economie Management"
+            ],
+            "Jay Joseph": [
+              "RMIT University School of Management"
+            ],
+            "Maria Teresa Uribe-Jaramillo": [
+              "KEDGE Business School"
+            ],
+            "Pablo Zapata-Tamayo": [
+              "Universidad EAFIT"
+            ]
+          },
+          "authors": [
+            "Maria Teresa Uribe-Jaramillo",
+            "Jay Joseph",
+            "François Maon",
+            "Pablo Zapata-Tamayo"
+          ],
+          "constructs": [
+            "Conflict Agency",
+            "Conflict Stewardship"
+          ],
+          "doi": "10.1177/01492063261503495",
+          "is_editorial": false,
+          "journal": "Journal of Management",
+          "journal_short": "JOM",
+          "method": "이론/개념",
+          "method_detail": "서지계량·문헌고찰",
+          "pa_related": false,
+          "publication_date": "2026-12-02",
+          "stable_id": "doi:10.1177/01492063261503495",
+          "summary_basis": "abstract",
+          "summary_ko": "비즈니스·분쟁·평화 분야의 636편을 대상으로 서지계량·체계적 문헌고찰을 실시해, 기업의 분쟁 관여를 조건·태도·결과 지향·변화 기반의 네 차원으로 통합했다. 분석 결과 기업은 평화 전환형, 평화 촉진형, 분쟁 완화형, 분쟁 수용형, 분쟁 착취형의 다섯 역할 조합을 보였으며, 그 역할은 기업의 분쟁 행위능력과 분쟁 관리책임의 차이에 따라 공존하고 시간에 따라 변하는 것으로 나타났다.",
+          "title": "Driving Violence or Building Peace: A Dynamic Role Framework of Business in Conflict Settings",
+          "topic_area": "거버넌스·협력",
+          "url": "https://doi.org/10.1177/01492063261503495"
+        },
+        {
+          "abstract": "Abstract Positive feedback loops are powerful, self-reinforcing mechanisms that also shape outcomes in public administration. However, the literature presents a stark conceptual divide, often viewing them either as deterministic structural traps (e.g., path dependence) or as malleable instruments for strategic management. While attempts to bridge such theoretical divides are not new in organization studies, this tension remains largely unresolved within public administration theory. This article confronts this divide, using insights from a systematic review of the field to develop a new theoretical framework. We reconceptualize the issue as a duality of structure and agency, where feedback dynamics operate simultaneously at micro and macro levels. To resolve this tension, we introduce “systemic feedback capability,” a conceptual framework defining a critical, multilevel organizational capability. We argue that this capability to recognize, diagnose, and intervene in feedback dynamics mediates the relationship between agency and structure, determining whether organizations are passively constrained by systemic forces or can actively shape them. The framework thus offers a theoretical resolution to the prevailing dichotomy, transforming the view of feedback loops from systemic traps versus strategic tools into an integrated understanding of coconstitutive dynamics.",
+          "abstract_source": "Crossref",
+          "ai_related": false,
+          "author_affiliations": {
+            "Georgios Poutouridis": [
+              "Department of International and European Studies, University of Macedonia , Thessaloniki,"
+            ],
+            "Konstantinos Grigoriadis": [
+              "Department of Computer Science and Biomedical Informatics, University of Thessaly , Lamia,"
+            ]
+          },
+          "authors": [
+            "Konstantinos Grigoriadis",
+            "Georgios Poutouridis"
+          ],
+          "constructs": [
+            "Positive Feedback Loops",
+            "Systemic Feedback Capability"
+          ],
+          "doi": "10.1093/ppmgov/gvag014",
+          "is_editorial": false,
+          "journal": "Perspectives on Public Management and Governance",
+          "journal_short": "PPMG",
+          "method": "이론/개념",
+          "method_detail": "체계적 문헌검토",
+          "pa_related": true,
+          "publication_date": "2026-12-02",
+          "stable_id": "doi:10.1093/ppmgov/gvag014",
+          "summary_basis": "abstract",
+          "summary_ko": "공공행정에서 positive feedback loops가 구조적 제약과 전략적 관리 수단으로 갈리는 이론적 긴장을 체계적 문헌검토를 바탕으로 분석했다. 구조와 행위의 이중성 및 미시·거시 수준의 상호작용을 설명하는 ‘systemic feedback capability’를 제시하고, 조직이 피드백 역학을 인식·진단·개입하는 능력이 수동적 제약과 능동적 형성 사이를 매개한다고 주장했다.",
+          "title": "Beyond trap and tool: the duality of positive feedback loops in public administration",
+          "topic_area": "행정이론·윤리",
+          "url": "https://doi.org/10.1093/ppmgov/gvag014"
+        },
+        {
+          "abstract": "Abstract Research Summary Ecosystem alignment—coordination of interdependent actors and technologies into a coherent system—is critical to industry emergence and growth. Research largely explains alignment as supply‐led, with influential firms possessing both incentives and capabilities to coordinate. We examine how alignment originates downstream when users have strong incentive to coordinate but suppliers control essential implementation capabilities. Using historical data on the DICOM medical imaging standard, we develop a demand‐led process model. Users collectivize unmet needs, institutionalize influence through hybrid governance, and support diffusion, while vendors contribute technical expertise and implementation capabilities. This process transforms fragmented value chains into an integrated ecosystem and enables new complementor categories. Our study shows how demand‐led standardization integrates distributed knowledge and capabilities to enable ecosystem alignment, innovation, and industry evolution. Managerial Summary Ecosystem coordination need not begin with a dominant technology firm. Sophisticated users and their organizations can initiate alignment around shared needs that suppliers have weak incentives to address. Users must organize collectively, gain formal influence in shared governance, and work with suppliers to translate application needs into implementable standards. Regulators can encourage participation without directing technical design. Scaling the ecosystem requires education, implementation support, and purchasing requirements that make conformance commercially consequential. In the DICOM medical imaging case, professional societies supported adoption and continued extension of the standard, while hospitals reinforced vendor conformance through procurement. Our findings show how organized demand, combined with suppliers' technical and implementation capabilities, can enable ecosystem alignment, innovation, and emergence of new complementary businesses.",
+          "abstract_source": "Crossref",
+          "ai_related": false,
+          "author_affiliations": {
+            "Najoung Lim": [
+              "Melbourne Business School University of Melbourne Carlton Victoria Australia"
+            ],
+            "Rajshree Agarwal": [
+              "Department of Management and Organization Robert H. Smith School of Business, University of Maryland College Park Maryland USA"
+            ],
+            "Ram Ranganathan": [
+              "Rozanne and Billy Rosenthal Department of Management McCombs School of Business, University of Texas at Austin Austin Texas USA"
+            ]
+          },
+          "authors": [
+            "Najoung Lim",
+            "Ram Ranganathan",
+            "Rajshree Agarwal"
+          ],
+          "constructs": [
+            "Ecosystem Alignment",
+            "Demand-Led Standardization"
+          ],
+          "doi": "10.1002/smj.70146",
+          "is_editorial": false,
+          "journal": "Strategic Management Journal",
+          "journal_short": "SMJ",
+          "method": "질적연구",
+          "method_detail": "역사적 사례분석",
+          "pa_related": false,
+          "publication_date": "2026-12-02",
+          "stable_id": "doi:10.1002/smj.70146",
+          "summary_basis": "abstract",
+          "summary_ko": "DICOM 의료영상 표준의 역사적 자료를 바탕으로 공급자가 아니라 사용자가 주도하는 생태계 정렬과 표준화가 어떻게 형성되는지 과정 모형을 개발했다. 사용자가 미충족 요구를 집단화하고 혼합형 거버넌스에서 영향력을 제도화하며 확산을 지원하고, 공급자가 기술 전문성과 구현 역량을 보태면서 분절된 가치사슬이 통합되고 새로운 보완자 범주가 등장했다.",
+          "title": "The image makers: Demand‐led standardization for ecosystem alignment and innovation",
+          "topic_area": "거버넌스·협력",
+          "url": "https://doi.org/10.1002/smj.70146"
+        },
+        {
+          "abstract": "Why do narratives linking immigration and violence persist despite contrary evidence? We argue that biases in how information is registered and retained help explain their political durability. The bias we identify differs from standard confirmation bias because it does not require individual priors. Instead, it operates when information contradicts collectively held stereotypes. We demonstrate this mechanism using a survey experiment in four European countries. In a two-by two design, respondents read descriptions of violent incidents in which perpetrators and victims were either migrants or natives. They were then asked to perform a minimal task: accurately identify the information presented. Across countries, respondents were more likely to recall stereotype-consistent events—migrants as perpetrators and natives as victims—while counter stereotypical cases were forgotten or misattributed. These patterns hold across ideology and immigration attitudes and are robust to incentives for accuracy, indicating that the bias persists among those least likely to endorse the stereotype.",
+          "abstract_source": "OpenAlex",
+          "ai_related": false,
+          "author_affiliations": {},
+          "authors": [
+            "Elias Dinas",
+            "Anna Getmansky",
+            "Biljana Meiske",
+            "Julian Wucherpfennig"
+          ],
+          "constructs": [
+            "Stereotypes",
+            "Information Recognition"
+          ],
+          "doi": "10.1086/745130",
+          "is_editorial": false,
+          "journal": "The Journal of Politics",
+          "journal_short": "JOP",
+          "method": "실험",
+          "method_detail": "설문 실험",
+          "pa_related": false,
+          "publication_date": "2026-12-01",
+          "stable_id": "doi:10.1086/745130",
+          "summary_basis": "abstract",
+          "summary_ko": "이민과 폭력의 연관 서사가 반대 증거에도 지속되는 이유를, 유럽 4개국 설문 실험에서 이주민·내국인이 가해자 또는 피해자로 제시된 폭력 사건 정보를 정확히 식별하게 해 검토했다. 응답자들은 고정관념과 일치하는 사건은 더 잘 회상했지만 반대되는 사건은 잊거나 잘못 귀속했으며, 이 편향은 이념·이민 태도와 무관하고 정확성 보상에도 지속됐다.",
+          "title": "A Grip on the Mind: Stereotypes and Information Recognition Failure",
+          "topic_area": "시민·민주성",
+          "url": "https://doi.org/10.1086/745130"
+        },
+        {
+          "abstract": "This study investigates how the lack of gender representation in political leadership affects public trust in authoritarian regimes. Utilizing a survey experiment in China following the CCP's unprecedented exclusion of women from its Politburo in 2022, we examine citizen responses across four dimensions of political legitimacy. We find that under-representation of women significantly reduces political trust, specifically when it is framed as an issue of performance and equality legitimacy. In contrast, framing it in terms of ideological or international legitimacy has no effect. Moreover, the penalty in political trust is concentrated among disadvantaged regime outsiders, while insiders remain untroubled. These findings suggest that citizens in authoritarian regimes value descriptive representation instrumentally for its perceived contributions to governance and equality. This study contributes to the scholarship on authoritarian legitimacy and gender politics by showing that the lack of representation can meaningfully erode regime support, particularly when it undermines public expectations of government performance and social equity.",
+          "abstract_source": "OpenAlex",
+          "ai_related": false,
+          "author_affiliations": {
+            "Hanzhang Liu": [
+              "Sungkyunkwan University"
+            ],
+            "Yesola Kweon": [
+              "Florida State University"
+            ]
+          },
+          "authors": [
+            "Yesola Kweon",
+            "Hanzhang Liu"
+          ],
+          "constructs": [
+            "Political Legitimacy",
+            "Descriptive Representation"
+          ],
+          "doi": "10.1086/745200",
+          "is_editorial": false,
+          "journal": "The Journal of Politics",
+          "journal_short": "JOP",
+          "method": "실험",
+          "method_detail": "설문 실험",
+          "pa_related": false,
+          "publication_date": "2026-12-01",
+          "stable_id": "doi:10.1086/745200",
+          "summary_basis": "abstract",
+          "summary_ko": "2022년 중국공산당 정치국에서 여성이 배제된 뒤, 중국 시민을 대상으로 한 설문 실험으로 여성의 정치적 대표성 부족이 권위주의 정권의 정당성 인식에 미치는 영향을 분석했다. 여성 과소대표는 성과 정당성과 평등 정당성의 관점에서 제시했을 때 정치적 신뢰를 낮췄으며, 이런 효과는 체제 외부의 불리한 시민에게 집중되고 체제 내부자에게서는 나타나지 않았다.",
+          "title": "Trusting an Authoritarian Government without Women? Gender Representation and Regime Legitimacy in China",
+          "topic_area": "시민·민주성",
+          "url": "https://doi.org/10.1086/745200"
+        }
+      ],
+      "status": "prepared"
     }
   },
   "pending": {
@@ -37455,7 +37808,7 @@
         "title": "Titans of Industrial Agriculture: How a Few Giant Corporations Came to Dominate the Farm Sector and Why It Matters",
         "url": "https://doi.org/10.1002/pam.70127"
       },
-      "last_checked_at": "2026-12-02T12:00:38.795165+00:00"
+      "last_checked_at": "2026-12-03T05:24:23.737961+00:00"
     },
     "doi:10.1002/pam.70138": {
       "first_seen_at": "2026-10-28T12:48:28.930203+00:00",
@@ -37470,7 +37823,7 @@
         "title": "Issue Information",
         "url": "https://doi.org/10.1002/pam.70138"
       },
-      "last_checked_at": "2026-12-02T12:00:38.795165+00:00"
+      "last_checked_at": "2026-12-03T05:24:23.737961+00:00"
     },
     "doi:10.1002/pam.70141": {
       "first_seen_at": "2026-10-27T12:06:36.550371+00:00",
@@ -37491,7 +37844,7 @@
         "title": "Democracy in Power: A History of Electrification in the United States",
         "url": "https://doi.org/10.1002/pam.70141"
       },
-      "last_checked_at": "2026-12-02T12:00:38.795165+00:00"
+      "last_checked_at": "2026-12-03T05:24:23.737961+00:00"
     },
     "doi:10.1002/pam.70142": {
       "first_seen_at": "2026-11-14T13:28:37.257982+00:00",
@@ -37506,7 +37859,7 @@
         "title": "Excellence in Refereeing Award Announcement",
         "url": "https://doi.org/10.1002/pam.70142"
       },
-      "last_checked_at": "2026-12-02T12:00:38.795165+00:00"
+      "last_checked_at": "2026-12-03T05:24:23.737961+00:00"
     },
     "doi:10.1002/pam.70145": {
       "first_seen_at": "2026-11-27T16:37:06.391953+00:00",
@@ -37521,7 +37874,7 @@
         "title": "APPAM Announcements",
         "url": "https://doi.org/10.1002/pam.70145"
       },
-      "last_checked_at": "2026-12-02T12:00:38.795165+00:00"
+      "last_checked_at": "2026-12-03T05:24:23.737961+00:00"
     },
     "doi:10.1002/smj.70058": {
       "first_seen_at": "2026-11-11T02:29:12.970223+00:00",
@@ -37536,7 +37889,7 @@
         "title": "Issue Information",
         "url": "https://doi.org/10.1002/smj.70058"
       },
-      "last_checked_at": "2026-12-02T12:00:38.795165+00:00"
+      "last_checked_at": "2026-12-03T05:24:23.737961+00:00"
     },
     "doi:10.1002/smj.70059": {
       "first_seen_at": "2026-11-11T02:29:12.970223+00:00",
@@ -37551,7 +37904,7 @@
         "title": "Issue Information",
         "url": "https://doi.org/10.1002/smj.70059"
       },
-      "last_checked_at": "2026-12-02T12:00:38.795165+00:00"
+      "last_checked_at": "2026-12-03T05:24:23.737961+00:00"
     },
     "doi:10.1007/s11109-026-10212-0": {
       "first_seen_at": "2026-10-25T11:21:30.815109+00:00",
@@ -37576,7 +37929,7 @@
         "title": "Do Political Elites Evaluate Election Outcomes More Favourably than Citizens? Evidence from Parallel Surveys",
         "url": "https://doi.org/10.1007/s11109-026-10212-0"
       },
-      "last_checked_at": "2026-12-02T12:00:38.795165+00:00"
+      "last_checked_at": "2026-12-03T05:24:23.737961+00:00"
     },
     "doi:10.1007/s11109-026-10222-y": {
       "first_seen_at": "2026-11-20T15:24:54.225756+00:00",
@@ -37597,7 +37950,7 @@
         "title": "Punishment for Being Posh? Politicians’ Lifestyle Cues, Class Signals, and Voter Evaluations",
         "url": "https://doi.org/10.1007/s11109-026-10222-y"
       },
-      "last_checked_at": "2026-12-02T12:00:38.795165+00:00"
+      "last_checked_at": "2026-12-03T05:24:23.737961+00:00"
     },
     "doi:10.1016/j.chb.2026.109082": {
       "first_seen_at": "2026-12-01T23:35:58.538215+00:00",
@@ -37630,7 +37983,7 @@
         "title": "Too tired to be judged by humans: Social jetlag increases preference for AI through social anxiety",
         "url": "https://doi.org/10.1016/j.chb.2026.109082"
       },
-      "last_checked_at": "2026-12-02T12:00:38.795165+00:00"
+      "last_checked_at": "2026-12-03T05:24:23.737961+00:00"
     },
     "doi:10.1016/j.chb.2026.109109": {
       "first_seen_at": "2026-12-01T23:35:58.538215+00:00",
@@ -37655,51 +38008,27 @@
         "title": "Uncanny valley: Reinforcement sensitivity theory and vulnerability to influence by artificial intelligence-generated images online",
         "url": "https://doi.org/10.1016/j.chb.2026.109109"
       },
-      "last_checked_at": "2026-12-02T12:00:38.795165+00:00"
+      "last_checked_at": "2026-12-03T05:24:23.737961+00:00"
     },
-    "doi:10.1016/j.chb.2026.109111": {
-      "first_seen_at": "2026-12-01T23:35:58.538215+00:00",
-      "item": {
-        "author_affiliations": {
-          "Lei Mingpeng": [
-            "Guangxi University"
-          ],
-          "Xu Zengzhan": [
-            "Guangxi University"
-          ]
-        },
-        "authors": [
-          "Xu Zengzhan",
-          "Lei Mingpeng"
-        ],
-        "doi": "10.1016/j.chb.2026.109111",
-        "journal": "Computers in Human Behavior",
-        "journal_short": "CHB",
-        "publication_date": "2026-12-01",
-        "stable_id": "doi:10.1016/j.chb.2026.109111",
-        "title": "The impact of affordances for emotional human–chatbot interaction on users’ willingness to self-disclose",
-        "url": "https://doi.org/10.1016/j.chb.2026.109111"
-      },
-      "last_checked_at": "2026-12-02T12:00:38.795165+00:00"
-    },
-    "doi:10.1016/j.chb.2026.109265": {
-      "first_seen_at": "2026-12-01T23:35:58.538215+00:00",
+    "doi:10.1016/j.chb.2026.109286": {
+      "first_seen_at": "2026-12-03T05:24:23.737961+00:00",
       "item": {
         "author_affiliations": {},
         "authors": [
-          "Faria Huq",
-          "Elijah L. Claggett",
-          "Hirokazu Shirado"
+          "Weixi Zeng",
+          "Junyi Chen",
+          "Nainan Wen",
+          "Li Crystal Jiang"
         ],
-        "doi": "10.1016/j.chb.2026.109265",
+        "doi": "10.1016/j.chb.2026.109286",
         "journal": "Computers in Human Behavior",
         "journal_short": "CHB",
         "publication_date": "2026-12-01",
-        "stable_id": "doi:10.1016/j.chb.2026.109265",
-        "title": "AI-mediated communication can reduce opinion-based network segregation",
-        "url": "https://doi.org/10.1016/j.chb.2026.109265"
+        "stable_id": "doi:10.1016/j.chb.2026.109286",
+        "title": "Beyond Disclosure Engagement: Integrating Self-Distancing into Latent Profiles of Distress Disclosure to Chatbots",
+        "url": "https://doi.org/10.1016/j.chb.2026.109286"
       },
-      "last_checked_at": "2026-12-02T12:00:38.795165+00:00"
+      "last_checked_at": "2026-12-03T05:24:23.737961+00:00"
     },
     "doi:10.1016/j.giq.2026.102161": {
       "first_seen_at": "2026-09-01T15:27:42.583028+00:00",
@@ -37734,7 +38063,7 @@
         "title": "Building trust through messaging and new e-government services in Kenya",
         "url": "https://doi.org/10.1016/j.giq.2026.102161"
       },
-      "last_checked_at": "2026-12-02T12:00:38.795165+00:00"
+      "last_checked_at": "2026-12-03T05:24:23.737961+00:00"
     },
     "doi:10.1016/j.giq.2026.102172": {
       "first_seen_at": "2026-09-01T15:27:42.583028+00:00",
@@ -37755,7 +38084,7 @@
         "title": "Digital resilience in delivering public services. A conceptual model",
         "url": "https://doi.org/10.1016/j.giq.2026.102172"
       },
-      "last_checked_at": "2026-12-02T12:00:38.795165+00:00"
+      "last_checked_at": "2026-12-03T05:24:23.737961+00:00"
     },
     "doi:10.1016/j.giq.2026.102174": {
       "first_seen_at": "2026-12-01T23:35:58.538215+00:00",
@@ -37784,7 +38113,7 @@
         "title": "Does AI erode street-level discretion? A mixed-methods study on automated decision-making in China's tax authorities",
         "url": "https://doi.org/10.1016/j.giq.2026.102174"
       },
-      "last_checked_at": "2026-12-02T12:00:38.795165+00:00"
+      "last_checked_at": "2026-12-03T05:24:23.737961+00:00"
     },
     "doi:10.1016/j.giq.2026.102189": {
       "first_seen_at": "2026-12-01T23:35:58.538215+00:00",
@@ -37807,7 +38136,7 @@
         "title": "Citizens' perceptions of accountability in AI-based public sector decision making",
         "url": "https://doi.org/10.1016/j.giq.2026.102189"
       },
-      "last_checked_at": "2026-12-02T12:00:38.795165+00:00"
+      "last_checked_at": "2026-12-03T05:24:23.737961+00:00"
     },
     "doi:10.1016/j.giq.2026.102190": {
       "first_seen_at": "2026-12-01T23:35:58.538215+00:00",
@@ -37829,7 +38158,7 @@
         "title": "Do data-driven decision-making factors enhance policy capacity? Examining the moderating role of data utilization capability",
         "url": "https://doi.org/10.1016/j.giq.2026.102190"
       },
-      "last_checked_at": "2026-12-02T12:00:38.795165+00:00"
+      "last_checked_at": "2026-12-03T05:24:23.737961+00:00"
     },
     "doi:10.1016/j.giq.2026.102191": {
       "first_seen_at": "2026-12-01T23:35:58.538215+00:00",
@@ -37858,7 +38187,7 @@
         "title": "Ambivalent experiences in digital social services: An interpretative phenomenological analysis of disadvantaged women's interaction with digital welfare",
         "url": "https://doi.org/10.1016/j.giq.2026.102191"
       },
-      "last_checked_at": "2026-12-02T12:00:38.795165+00:00"
+      "last_checked_at": "2026-12-03T05:24:23.737961+00:00"
     },
     "doi:10.1037/apl0001426.supp": {
       "first_seen_at": "2026-11-11T02:29:12.970223+00:00",
@@ -37873,7 +38202,7 @@
         "title": "Supplemental Material for On Criterion Weighting to Reduce Adverse Impact",
         "url": "https://doi.org/10.1037/apl0001426.supp"
       },
-      "last_checked_at": "2026-12-02T12:00:38.795165+00:00"
+      "last_checked_at": "2026-12-03T05:24:23.737961+00:00"
     },
     "doi:10.1037/apl0001435.supp": {
       "first_seen_at": "2026-11-30T16:41:37.967640+00:00",
@@ -37888,7 +38217,7 @@
         "title": "Supplemental Material for Blessing in Disguise: Membership Change and Human Capital Resource Utilization",
         "url": "https://doi.org/10.1037/apl0001435.supp"
       },
-      "last_checked_at": "2026-12-02T12:00:38.795165+00:00"
+      "last_checked_at": "2026-12-03T05:24:23.737961+00:00"
     },
     "doi:10.1037/apl0001437.supp": {
       "first_seen_at": "2026-11-23T18:01:44.296307+00:00",
@@ -37903,7 +38232,7 @@
         "title": "Supplemental Material for Revisiting the Assumption of a Self-Regulatory Loop: A Cross-Lagged Study of the Relationship Between Role Ambiguity and Feedback Seeking",
         "url": "https://doi.org/10.1037/apl0001437.supp"
       },
-      "last_checked_at": "2026-12-02T12:00:38.795165+00:00"
+      "last_checked_at": "2026-12-03T05:24:23.737961+00:00"
     },
     "doi:10.1037/apl0001442.supp": {
       "first_seen_at": "2026-11-11T02:29:12.970223+00:00",
@@ -37918,7 +38247,7 @@
         "title": "Supplemental Material for A Meta-Analysis of Three Decades of Construct Measurement Research on Situational Judgment Tests: Toward a Balance Between Construct Clarity and Predictive Power",
         "url": "https://doi.org/10.1037/apl0001442.supp"
       },
-      "last_checked_at": "2026-12-02T12:00:38.795165+00:00"
+      "last_checked_at": "2026-12-03T05:24:23.737961+00:00"
     },
     "doi:10.1037/apl0001446.supp": {
       "first_seen_at": "2026-11-19T15:42:45.728772+00:00",
@@ -37933,7 +38262,7 @@
         "title": "Supplemental Material for Are Situational Judgment Tests Really Less Fakable? A Meta-Analysis",
         "url": "https://doi.org/10.1037/apl0001446.supp"
       },
-      "last_checked_at": "2026-12-02T12:00:38.795165+00:00"
+      "last_checked_at": "2026-12-03T05:24:23.737961+00:00"
     },
     "doi:10.1037/apl0001448.supp": {
       "first_seen_at": "2026-11-30T16:41:37.967640+00:00",
@@ -37948,7 +38277,7 @@
         "title": "Supplemental Material for Continuous-Time Mega-Analyses of Short-Term Reciprocal Relationships Between Job Stressors and Affect",
         "url": "https://doi.org/10.1037/apl0001448.supp"
       },
-      "last_checked_at": "2026-12-02T12:00:38.795165+00:00"
+      "last_checked_at": "2026-12-03T05:24:23.737961+00:00"
     },
     "doi:10.1037/apl0001456.supp": {
       "first_seen_at": "2026-11-30T16:41:37.967640+00:00",
@@ -37963,7 +38292,7 @@
         "title": "Supplemental Material for Exploring the Asymmetric Reciprocal Relationship Between Job Attitudes and Performance: A 50-Year Continuous Time Meta-Analysis of Panel Studies",
         "url": "https://doi.org/10.1037/apl0001456.supp"
       },
-      "last_checked_at": "2026-12-02T12:00:38.795165+00:00"
+      "last_checked_at": "2026-12-03T05:24:23.737961+00:00"
     },
     "doi:10.1037/pspa0000505.supp": {
       "first_seen_at": "2026-11-11T02:29:12.970223+00:00",
@@ -37978,7 +38307,7 @@
         "title": "Supplemental Material for A Systematic Investigation of Age–Gender Intersectional Stereotypes and Their Consequences",
         "url": "https://doi.org/10.1037/pspa0000505.supp"
       },
-      "last_checked_at": "2026-12-02T12:00:38.795165+00:00"
+      "last_checked_at": "2026-12-03T05:24:23.737961+00:00"
     },
     "doi:10.1037/pspi0000537.supp": {
       "first_seen_at": "2026-11-11T02:29:12.970223+00:00",
@@ -37993,7 +38322,7 @@
         "title": "Supplemental Material for Individual, Interpersonal, and Socioeconomic Predictors of Divorce: A 12-Year Prospective Study",
         "url": "https://doi.org/10.1037/pspi0000537.supp"
       },
-      "last_checked_at": "2026-12-02T12:00:38.795165+00:00"
+      "last_checked_at": "2026-12-03T05:24:23.737961+00:00"
     },
     "doi:10.1037/pspi0000538.supp": {
       "first_seen_at": "2026-11-11T02:29:12.970223+00:00",
@@ -38008,7 +38337,7 @@
         "title": "Supplemental Material for The More, the Better? Evidence of Parallel Growth in Intergroup Contact Quantity and Quality Over Time",
         "url": "https://doi.org/10.1037/pspi0000538.supp"
       },
-      "last_checked_at": "2026-12-02T12:00:38.795165+00:00"
+      "last_checked_at": "2026-12-03T05:24:23.737961+00:00"
     },
     "doi:10.1037/pspp0000620.supp": {
       "first_seen_at": "2026-11-11T02:29:12.970223+00:00",
@@ -38023,7 +38352,7 @@
         "title": "Supplemental Material for Navigating Divorce and Partner Bereavement: Personality and Trajectories of Change in Life Satisfaction and Mental Health",
         "url": "https://doi.org/10.1037/pspp0000620.supp"
       },
-      "last_checked_at": "2026-12-02T12:00:38.795165+00:00"
+      "last_checked_at": "2026-12-03T05:24:23.737961+00:00"
     },
     "doi:10.1037/pspp0000623.supp": {
       "first_seen_at": "2026-11-11T02:29:12.970223+00:00",
@@ -38038,7 +38367,7 @@
         "title": "Supplemental Material for Examining the Gender-Equality Paradox in Values Using a New Measure of Value-Based Gender Typicality",
         "url": "https://doi.org/10.1037/pspp0000623.supp"
       },
-      "last_checked_at": "2026-12-02T12:00:38.795165+00:00"
+      "last_checked_at": "2026-12-03T05:24:23.737961+00:00"
     },
     "doi:10.1037/pspp0000627.supp": {
       "first_seen_at": "2026-11-11T02:29:12.970223+00:00",
@@ -38053,7 +38382,7 @@
         "title": "Supplemental Material for The Structure and History of English Words That Describe People",
         "url": "https://doi.org/10.1037/pspp0000627.supp"
       },
-      "last_checked_at": "2026-12-02T12:00:38.795165+00:00"
+      "last_checked_at": "2026-12-03T05:24:23.737961+00:00"
     },
     "doi:10.1038/d41586-026-03578-y": {
       "first_seen_at": "2026-11-11T14:17:32.796666+00:00",
@@ -38070,7 +38399,7 @@
         "title": "The public trusts scientists with AI — more than it does anyone else",
         "url": "https://doi.org/10.1038/d41586-026-03578-y"
       },
-      "last_checked_at": "2026-12-02T12:00:38.795165+00:00"
+      "last_checked_at": "2026-12-03T05:24:23.737961+00:00"
     },
     "doi:10.1038/s41562-026-02639-6": {
       "first_seen_at": "2026-11-11T14:17:32.796666+00:00",
@@ -38123,7 +38452,7 @@
         "title": "AI ‘slop’ is a social judgement",
         "url": "https://doi.org/10.1038/s41562-026-02639-6"
       },
-      "last_checked_at": "2026-12-02T12:00:38.795165+00:00"
+      "last_checked_at": "2026-12-03T05:24:23.737961+00:00"
     },
     "doi:10.1038/s41562-026-02644-9": {
       "first_seen_at": "2026-11-26T16:51:00.526607+00:00",
@@ -38144,7 +38473,7 @@
         "title": "Exposure matters more than persuasiveness for digital mass persuasion",
         "url": "https://doi.org/10.1038/s41562-026-02644-9"
       },
-      "last_checked_at": "2026-12-02T12:00:38.795165+00:00"
+      "last_checked_at": "2026-12-03T05:24:23.737961+00:00"
     },
     "doi:10.1038/s41562-026-02646-7": {
       "first_seen_at": "2026-11-26T16:51:00.526607+00:00",
@@ -38165,7 +38494,168 @@
         "title": "Deepfakes pollute digital space and need upstream safeguards",
         "url": "https://doi.org/10.1038/s41562-026-02646-7"
       },
-      "last_checked_at": "2026-12-02T12:00:38.795165+00:00"
+      "last_checked_at": "2026-12-03T05:24:23.737961+00:00"
+    },
+    "doi:10.1080/10967494.2026.2754842": {
+      "first_seen_at": "2026-12-03T05:24:23.737961+00:00",
+      "item": {
+        "author_affiliations": {
+          "Bert George": [
+            "City University of Hong Kong"
+          ],
+          "Qianhui Li": [
+            "City University of Hong Kong"
+          ],
+          "Richard M. Walker": [
+            "Lingnan University"
+          ]
+        },
+        "authors": [
+          "Qianhui Li",
+          "Richard M. Walker",
+          "Bert George"
+        ],
+        "doi": "10.1080/10967494.2026.2754842",
+        "journal": "International Public Management Journal",
+        "journal_short": "IPMJ",
+        "publication_date": "2026-12-02",
+        "stable_id": "doi:10.1080/10967494.2026.2754842",
+        "title": "Eye tracking in public administration research: lessons and recommendations from adjacent fields",
+        "url": "https://doi.org/10.1080/10967494.2026.2754842"
+      },
+      "last_checked_at": "2026-12-03T05:24:23.737961+00:00"
+    },
+    "doi:10.1080/10967494.2026.2758179": {
+      "first_seen_at": "2026-12-03T05:24:23.737961+00:00",
+      "item": {
+        "author_affiliations": {
+          "Anne Vorre Hansen": [
+            "Social Sciences and Business, Roskilde University"
+          ],
+          "Kirsi Hyytinen": [
+            "Future-Proof Societies Research Team, VTT Technical Research Center of Finland"
+          ],
+          "Lars Fuglsang": [
+            "Social Sciences and Business, Roskilde University"
+          ],
+          "Paul Windrum": [
+            "Business School, Nottingham University"
+          ],
+          "Tiina Tuominen": [
+            "Finnish Institute of Occupational Health (FIOH)"
+          ]
+        },
+        "authors": [
+          "Lars Fuglsang",
+          "Tiina Tuominen",
+          "Kirsi Hyytinen",
+          "Anne Vorre Hansen",
+          "Paul Windrum"
+        ],
+        "doi": "10.1080/10967494.2026.2758179",
+        "journal": "International Public Management Journal",
+        "journal_short": "IPMJ",
+        "publication_date": "2026-12-02",
+        "stable_id": "doi:10.1080/10967494.2026.2758179",
+        "title": "Scripting public services as public value-creating practices: evidence from Nordic libraries",
+        "url": "https://doi.org/10.1080/10967494.2026.2758179"
+      },
+      "last_checked_at": "2026-12-03T05:24:23.737961+00:00"
+    },
+    "doi:10.1080/10967494.2026.2760356": {
+      "first_seen_at": "2026-12-03T05:24:23.737961+00:00",
+      "item": {
+        "author_affiliations": {
+          "Carla Del Gesso": [
+            "University of Milan"
+          ],
+          "Paola Parravicini": [
+            "University of Milan"
+          ],
+          "Renato Ruffini": [
+            "University of Milan"
+          ]
+        },
+        "authors": [
+          "Carla Del Gesso",
+          "Paola Parravicini",
+          "Renato Ruffini"
+        ],
+        "doi": "10.1080/10967494.2026.2760356",
+        "journal": "International Public Management Journal",
+        "journal_short": "IPMJ",
+        "publication_date": "2026-12-02",
+        "stable_id": "doi:10.1080/10967494.2026.2760356",
+        "title": "When does corruption destroy public value? Institutional inclusion as a contextual condition",
+        "url": "https://doi.org/10.1080/10967494.2026.2760356"
+      },
+      "last_checked_at": "2026-12-03T05:24:23.737961+00:00"
+    },
+    "doi:10.1080/10967494.2026.2762123": {
+      "first_seen_at": "2026-12-03T05:24:23.737961+00:00",
+      "item": {
+        "author_affiliations": {
+          "Ariel T. Powell": [
+            "University of Miami"
+          ],
+          "Milena I. Neshkova": [
+            "Florida International University"
+          ],
+          "William T. Jackson": [
+            "Florida State University"
+          ]
+        },
+        "authors": [
+          "Ariel T. Powell",
+          "William T. Jackson",
+          "Milena I. Neshkova"
+        ],
+        "doi": "10.1080/10967494.2026.2762123",
+        "journal": "International Public Management Journal",
+        "journal_short": "IPMJ",
+        "publication_date": "2026-12-02",
+        "stable_id": "doi:10.1080/10967494.2026.2762123",
+        "title": "Police or guardians? Policy choices and juvenile justice outcomes after the Parkland school shooting",
+        "url": "https://doi.org/10.1080/10967494.2026.2762123"
+      },
+      "last_checked_at": "2026-12-03T05:24:23.737961+00:00"
+    },
+    "doi:10.1080/14719037.2026.2770140": {
+      "first_seen_at": "2026-12-03T05:24:23.737961+00:00",
+      "item": {
+        "author_affiliations": {
+          "Bin Chen": [
+            "The City University of New York"
+          ],
+          "Bo Yan": [
+            "Xi’an Jiaotong University"
+          ],
+          "Long Wu": [
+            "Xi’an Jiaotong University"
+          ],
+          "Xiaomin Zhang": [
+            "Northwestern Polytechnical University"
+          ],
+          "Yao Liu": [
+            "Xi’an Jiaotong University"
+          ]
+        },
+        "authors": [
+          "Long Wu",
+          "Bin Chen",
+          "Bo Yan",
+          "Xiaomin Zhang",
+          "Yao Liu"
+        ],
+        "doi": "10.1080/14719037.2026.2770140",
+        "journal": "Public Management Review",
+        "journal_short": "PMR",
+        "publication_date": "2026-12-02",
+        "stable_id": "doi:10.1080/14719037.2026.2770140",
+        "title": "Does accountability matter in collaborative governance and how? Insights from a necessary condition analysis and generalized analytic induction",
+        "url": "https://doi.org/10.1080/14719037.2026.2770140"
+      },
+      "last_checked_at": "2026-12-03T05:24:23.737961+00:00"
     },
     "doi:10.1080/14719037.2026.2772581": {
       "first_seen_at": "2026-12-02T12:00:38.795165+00:00",
@@ -38194,7 +38684,79 @@
         "title": "Intensity matters: how telework affects mental health of government employees with long COVID",
         "url": "https://doi.org/10.1080/14719037.2026.2772581"
       },
-      "last_checked_at": "2026-12-02T12:00:38.795165+00:00"
+      "last_checked_at": "2026-12-03T05:24:23.737961+00:00"
+    },
+    "doi:10.1080/15309576.2026.2766286": {
+      "first_seen_at": "2026-12-03T05:24:23.737961+00:00",
+      "item": {
+        "author_affiliations": {
+          "Gang Chen": [
+            "University at Albany, State University of New York"
+          ],
+          "Hyoeun Kim": [
+            "University of Illinois Chicago"
+          ]
+        },
+        "authors": [
+          "Hyoeun Kim",
+          "Gang Chen"
+        ],
+        "doi": "10.1080/15309576.2026.2766286",
+        "journal": "Public Performance & Management Review",
+        "journal_short": "PPMR",
+        "publication_date": "2026-12-02",
+        "stable_id": "doi:10.1080/15309576.2026.2766286",
+        "title": "Fiscal Stress and Local Government Contracting Decisions: Evidence from New York State",
+        "url": "https://doi.org/10.1080/15309576.2026.2766286"
+      },
+      "last_checked_at": "2026-12-03T05:24:23.737961+00:00"
+    },
+    "doi:10.1080/15309576.2026.2771409": {
+      "first_seen_at": "2026-12-03T05:24:23.737961+00:00",
+      "item": {
+        "author_affiliations": {
+          "Md Nazirul Islam Sarker": [
+            "School of Public Administration, Xi’an University of Finance and Economics",
+            "Miyan Research Institute, International University of Business Agriculture and Technology"
+          ]
+        },
+        "authors": [
+          "Md Nazirul Islam Sarker"
+        ],
+        "doi": "10.1080/15309576.2026.2771409",
+        "journal": "Public Performance & Management Review",
+        "journal_short": "PPMR",
+        "publication_date": "2026-12-02",
+        "stable_id": "doi:10.1080/15309576.2026.2771409",
+        "title": "Citizen Co-Production and Public Value in Contemporary Governance: Mapping Mechanisms, Equity tradeoffs, and Performance Effects",
+        "url": "https://doi.org/10.1080/15309576.2026.2771409"
+      },
+      "last_checked_at": "2026-12-03T05:24:23.737961+00:00"
+    },
+    "doi:10.1080/15309576.2026.2771410": {
+      "first_seen_at": "2026-12-03T05:24:23.737961+00:00",
+      "item": {
+        "author_affiliations": {
+          "Eirini M. Mitropoulou": [
+            "University of Crete"
+          ],
+          "Leonidas A. Zampetakis": [
+            "University of Crete"
+          ]
+        },
+        "authors": [
+          "Leonidas A. Zampetakis",
+          "Eirini M. Mitropoulou"
+        ],
+        "doi": "10.1080/15309576.2026.2771410",
+        "journal": "Public Performance & Management Review",
+        "journal_short": "PPMR",
+        "publication_date": "2026-12-02",
+        "stable_id": "doi:10.1080/15309576.2026.2771410",
+        "title": "Daily Enacted Emotional Intelligence and Supportive Change-Oriented Behavior in the Public Sector: Examining Job Tenure as a Potential Boundary Condition",
+        "url": "https://doi.org/10.1080/15309576.2026.2771410"
+      },
+      "last_checked_at": "2026-12-03T05:24:23.737961+00:00"
     },
     "doi:10.1086/736804": {
       "first_seen_at": "2026-10-01T13:08:20.983834+00:00",
@@ -38223,7 +38785,7 @@
         "title": "Special Interest Trade-Offs: Campaign Finance Reforms and Religious Influence in Politics in Brazil",
         "url": "https://doi.org/10.1086/736804"
       },
-      "last_checked_at": "2026-12-02T12:00:38.795165+00:00"
+      "last_checked_at": "2026-12-03T05:24:23.737961+00:00"
     },
     "doi:10.1086/743911": {
       "first_seen_at": "2026-08-31T18:00:06.600986+00:00",
@@ -38243,7 +38805,7 @@
         "title": "Politicians and Daughters: A Large-Sample Preregistered Multiverse Test",
         "url": "https://doi.org/10.1086/743911"
       },
-      "last_checked_at": "2026-12-02T12:00:38.795165+00:00"
+      "last_checked_at": "2026-12-03T05:24:23.737961+00:00"
     },
     "doi:10.1086/743912": {
       "first_seen_at": "2026-08-31T18:00:06.600986+00:00",
@@ -38260,7 +38822,7 @@
         "title": "On Republican Domination: Weibo as History and Concept",
         "url": "https://doi.org/10.1086/743912"
       },
-      "last_checked_at": "2026-12-02T12:00:38.795165+00:00"
+      "last_checked_at": "2026-12-03T05:24:23.737961+00:00"
     },
     "doi:10.1086/744063": {
       "first_seen_at": "2026-09-15T11:41:33.512995+00:00",
@@ -38277,7 +38839,7 @@
         "title": "The Politics of Criminalized Places: Aggressive Policing and Political Mobilization",
         "url": "https://doi.org/10.1086/744063"
       },
-      "last_checked_at": "2026-12-02T12:00:38.795165+00:00"
+      "last_checked_at": "2026-12-03T05:24:23.737961+00:00"
     },
     "doi:10.1086/744064": {
       "first_seen_at": "2026-09-15T11:41:33.512995+00:00",
@@ -38295,7 +38857,7 @@
         "title": "What's in a name? Name recognition, place-based identities, and candidate success",
         "url": "https://doi.org/10.1086/744064"
       },
-      "last_checked_at": "2026-12-02T12:00:38.795165+00:00"
+      "last_checked_at": "2026-12-03T05:24:23.737961+00:00"
     },
     "doi:10.1086/744128": {
       "first_seen_at": "2026-09-30T12:30:45.555578+00:00",
@@ -38312,7 +38874,7 @@
         "title": "Exclusionary Backlash to Job Loss: Evidence from Germany",
         "url": "https://doi.org/10.1086/744128"
       },
-      "last_checked_at": "2026-12-02T12:00:38.795165+00:00"
+      "last_checked_at": "2026-12-03T05:24:23.737961+00:00"
     },
     "doi:10.1086/744218": {
       "first_seen_at": "2026-09-30T12:30:45.555578+00:00",
@@ -38331,7 +38893,7 @@
         "title": "Consequential histories: A field experiment at the US Holocaust Memorial Museum",
         "url": "https://doi.org/10.1086/744218"
       },
-      "last_checked_at": "2026-12-02T12:00:38.795165+00:00"
+      "last_checked_at": "2026-12-03T05:24:23.737961+00:00"
     },
     "doi:10.1086/744219": {
       "first_seen_at": "2026-09-30T12:30:45.555578+00:00",
@@ -38349,7 +38911,7 @@
         "title": "The Evolution of Collective Action: Evidence from Mexico",
         "url": "https://doi.org/10.1086/744219"
       },
-      "last_checked_at": "2026-12-02T12:00:38.795165+00:00"
+      "last_checked_at": "2026-12-03T05:24:23.737961+00:00"
     },
     "doi:10.1086/744221": {
       "first_seen_at": "2026-09-30T12:30:45.555578+00:00",
@@ -38368,7 +38930,7 @@
         "title": "Surveil Thy Neighbor: Priming Policy Preferences and Support for State Surveillance",
         "url": "https://doi.org/10.1086/744221"
       },
-      "last_checked_at": "2026-12-02T12:00:38.795165+00:00"
+      "last_checked_at": "2026-12-03T05:24:23.737961+00:00"
     },
     "doi:10.1086/744412": {
       "first_seen_at": "2026-10-14T11:47:57.221501+00:00",
@@ -38386,7 +38948,7 @@
         "title": "“Rights Talk” Can Inhibit Persuasion and Compromise",
         "url": "https://doi.org/10.1086/744412"
       },
-      "last_checked_at": "2026-12-02T12:00:38.795165+00:00"
+      "last_checked_at": "2026-12-03T05:24:23.737961+00:00"
     },
     "doi:10.1086/744414": {
       "first_seen_at": "2026-10-14T11:47:57.221501+00:00",
@@ -38403,7 +38965,7 @@
         "title": "The Ground of Judgment",
         "url": "https://doi.org/10.1086/744414"
       },
-      "last_checked_at": "2026-12-02T12:00:38.795165+00:00"
+      "last_checked_at": "2026-12-03T05:24:23.737961+00:00"
     },
     "doi:10.1086/744415": {
       "first_seen_at": "2026-10-14T11:47:57.221501+00:00",
@@ -38422,7 +38984,7 @@
         "title": "Diffuse Review, Diminished Accountability: Public Reactions to Judicial Checks on Executives",
         "url": "https://doi.org/10.1086/744415"
       },
-      "last_checked_at": "2026-12-02T12:00:38.795165+00:00"
+      "last_checked_at": "2026-12-03T05:24:23.737961+00:00"
     },
     "doi:10.1086/744573": {
       "first_seen_at": "2026-10-21T11:44:33.182624+00:00",
@@ -38440,7 +39002,7 @@
         "title": "The Distinctive Nature of Non-Partisanship: How Independents Pursue and Prioritize Political Information",
         "url": "https://doi.org/10.1086/744573"
       },
-      "last_checked_at": "2026-12-02T12:00:38.795165+00:00"
+      "last_checked_at": "2026-12-03T05:24:23.737961+00:00"
     },
     "doi:10.1086/744871": {
       "first_seen_at": "2026-11-11T02:29:12.970223+00:00",
@@ -38457,7 +39019,7 @@
         "title": "Running in Context: Marginalization, Political Ambition, and Candidate Emergence",
         "url": "https://doi.org/10.1086/744871"
       },
-      "last_checked_at": "2026-12-02T12:00:38.795165+00:00"
+      "last_checked_at": "2026-12-03T05:24:23.737961+00:00"
     },
     "doi:10.1086/744929": {
       "first_seen_at": "2026-11-14T13:28:37.257982+00:00",
@@ -38504,7 +39066,7 @@
         "title": "Political Unfriending on Facebook: Evidence from over 180 Million Users",
         "url": "https://doi.org/10.1086/744929"
       },
-      "last_checked_at": "2026-12-02T12:00:38.795165+00:00"
+      "last_checked_at": "2026-12-03T05:24:23.737961+00:00"
     },
     "doi:10.1086/744971": {
       "first_seen_at": "2026-11-17T15:57:19.481357+00:00",
@@ -38523,7 +39085,7 @@
         "title": "Breaking the Legal Stalemate: How Membership Changes and Position Uncertainty Shift Attorney Strategies at the U.S. Supreme Court",
         "url": "https://doi.org/10.1086/744971"
       },
-      "last_checked_at": "2026-12-02T12:00:38.795165+00:00"
+      "last_checked_at": "2026-12-03T05:24:23.737961+00:00"
     },
     "doi:10.1086/745129": {
       "first_seen_at": "2026-12-01T23:35:58.538215+00:00",
@@ -38540,27 +39102,7 @@
         "title": "Two Warring Ideals: In-group Resentment, Racial Solidarity, and Black Racial Conservatism",
         "url": "https://doi.org/10.1086/745129"
       },
-      "last_checked_at": "2026-12-02T12:00:38.795165+00:00"
-    },
-    "doi:10.1086/745130": {
-      "first_seen_at": "2026-12-01T23:35:58.538215+00:00",
-      "item": {
-        "author_affiliations": {},
-        "authors": [
-          "Elias Dinas",
-          "Anna Getmansky",
-          "Biljana Meiske",
-          "Julian Wucherpfennig"
-        ],
-        "doi": "10.1086/745130",
-        "journal": "The Journal of Politics",
-        "journal_short": "JOP",
-        "publication_date": "2026-12-01",
-        "stable_id": "doi:10.1086/745130",
-        "title": "A Grip on the Mind: Stereotypes and Information Recognition Failure",
-        "url": "https://doi.org/10.1086/745130"
-      },
-      "last_checked_at": "2026-12-02T12:00:38.795165+00:00"
+      "last_checked_at": "2026-12-03T05:24:23.737961+00:00"
     },
     "doi:10.1086/745199": {
       "first_seen_at": "2026-12-01T23:35:58.538215+00:00",
@@ -38577,25 +39119,7 @@
         "title": "Supreme Court Policymaking and the Limits of Electoral Accountability",
         "url": "https://doi.org/10.1086/745199"
       },
-      "last_checked_at": "2026-12-02T12:00:38.795165+00:00"
-    },
-    "doi:10.1086/745200": {
-      "first_seen_at": "2026-12-01T23:35:58.538215+00:00",
-      "item": {
-        "author_affiliations": {},
-        "authors": [
-          "Yesola Kweon",
-          "Hanzhang Liu"
-        ],
-        "doi": "10.1086/745200",
-        "journal": "The Journal of Politics",
-        "journal_short": "JOP",
-        "publication_date": "2026-12-01",
-        "stable_id": "doi:10.1086/745200",
-        "title": "Trusting an Authoritarian Government without Women? Gender Representation and Regime Legitimacy in China",
-        "url": "https://doi.org/10.1086/745200"
-      },
-      "last_checked_at": "2026-12-02T12:00:38.795165+00:00"
+      "last_checked_at": "2026-12-03T05:24:23.737961+00:00"
     },
     "doi:10.1093/poq/nfag065": {
       "first_seen_at": "2026-08-27T21:01:23.767507+00:00",
@@ -38616,7 +39140,7 @@
         "title": "Larry M. Bartels and Katherine J. Cramer. The Politics of Social Change: From the Sixties to the Present Through the Eyes of a Generation",
         "url": "https://doi.org/10.1093/poq/nfag065"
       },
-      "last_checked_at": "2026-12-02T12:00:38.795165+00:00"
+      "last_checked_at": "2026-12-03T05:24:23.737961+00:00"
     },
     "doi:10.1111/pops.70156": {
       "first_seen_at": "2026-10-01T13:08:20.983834+00:00",
@@ -38631,7 +39155,7 @@
         "title": "Issue Information",
         "url": "https://doi.org/10.1111/pops.70156"
       },
-      "last_checked_at": "2026-12-02T12:00:38.795165+00:00"
+      "last_checked_at": "2026-12-03T05:24:23.737961+00:00"
     },
     "doi:10.1111/psj.70163": {
       "first_seen_at": "2026-08-29T15:37:50.345702+00:00",
@@ -38646,7 +39170,7 @@
         "title": "Issue Information",
         "url": "https://doi.org/10.1111/psj.70163"
       },
-      "last_checked_at": "2026-12-02T12:00:38.795165+00:00"
+      "last_checked_at": "2026-12-03T05:24:23.737961+00:00"
     },
     "doi:10.1111/puar.70170": {
       "first_seen_at": "2026-08-12T11:57:06.455809+00:00",
@@ -38667,7 +39191,7 @@
         "title": "Public Administration in the 21st Century: A Global South Perspective, 2nd ed. By RumkiBasu, London: Routledge, 2025. 182 pp.",
         "url": "https://doi.org/10.1111/puar.70170"
       },
-      "last_checked_at": "2026-12-02T12:00:38.795165+00:00"
+      "last_checked_at": "2026-12-03T05:24:23.737961+00:00"
     },
     "doi:10.1111/puar.70182": {
       "first_seen_at": "2026-08-28T21:21:22.563180+00:00",
@@ -38682,7 +39206,7 @@
         "title": "American Society for Public Administration Code of Ethics",
         "url": "https://doi.org/10.1111/puar.70182"
       },
-      "last_checked_at": "2026-12-02T12:00:38.795165+00:00"
+      "last_checked_at": "2026-12-03T05:24:23.737961+00:00"
     },
     "doi:10.1111/puar.70183": {
       "first_seen_at": "2026-08-28T21:21:22.563180+00:00",
@@ -38697,7 +39221,7 @@
         "title": "Celebrating 86 Years",
         "url": "https://doi.org/10.1111/puar.70183"
       },
-      "last_checked_at": "2026-12-02T12:00:38.795165+00:00"
+      "last_checked_at": "2026-12-03T05:24:23.737961+00:00"
     },
     "doi:10.25300/misq/2026/504e1": {
       "first_seen_at": "2026-12-01T23:35:58.538215+00:00",
@@ -38714,44 +39238,37 @@
         "title": "Editor’s Comments",
         "url": "https://doi.org/10.25300/misq/2026/504e1"
       },
-      "last_checked_at": "2026-12-02T12:00:38.795165+00:00"
+      "last_checked_at": "2026-12-03T05:24:23.737961+00:00"
     },
-    "doi:10.5465/annals.2022.0199": {
-      "first_seen_at": "2026-12-01T23:35:58.538215+00:00",
+    "doi:10.5465/amj.2024.1521": {
+      "first_seen_at": "2026-12-03T05:24:23.737961+00:00",
       "item": {
         "author_affiliations": {
-          "Ashley Fulmer": [
-            "Georgia State University"
+          "J. Robert Mitchell": [
+            "Colorado State University"
           ],
-          "Jeewon Gwak": [
-            "Georgia State University"
+          "Richard Gettys": [
+            "Pennsylvania State University"
           ],
-          "Leigh Anne Liu": [
-            "Georgia State University"
-          ],
-          "Nicole Gillespie": [
-            "University of Melbourne"
-          ],
-          "Sung Hyoun Hong": [
-            "Georgia State University"
+          "Ronald K. Mitchell": [
+            "Texas Tech University"
           ]
         },
         "authors": [
-          "Ashley Fulmer",
-          "Nicole Gillespie",
-          "Jeewon Gwak",
-          "Sung Hyoun Hong",
-          "Leigh Anne Liu"
+          "Trevor Israelsen",
+          "Richard Gettys",
+          "J. Robert Mitchell",
+          "Ronald K. Mitchell"
         ],
-        "doi": "10.5465/annals.2022.0199",
-        "journal": "Academy of Management Annals",
-        "journal_short": "AMA",
-        "publication_date": "2026-12-01",
-        "stable_id": "doi:10.5465/annals.2022.0199",
-        "title": "Navigating Vulnerability at Work: Conceptual Clarification and an Integrated Framework",
-        "url": "https://doi.org/10.5465/annals.2022.0199"
+        "doi": "10.5465/amj.2024.1521",
+        "journal": "Academy of Management Journal",
+        "journal_short": "AMJ",
+        "publication_date": "2026-12-02",
+        "stable_id": "doi:10.5465/amj.2024.1521",
+        "title": "When Practices of Care Come to Signify Harm: Meaning Inversion and the Entanglement between Means and Ends in Child Welfare Organizations",
+        "url": "https://doi.org/10.5465/amj.2024.1521"
       },
-      "last_checked_at": "2026-12-02T12:00:38.795165+00:00"
+      "last_checked_at": "2026-12-03T05:24:23.737961+00:00"
     }
   },
   "skipped": {
