@@ -53,7 +53,7 @@ concurrency:
 jobs:
   digest:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 60
     env:
       CROSSREF_MAILTO: ${{ secrets.CROSSREF_MAILTO }}
       NEWSLETTER_TO: ${{ secrets.NEWSLETTER_TO }}
