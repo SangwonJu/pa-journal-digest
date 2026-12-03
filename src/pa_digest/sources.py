@@ -20,7 +20,8 @@ from .models import Article, normalize_doi
 CROSSREF_API = "https://api.crossref.org"
 SEMANTIC_SCHOLAR_API = "https://api.semanticscholar.org/graph/v1"
 OPENALEX_API = "https://api.openalex.org"
-PUBLISHER_READER_API = "https://r.jina.ai/http://"
+EUROPE_PMC_API = "https://www.ebi.ac.uk/europepmc/webservices/rest/search"
+PUBLISHER_READER_API ="https://r.jina.ai/http://"
 
 PUBLISHER_ABSTRACT_META_NAMES = {
     "citation_abstract",
@@ -331,10 +332,30 @@ class MetadataClient:
         ):
             self._apply_openalex_metadata(article)
         if not article.abstract:
+            abstract = complete_abstract(self._europe_pmc_abstract(article.doi))
+            if abstract:
+                article.abstract = abstract
+                article.abstract_source = "Europe PMC"
+        if not article.abstract:
             abstract = complete_abstract(self._publisher_abstract(article.doi, article.title))
             if abstract:
                 article.abstract = abstract
                 article.abstract_source = "Publisher"
+
+    def _europe_pmc_abstract(self, doi: str) -> str | None:
+        """PubMed and other Europe PMC records carry abstracts for many psychology and policy papers."""
+        try:
+            response = self._get(
+                EUROPE_PMC_API,
+                params={"query": f'DOI:"{doi}"', "resultType": "core", "format": "json", "pageSize": "1"},
+            )
+            results = response.json().get("resultList", {}).get("result") or []
+            for result in results:
+                if normalize_doi(result.get("doi")) == normalize_doi(doi) and result.get("abstractText"):
+                    return str(result["abstractText"])
+            return None
+        except (httpx.HTTPError, KeyError, TypeError, ValueError):
+            return None
 
     def _semantic_scholar_abstract(self, doi: str) -> str | None:
         try:

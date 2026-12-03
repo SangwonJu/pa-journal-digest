@@ -1,17 +1,10 @@
 name: Daily PA Journal Digest
 
-# GitHub starts scheduled runs many hours late (9-18 hours in late November 2026), so the
-# daily delivery is started by an external scheduler at 6:40 a.m. ET through workflow_dispatch
-# with scheduled=true. The cron entries stay as a backup; the once-a-day guard stops a
-# second email.
+# The daily delivery is started only by an external scheduler (cron-job.org) at 7:00 a.m. ET,
+# through workflow_dispatch with scheduled=true. GitHub's own cron is not used: it started runs
+# 9-18 hours late in late November 2026, and on 2026-12-03 a backup cron run sent the digest at
+# 12:42 a.m. and another raced it with a stale ledger.
 on:
-  schedule:
-    - cron: "5 0 * * *"
-      timezone: "America/New_York"
-    - cron: "25 0 * * *"
-      timezone: "America/New_York"
-    - cron: "45 0 * * *"
-      timezone: "America/New_York"
   workflow_dispatch:
     inputs:
       scheduled:
@@ -66,6 +59,9 @@ jobs:
     steps:
       - uses: actions/checkout@v6
         with:
+          # The tip of main when the job starts, so a run queued behind another sees the ledger
+          # that run just committed (not the commit that existed when this run was triggered).
+          ref: main
           fetch-depth: 0
 
       - uses: actions/setup-python@v6

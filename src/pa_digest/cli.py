@@ -25,6 +25,10 @@ DEFAULT_ARCHIVE = Path("data/PA_Journal_Digest_Archive.xlsx")
 NEW_YORK = ZoneInfo("America/New_York")
 AI_ONLY_JOURNALS = {journal.short_name for journal in JOURNALS if journal.ai_social_only}
 AI_OR_PA_JOURNALS = {journal.short_name for journal in JOURNALS if journal.ai_or_pa_only}
+# A paper waits this long for a complete abstract; then it is sent with a title-based summary.
+ABSTRACT_WAIT = timedelta(days=2)
+# Papers this old that never got an abstract are not worth a late title-only entry.
+STALE_AFTER = timedelta(days=30)
 
 
 def _set_github_output(name: str, value: str) -> None:
@@ -83,20 +87,43 @@ def prepare(args: argparse.Namespace) -> int:
                 start, local_today, relevance_filter=summarizer.select_ai_social
             )
             candidates = {article.stable_id: article for article in discovered}
+            include_sent = getattr(args, "include_sent", False)
             for record in state.pending_records:
                 pending_article = metadata.by_public_record(record)
+                if include_sent and pending_article.publication_date < start:
+                    continue  # a rebuild covers only its own window
                 candidates[pending_article.stable_id] = pending_article
-            include_sent = getattr(args, "include_sent", False)
             done_ids = state.skipped_ids if include_sent else state.sent_ids | state.skipped_ids
             unsent = [article for article in candidates.values() if article.stable_id not in done_ids]
             waiting = [article for article in unsent if not article.abstract]
             articles = [article for article in unsent if article.abstract]
+            stale = [
+                article
+                for article in waiting
+                if article.publication_date < local_today - STALE_AFTER
+            ]
+            overdue = [
+                article
+                for article in waiting
+                if article not in stale
+                and (
+                    include_sent
+                    or (
+                        (first_seen := state.pending_first_seen(article.stable_id)) is not None
+                        and now - first_seen >= ABSTRACT_WAIT
+                    )
+                )
+            ]
+            articles += overdue
+            waiting = [article for article in waiting if article not in stale and article not in overdue]
+            if stale and not args.dry_run:
+                state.mark_skipped(stale, "no_abstract", now.isoformat())
             if not args.dry_run:
                 pending_changed = state.update_pending(
                     waiting,
                     {article.stable_id for article in articles},
                     now.isoformat(),
-                )
+                ) or bool(stale)
                 if pending_changed:
                     state.save()
                     _set_github_output("state_changed", "true")
@@ -122,8 +149,6 @@ def prepare(args: argparse.Namespace) -> int:
             resent = include_sent
     finally:
         metadata.close()
-
-    articles = [article for article in articles if article.abstract]
 
     for article in articles:
         summarizer.summarize(article)

@@ -100,11 +100,14 @@ new articles at all, only the confirmation notice is sent.
 
 1. Crossref is queried for each journal's articles by ISSN and a publication date within the last
    seven days.
-2. If Crossref lacks an abstract or author affiliations, public metadata from Semantic Scholar and
-   OpenAlex is checked. An incomplete abstract is treated as missing and the next source is tried:
-   fewer than 50 words, a snippet cut off with `...`, a fragment starting mid-sentence, or an image
-   URL scraped in place of the abstract. Articles without a complete abstract are not sent; they are
-   held on a waiting list and sent later once an abstract becomes available.
+2. If Crossref lacks an abstract or author affiliations, other sources are checked in order:
+   Semantic Scholar, OpenAlex, Europe PMC (PubMed records), and the publisher's article page. An
+   incomplete abstract is treated as missing and the next source is tried: fewer than 50 words, a
+   snippet cut off with `...`, a fragment starting mid-sentence, or an image URL scraped in place of
+   the abstract. An article without a complete abstract waits on a list and is checked again on each
+   run. After two days it is sent anyway, with a summary based on the title and a note that no
+   abstract was available. An article published more than 30 days ago that never got an abstract is
+   taken off the list (recorded under `skipped` as `no_abstract`).
 3. Obvious book reviews, corrections, retractions, and tables of contents are excluded. Editorials,
    editor's notes, and special-issue or symposium introductions are first filtered by title; any
    that the title filter misses are identified and dropped by OpenAI at the summary stage. Items
@@ -148,7 +151,8 @@ permissions** must be allowed so that Actions can commit the delivery ledger.
 ## External scheduler
 
 A free scheduler such as [cron-job.org](https://cron-job.org) starts the daily delivery on time by
-calling the GitHub API at 6:40 a.m. Eastern Time.
+calling the GitHub API at 7:00 a.m. Eastern Time. It is the only thing that starts the daily delivery;
+the workflow has no GitHub cron schedule.
 
 1. Create a fine-grained personal access token at **GitHub → Settings → Developer settings →
    Personal access tokens → Fine-grained tokens**. Under **Repository access** choose only this
@@ -160,7 +164,7 @@ calling the GitHub API at 6:40 a.m. Eastern Time.
    - Headers: `Authorization: Bearer <token>`, `Accept: application/vnd.github+json`,
      `X-GitHub-Api-Version: 2022-11-28`, `Content-Type: application/json`
    - Body: `{"ref": "main", "inputs": {"scheduled": "true"}}`
-   - Schedule: every day at 06:40, time zone `America/New_York`
+   - Schedule: every day at 07:00 (crontab `0 7 * * *`), time zone `America/New_York`
 3. A successful call returns HTTP `204` and a new run appears in the Actions tab within seconds.
 
 `scheduled=true` makes the run behave exactly like a scheduled one: it sends for real, skips the
@@ -176,7 +180,7 @@ paste it into code, commits, issues, or chats.
    articles from the last seven days.
 
 If there are no new articles, a notice email saying `오늘은 새로 확인된 논문이 없습니다` ("No new
-articles were found today") is sent. Scheduled runs can be delayed depending on GitHub Actions load.
+articles were found today") is sent.
 
 Turn on `resend_latest` in a manual run only when the latest batch that was already sent needs to be
 sent again with the current design. To rebuild and resend the recent window (`lookback_days`) from
@@ -191,13 +195,13 @@ If a job stops after the send request but before the ledger commit, the batch is
 `prepared` state. Within 24 hours it is retried safely with the same Resend idempotency key. After 24
 hours, automatic sending stops.
 
-GitHub's own schedule is best effort, and it has been starting runs 9–18 hours late (the 12:05 a.m.
-run on 2026-12-01 started at 6:35 p.m.). The daily delivery is therefore started by an external
-scheduler (see [External scheduler](#external-scheduler)) at 6:40 a.m. Eastern Time. The cron
-entries at 12:05, 12:25, and 12:45 a.m. Eastern Time stay as a backup; they use
-`timezone: "America/New_York"`, so they follow daylight saving time. A run that starts while another
-is in progress waits for it rather than cancelling it, so a delivery is never cut off midway. Only
-the first successful run of the day sends; later runs exit through the once-a-day guard.
+GitHub's own schedule is best effort and started runs 9–18 hours late in late November 2026, and a
+late cron backup sent the 2026-12-03 email at 12:42 a.m. and then raced the 7:00 a.m. run. The GitHub
+cron entries were therefore removed: only the external scheduler (see
+[External scheduler](#external-scheduler)) starts the daily delivery, at 7:00 a.m. Eastern Time. A
+run that starts while another is in progress waits for it rather than cancelling it, and it checks
+out the latest `main`, so it sees the ledger the earlier run just committed. Only the first
+successful run of the day sends; later runs exit through the once-a-day guard.
 
 If you confirm in the Resend dashboard that the email was not delivered:
 

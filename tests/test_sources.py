@@ -222,3 +222,33 @@ def test_broad_journals_drop_commentary() -> None:
     assert not is_research_item(make("Reply to: Sycophancy", "10.1038/s41586-026-2", nature), nature)
     assert not is_research_item(make("Perspective: AI and science", "10.1038/s41586-026-3", nature), nature)
     assert is_research_item(make("Reply to Kettl", "10.1/gov", governance), governance)
+
+
+def test_enrich_metadata_falls_back_to_europe_pmc() -> None:
+    import httpx
+
+    from pa_digest import sources
+
+    abstract = " ".join(["Street-level bureaucrats weighed citizen claims in a survey experiment."] * 8)
+
+    def handler(request: httpx.Request) -> httpx.Response:
+        if request.url.host == "www.ebi.ac.uk":
+            assert request.url.params["query"] == 'DOI:"10.1234/epmc"'
+            return httpx.Response(
+                200, json={"resultList": {"result": [{"doi": "10.1234/EPMC", "abstractText": abstract}]}}
+            )
+        return httpx.Response(404)
+
+    client = sources.MetadataClient("digest-check@example.com")
+    client.client = httpx.Client(transport=httpx.MockTransport(handler))
+    article = Article(
+        doi="10.1234/epmc",
+        title="A Study",
+        journal="Governance",
+        journal_short="Governance",
+        publication_date=date(2026, 8, 7),
+        url="https://doi.org/10.1234/epmc",
+    )
+    client.enrich_metadata(article)
+    assert article.abstract_source == "Europe PMC"
+    assert article.abstract == abstract

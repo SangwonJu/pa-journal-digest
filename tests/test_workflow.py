@@ -1,13 +1,13 @@
 from pathlib import Path
 
 
-def test_daily_schedule_starts_early_to_target_7am_delivery() -> None:
+def test_delivery_is_started_only_by_the_external_scheduler() -> None:
     workflow = Path(".github/workflows/daily-digest.yml").read_text(encoding="utf-8")
 
-    for cron in ("5 0 * * *", "25 0 * * *", "45 0 * * *"):
-        assert f'cron: "{cron}"' in workflow
-    assert workflow.count('timezone: "America/New_York"') == 3
+    assert "schedule:" not in workflow
+    assert "cron:" not in workflow
     assert "cancel-in-progress: false" in workflow
+    assert "ref: main" in workflow
 
 
 def test_external_scheduler_dispatch_counts_as_the_daily_delivery() -> None:

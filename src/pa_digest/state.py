@@ -57,6 +57,15 @@ class StateStore:
             if isinstance(entry, dict) and isinstance(entry.get("item"), dict)
         ]
 
+    def pending_first_seen(self, stable_id: str) -> datetime | None:
+        entry = self.data.get("pending", {}).get(stable_id)
+        if not isinstance(entry, dict) or not entry.get("first_seen_at"):
+            return None
+        try:
+            return datetime.fromisoformat(str(entry["first_seen_at"]))
+        except ValueError:
+            return None
+
     def update_pending(
         self,
         waiting: list[Article],

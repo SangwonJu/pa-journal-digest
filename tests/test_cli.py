@@ -37,15 +37,15 @@ class StubSummarizer:
         article.method = "서베이"
 
 
-def article_with_abstract(abstract: str | None) -> Article:
-    from datetime import date
+def article_with_abstract(abstract: str | None, published=None) -> Article:
+    from datetime import date, timedelta
 
     return Article(
         doi="10.1234/pending",
         title="A Pending Research Article",
         journal="Governance",
         journal_short="Governance",
-        publication_date=date(2026, 8, 8),
+        publication_date=published or date.today() - timedelta(days=3),
         url="https://doi.org/10.1234/pending",
         abstract=abstract,
     )
@@ -152,6 +152,64 @@ def test_pending_article_is_included_once_abstract_appears(tmp_path, monkeypatch
     batch = PreparedBatch.model_validate_json(output_path.read_text(encoding="utf-8"))
     assert [item.stable_id for item in batch.articles] == [article_with_abstract(None).stable_id]
     assert StateStore(state_path).pending_records == []
+
+
+class StillMissingMetadataClient(EmptyMetadataClient):
+    published = None
+
+    def by_public_record(self, record):
+        return article_with_abstract(None, self.published)
+
+
+def _waiting_args(state_path, output_path):
+    return Namespace(
+        state=state_path,
+        output=output_path,
+        lookback_days=7,
+        resend_latest=False,
+        dry_run=False,
+        daily_once=False,
+    )
+
+
+def test_pending_article_goes_out_title_only_after_waiting(tmp_path, monkeypatch) -> None:
+    from datetime import timedelta
+
+    state_path = tmp_path / "state.json"
+    output_path = tmp_path / "build" / "batch.json"
+    store = StateStore(state_path)
+    waited_since = datetime.now(UTC) - cli.ABSTRACT_WAIT - timedelta(hours=1)
+    store.update_pending([article_with_abstract(None)], set(), waited_since.isoformat())
+    store.save()
+    monkeypatch.setenv("CROSSREF_MAILTO", "researcher@example.edu")
+    monkeypatch.setattr(cli, "MetadataClient", StillMissingMetadataClient)
+    monkeypatch.setattr(cli, "ArticleSummarizer", StubSummarizer)
+
+    assert cli.prepare(_waiting_args(state_path, output_path)) == 0
+    batch = PreparedBatch.model_validate_json(output_path.read_text(encoding="utf-8"))
+    assert [item.stable_id for item in batch.articles] == [article_with_abstract(None).stable_id]
+    assert batch.articles[0].abstract is None
+    assert StateStore(state_path).pending_records == []
+
+
+def test_old_pending_article_without_abstract_is_retired(tmp_path, monkeypatch) -> None:
+    from datetime import date, timedelta
+
+    state_path = tmp_path / "state.json"
+    output_path = tmp_path / "build" / "batch.json"
+    old = date.today() - cli.STALE_AFTER - timedelta(days=5)
+    store = StateStore(state_path)
+    store.update_pending([article_with_abstract(None, old)], set(), datetime.now(UTC).isoformat())
+    store.save()
+    monkeypatch.setenv("CROSSREF_MAILTO", "researcher@example.edu")
+    monkeypatch.setattr(cli, "MetadataClient", StillMissingMetadataClient)
+    monkeypatch.setattr(StillMissingMetadataClient, "published", old)
+    monkeypatch.setattr(cli, "ArticleSummarizer", NoopSummarizer)
+
+    assert cli.prepare(_waiting_args(state_path, output_path)) == 0
+    reloaded = StateStore(state_path)
+    assert reloaded.pending_records == []
+    assert reloaded.data["skipped"][article_with_abstract(None).stable_id]["reason"] == "no_abstract"
 
 
 class EditorialSummarizer(StubSummarizer):
