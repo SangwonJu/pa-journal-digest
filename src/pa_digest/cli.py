@@ -15,7 +15,7 @@ from .models import Article, PreparedBatch
 from .archive import export_archive
 from .render import render_newsletter
 from .services import ArticleSummarizer, ResendMailer
-from .sources import MetadataClient
+from .sources import MetadataClient, is_deliverable
 from .state import AmbiguousBatchError, StateStore
 
 
@@ -26,7 +26,7 @@ NEW_YORK = ZoneInfo("America/New_York")
 AI_ONLY_JOURNALS = {journal.short_name for journal in JOURNALS if journal.ai_social_only}
 AI_OR_PA_JOURNALS = {journal.short_name for journal in JOURNALS if journal.ai_or_pa_only}
 # A paper waits this long for a complete abstract; then it is sent with a title-based summary.
-ABSTRACT_WAIT = timedelta(days=2)
+ABSTRACT_WAIT = timedelta(days=14)
 # Papers this old that never got an abstract are not worth a late title-only entry.
 STALE_AFTER = timedelta(days=30)
 
@@ -108,6 +108,10 @@ def prepare(args: argparse.Namespace) -> int:
             else:
                 done_ids = state.sent_ids | state.skipped_ids
             unsent = [article for article in candidates.values() if article.stable_id not in done_ids]
+            not_articles = [article for article in unsent if not is_deliverable(article)]
+            if not_articles and not args.dry_run:
+                state.mark_skipped(not_articles, "not_article", now.isoformat())
+            unsent = [article for article in unsent if is_deliverable(article)]
             waiting = [article for article in unsent if not article.abstract]
             articles = [article for article in unsent if article.abstract]
             stale = [
@@ -136,7 +140,7 @@ def prepare(args: argparse.Namespace) -> int:
                     waiting,
                     {article.stable_id for article in articles},
                     now.isoformat(),
-                ) or bool(stale)
+                ) or bool(stale) or bool(not_articles)
                 if pending_changed:
                     state.save()
                     _set_github_output("state_changed", "true")

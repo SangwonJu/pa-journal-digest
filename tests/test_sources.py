@@ -252,3 +252,27 @@ def test_enrich_metadata_falls_back_to_europe_pmc() -> None:
     client.enrich_metadata(article)
     assert article.abstract_source == "Europe PMC"
     assert article.abstract == abstract
+
+
+def test_supplements_and_nature_news_are_not_deliverable() -> None:
+    from pa_digest.sources import is_deliverable
+
+    def make(doi: str, title: str, journal: str, short: str) -> Article:
+        return Article(
+            doi=doi, title=title, journal=journal, journal_short=short,
+            publication_date=date(2026, 11, 20), url=f"https://doi.org/{doi}",
+        )
+
+    from pa_digest.config import JOURNALS
+
+    jap = next(j for j in JOURNALS if j.short_name == "JAP")
+    nature = next(j for j in JOURNALS if j.short_name == "Nature")
+    assert not is_deliverable(make("10.1037/apl0001446.supp", "Supplemental Material for A Study", jap.name, "JAP"))
+    assert not is_deliverable(make("10.1037/apl0001446.SUPP", "A Study", jap.name, "JAP"))
+    assert is_deliverable(make("10.1037/apl0001446", "A Study", jap.name, "JAP"))
+    assert not is_deliverable(make("10.1038/d41586-026-03578-y", "The public trusts scientists", nature.name, "Nature"))
+
+
+def test_supplement_titles_are_not_scholarly_articles() -> None:
+    assert not is_scholarly_article("Supplemental Material for Revisiting the Assumption of a Loop")
+    assert is_scholarly_article("Revisiting the Assumption of a Loop")

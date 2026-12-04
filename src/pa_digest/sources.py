@@ -77,6 +77,8 @@ EXCLUDED_TITLE_PATTERNS = (
     r"\bcover and (front|back) matter\b",
     r"[-–—:]\s*(erratum|corrigendum|addendum)$",
     r"^obituary(?::|\s|$)",
+    # APA registers each article's supplement as its own journal-article record.
+    r"^supplemental material for\b",
     r"\bisbn\b",
     r"\b\d+\s*pp\.\s*(?:[$£€]|\()",
     r"\((?:hardcover|paperback|cloth|ebook)\)",
@@ -135,6 +137,16 @@ def is_research_item(article: Article, journal: Journal) -> bool:
     return not any(
         re.search(pattern, title, flags=re.IGNORECASE) for pattern in BROAD_JOURNAL_EXCLUDED_TITLE_PATTERNS
     )
+
+
+def is_deliverable(article: Article) -> bool:
+    """Final check on every candidate, including ones carried over from the waiting list."""
+    if article.doi and article.doi.casefold().endswith(".supp"):
+        return False
+    if not is_scholarly_article(article.title):
+        return False
+    journal = JOURNAL_BY_NAME.get(article.journal)
+    return journal is None or is_research_item(article, journal)
 
 
 def is_scholarly_article(title: str) -> bool:

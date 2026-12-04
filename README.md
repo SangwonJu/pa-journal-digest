@@ -105,8 +105,10 @@ new articles at all, only the confirmation notice is sent.
    incomplete abstract is treated as missing and the next source is tried: fewer than 50 words, a
    snippet cut off with `...`, a fragment starting mid-sentence, or an image URL scraped in place of
    the abstract. An article without a complete abstract waits on a list and is checked again on each
-   run. After two days it is sent anyway, with a summary based on the title and a note that no
-   abstract was available. An article published more than 30 days ago that never got an abstract is
+   run, since Taylor & Francis and some other publishers' abstracts reach these sources a few days
+   to weeks after publication. After 14 days it is sent anyway, with a summary based on the title
+   and a note that no abstract was available. APA's separate "Supplemental Material for ..."
+   records and Nature news pieces are never sent. An article published more than 30 days ago that never got an abstract is
    taken off the list (recorded under `skipped` as `no_abstract`).
 3. Obvious book reviews, corrections, retractions, and tables of contents are excluded. Editorials,
    editor's notes, and special-issue or symposium introductions are first filtered by title; any
@@ -186,7 +188,7 @@ Turn on `resend_latest` in a manual run only when the latest batch that was alre
 sent again with the current design. To rebuild and resend the recent window (`lookback_days`) from
 scratch with the current filters, turn on `include_sent`. This re-screens and re-summarizes articles
 that were already sent, and it does not count toward the regular daily delivery.
-To send every paper in the window that has not been sent yet, right away and without the two-day
+To send every paper in the window that has not been sent yet, right away and without the 14-day
 abstract wait, turn on `send_waiting`. It also re-includes the papers delivered earlier the same
 day, so a bad daily email can be replaced, and it ignores waiting papers published before the window.
 Scheduled runs always have these options turned off, so they do not affect routine duplicate
