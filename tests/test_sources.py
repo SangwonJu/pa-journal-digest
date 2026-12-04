@@ -276,3 +276,36 @@ def test_supplements_and_nature_news_are_not_deliverable() -> None:
 def test_supplement_titles_are_not_scholarly_articles() -> None:
     assert not is_scholarly_article("Supplemental Material for Revisiting the Assumption of a Loop")
     assert is_scholarly_article("Revisiting the Assumption of a Loop")
+
+
+def test_get_retries_a_timeout(monkeypatch) -> None:
+    import httpx
+
+    from pa_digest import sources
+
+    calls = {"n": 0}
+
+    def handler(request: httpx.Request) -> httpx.Response:
+        calls["n"] += 1
+        if calls["n"] == 1:
+            raise httpx.ReadTimeout("The read operation timed out", request=request)
+        return httpx.Response(200, json={"ok": True})
+
+    monkeypatch.setattr(sources.time, "sleep", lambda _: None)
+    client = sources.MetadataClient("digest-check@example.com")
+    client.client = httpx.Client(transport=httpx.MockTransport(handler))
+    assert client._get("https://api.crossref.org/works").json() == {"ok": True}
+    assert calls["n"] == 2
+
+
+def test_discover_skips_a_journal_that_keeps_failing(monkeypatch) -> None:
+    import httpx
+
+    from pa_digest import sources
+
+    def boom(self, journal, start, end):
+        raise httpx.ReadTimeout("The read operation timed out")
+
+    monkeypatch.setattr(sources.MetadataClient, "_crossref_journal", boom)
+    client = sources.MetadataClient("digest-check@example.com")
+    assert client.discover(date(2026, 12, 1), date(2026, 12, 4)) == []

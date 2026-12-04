@@ -5,6 +5,7 @@ import json
 import os
 import re
 import textwrap
+import sys
 import time
 from datetime import date
 from html.parser import HTMLParser
@@ -210,7 +211,14 @@ class MetadataClient:
         headers: dict[str, str] | None = None,
     ) -> httpx.Response:
         for attempt in range(4):
-            response = self.client.get(url, params=params, headers=headers)
+            try:
+                response = self.client.get(url, params=params, headers=headers)
+            except httpx.TransportError:
+                # Timeouts and dropped connections are usually brief; retry like a 503.
+                if attempt == 3:
+                    raise
+                time.sleep(2**attempt)
+                continue
             if response.status_code not in {429, 500, 502, 503, 504}:
                 response.raise_for_status()
                 return response
@@ -229,7 +237,12 @@ class MetadataClient:
     ) -> list[Article]:
         found: dict[str, Article] = {}
         for journal in JOURNALS:
-            articles = self._crossref_journal(journal, start, end)
+            try:
+                articles = self._crossref_journal(journal, start, end)
+            except httpx.HTTPError as exc:
+                # One journal's outage must not stop the digest; the 7-day lookback picks it up later.
+                print(f"Skipping {journal.short_name} for this run: {exc!r}", file=sys.stderr)
+                continue
             if journal.ai_social_only or journal.ai_or_pa_only:
                 # Screen before metadata enrichment so off-topic PNAS papers cost no extra calls.
                 # Without a filter, broad journals are skipped rather than flooding the digest.
