@@ -40362,9 +40362,185 @@
       ],
       "sent_at": "2026-12-04T12:29:14.333216+00:00",
       "status": "sent"
+    },
+    "2026-12-05-0fe05b75d076aa84": {
+      "created_at": "2026-12-05T12:00:31.414041+00:00",
+      "idempotency_key": "pa-journal-digest-2026-12-05-0fe05b75d076aa84",
+      "items": [
+        {
+          "abstract": "Abstract How can protest movements effectively signal nonviolence? Extensive cross‐national research shows that audiences strongly prefer nonviolent protest over violent resistance. Yet, establishing a clear reputation for nonviolence is challenging. Most observers possess limited information about protesters’ activities and intentions when forming beliefs about movement (non)violence. Prior studies show that protesters’ behavior and identity shape these perceptions yet leave much variation unexplained. Focusing on movement behavior, we test three techniques movements may use to prove their nonviolent character: through explicit signals of nonviolent commitment ; by varying the disruptiveness of their tactics; and by establishing accountable leadership . Using two cross‐national survey experiments, we find significant and substantive effects for nonviolent signaling and persuasive tactics, as well as unexpected evidence in favor of leaderless movements. We conclude that, while (non)violence is ultimately in the eye of the beholder, movements can successfully influence audience perceptions by directly signaling nonviolent commitment and by incorporating persuasive appeals alongside disruptive tactics.",
+          "abstract_source": "Crossref",
+          "ai_related": false,
+          "author_affiliations": {
+            "Brandon Sims": [
+              "School of International Service American University Washington USA"
+            ],
+            "Jonathan Pinckney": [
+              "School of Economic, Political, and Policy Sciences University of Texas at Dallas Richardson Texas USA"
+            ],
+            "Matthew Cebul": [
+              "Nonviolent Action Lab Harvard Kennedy School Harvard University Cambridge Massachusetts USA"
+            ]
+          },
+          "authors": [
+            "Matthew Cebul",
+            "Jonathan Pinckney",
+            "Brandon Sims"
+          ],
+          "constructs": [
+            "Nonviolent Signaling",
+            "Persuasive Tactics"
+          ],
+          "doi": "10.1111/ajps.70093",
+          "is_editorial": false,
+          "journal": "American Journal of Political Science",
+          "journal_short": "AJPS",
+          "method": "실험",
+          "method_detail": "설문 실험",
+          "pa_related": false,
+          "publication_date": "2026-12-04",
+          "stable_id": "doi:10.1111/ajps.70093",
+          "summary_basis": "abstract",
+          "summary_ko": "비폭력 시위운동이 평화적 성격을 어떻게 알리는지 두 차례의 다국가 설문 실험으로 검토했다. 비폭력 의지를 명시적으로 신호하고 설득적 호소를 파괴적 전술과 함께 사용할 때 관찰자의 비폭력 인식이 유의하게 높아졌으며, 지도자 없는 운동을 지지하는 예상 밖의 결과도 나타났다.",
+          "title": "Lifting the fog of nonviolent war: How protest movements signal peacefulness",
+          "topic_area": "시민·민주성",
+          "url": "https://doi.org/10.1111/ajps.70093"
+        },
+        {
+          "abstract": "ABSTRACT The Danish Tripartite Agreement presents an inspiring example of successful agricultural reform based on cocreated policymaking at a time when governments around the world struggle to formulate and implement reforms to promote the transition to sustainable agriculture despite opposition from interest organizations. In an effort to stimulate cross‐national learning, this article describes the background, process, and outcomes of the Danish Tripartite Agreement and the initial efforts to implement the national policy agreement at the local level. Based on a qualitative case study and drawing on first‐hand knowledge, we identify key conditions pertaining to context and institutional design that supported a collaboration strategy involving relevant and affected actors in negotiations that spurred knowledge sharing, mutual learning, and compromise formation. An important finding concerns the ability of national‐level collaborative policymaking to drive voluntary regional planning for local‐level implementation of the reform. The concluding section translates key points into practical recommendations.",
+          "abstract_source": "Crossref",
+          "ai_related": false,
+          "author_affiliations": {
+            "Eva Sørensen": [
+              "Roskilde University Roskilde Denmark"
+            ],
+            "Jacob Torfing": [
+              "Roskilde University Roskilde Denmark"
+            ],
+            "Jeppe Bruus": [
+              "Ministry of Defence Copenhagen Denmark"
+            ]
+          },
+          "authors": [
+            "Jacob Torfing",
+            "Eva Sørensen",
+            "Jeppe Bruus"
+          ],
+          "constructs": [
+            "Collaborative Governance",
+            "Policy Implementation"
+          ],
+          "doi": "10.1111/puar.70241",
+          "is_editorial": false,
+          "journal": "Public Administration Review",
+          "journal_short": "PAR",
+          "method": "질적연구",
+          "method_detail": "질적 사례연구",
+          "pa_related": true,
+          "publication_date": "2026-12-04",
+          "stable_id": "doi:10.1111/puar.70241",
+          "summary_basis": "abstract",
+          "summary_ko": "덴마크 Tripartite Agreement의 공동창출형 정책 수립·이행 과정과 국가 합의가 지역 수준의 자발적 계획으로 이어진 초기 과정을 질적 사례연구로 분석했다. 관련 행위자와 영향을 받는 행위자가 협상에 참여한 제도 설계가 지식 공유, 상호 학습, 타협 형성을 촉진했고, 국가 수준의 협력적 정책 수립이 지역 이행을 유도한 것으로 나타났다.",
+          "title": "Cocreated Policy Formulation and Implementation of Green Agricultural Reforms",
+          "topic_area": "거버넌스·협력",
+          "url": "https://doi.org/10.1111/puar.70241"
+        },
+        {
+          "abstract": "ABSTRACT Do co‐produced public services lead to different outcome perceptions amongst citizens compared to regular public services? Through two randomized, large‐n vignette experiments, this study shows that citizens consistently perceive the outcomes of co‐produced public services better than those of regular public services in terms of public values related to the service in itself, the relationship between citizens and government, and amongst citizens, and the democratic quality of governing. Operationalizing co‐production through co‐design and co‐delivery, the results reveal slightly differing dynamics with regards to the stage in which co‐production occurs. Experience with citizen participation positively moderates outcome perceptions of co‐design, while also negatively affecting citizens' outcome perceptions of regular service design. Yet, experience has no effect on the outcome perceptions of co‐delivery or regular service delivery.",
+          "abstract_source": "Crossref",
+          "ai_related": false,
+          "author_affiliations": {
+            "Bram Verschuere": [
+              "Department of Public Governance and Management, Faculty of Economics and Business Administration Ghent University Ghent Belgium"
+            ],
+            "Léon Acar": [
+              "Department of Public Governance and Management, Faculty of Economics and Business Administration Ghent University Ghent Belgium",
+              "Public Governance Institute, Faculty of Social Sciences Katholieke Universiteit Leuven Leuven Belgium"
+            ],
+            "Trui Steen": [
+              "Public Governance Institute, Faculty of Social Sciences Katholieke Universiteit Leuven Leuven Belgium"
+            ]
+          },
+          "authors": [
+            "Léon Acar",
+            "Trui Steen",
+            "Bram Verschuere"
+          ],
+          "constructs": [
+            "Co-production",
+            "Public Values"
+          ],
+          "doi": "10.1111/puar.70238",
+          "is_editorial": false,
+          "journal": "Public Administration Review",
+          "journal_short": "PAR",
+          "method": "실험",
+          "method_detail": "비네트 실험",
+          "pa_related": true,
+          "publication_date": "2026-12-04",
+          "stable_id": "doi:10.1111/puar.70238",
+          "summary_basis": "abstract",
+          "summary_ko": "두 차례의 무작위 대규모 비네트 실험으로 공동생산 서비스와 일반 공공서비스에 대한 시민의 결과 인식을 비교했다. 공동설계와 공동전달 모두에서 시민은 서비스 자체, 시민과 정부 및 시민 간 관계, 거버넌스의 민주적 질서와 관련된 공공가치를 일반 서비스보다 높게 평가했으며, 시민참여 경험은 공동설계에 대한 인식을 높이고 일반 서비스 설계에 대한 인식을 낮췄지만 공동전달에는 영향을 주지 않았다.",
+          "title": "Comparing Citizens' Outcome Perceptions of Co‐Produced and Regular Public Services: Findings From a Large‐n Vignette Experiment",
+          "topic_area": "공공관리·성과",
+          "url": "https://doi.org/10.1111/puar.70238"
+        },
+        {
+          "abstract": "ABSTRACT This study conceptualizes Public Administration (PA) education in Pakistan as a complex system in which educational inputs, including faculty research, curriculum design, ethics training, and digital governance capacity, are developed and transformed by recruitment mechanisms formed by political influence, tenure‐based human resource practices, and elitist civil service traditions. Drawing on complex systems theory, the paper examines how weak feedback loops, as mediators, between curriculum revision, academic research, and government practice, are shown to support a consistent research‐practice gap and restrict institutional learning. Moreover, contextual moderators, including institutional rigidity, post‐colonial administrative culture, political instability, and international influences, connect with socio‐economic and regional confounding variables to shape the PA education outcomes. By placing Pakistan within a post‐colonial and comparative Global South context, the study contributes to public administration scholarship beyond liberal democracies and proposes a systems‐informed research agenda for aligning PA education with contemporary governance challenges in developing contexts.",
+          "abstract_source": "Crossref",
+          "ai_related": false,
+          "author_affiliations": {
+            "Aisha Azhar": [
+              "School of Governance and Society, University of Management and Technology Lahore Pakistan"
+            ]
+          },
+          "authors": [
+            "Aisha Azhar"
+          ],
+          "constructs": [
+            "Complex Systems Theory",
+            "Research-Practice Gap"
+          ],
+          "doi": "10.1111/puar.70243",
+          "is_editorial": false,
+          "journal": "Public Administration Review",
+          "journal_short": "PAR",
+          "method": "이론/개념",
+          "method_detail": "복잡계 분석",
+          "pa_related": true,
+          "publication_date": "2026-12-04",
+          "stable_id": "doi:10.1111/puar.70243",
+          "summary_basis": "abstract",
+          "summary_ko": "파키스탄의 행정학 교육을 복합체계로 개념화하고, 교수 연구·교육과정·윤리교육·디지털 거버넌스 역량이 정치적 영향, 연공서열 중심 인사 관행, 엘리트 관료제 전통에 따른 충원 메커니즘과 어떻게 연결되는지 복잡계 이론으로 검토했다. 교육과정 개편, 학술 연구, 정부 실천 사이의 약한 피드백 고리가 연구와 실천의 지속적인 격차와 제도적 학습의 제약을 낳았으며, 제도적 경직성·탈식민 행정문화·정치적 불안정·국제적 영향이 사회경제적·지역적 변수와 함께 교육 성과를 형성하는 것으로 나타났다.",
+          "title": "Public Administration Education Landscape in Pakistan",
+          "topic_area": "조직·인사",
+          "url": "https://doi.org/10.1111/puar.70243"
+        }
+      ],
+      "status": "prepared"
     }
   },
   "pending": {
+    "doi:10.1016/j.chb.2026.109276": {
+      "first_seen_at": "2026-12-05T12:00:31.414041+00:00",
+      "item": {
+        "author_affiliations": {},
+        "authors": [
+          "Gabriel R. Lau",
+          "Eddie M.W. Tong",
+          "Yeun Joon Kim",
+          "Andree Hartanto"
+        ],
+        "doi": "10.1016/j.chb.2026.109276",
+        "journal": "Computers in Human Behavior",
+        "journal_short": "CHB",
+        "publication_date": "2026-12-01",
+        "stable_id": "doi:10.1016/j.chb.2026.109276",
+        "title": "When Humans Obey AI: Development of the Obedience to Artificial Intelligence Scale and a Dual-Pathway Motivational Framework of Obedience to AI",
+        "url": "https://doi.org/10.1016/j.chb.2026.109276"
+      },
+      "last_checked_at": "2026-12-05T12:00:31.414041+00:00"
+    },
     "doi:10.1016/j.chb.2026.109283": {
       "first_seen_at": "2026-12-04T12:00:36.013111+00:00",
       "item": {
@@ -40382,7 +40558,26 @@
         "title": "Congruity or Violation: Reactions to Recommendations by Gendered Artificial Intelligence",
         "url": "https://doi.org/10.1016/j.chb.2026.109283"
       },
-      "last_checked_at": "2026-12-04T12:00:36.013111+00:00"
+      "last_checked_at": "2026-12-05T12:00:31.414041+00:00"
+    },
+    "doi:10.1016/j.chb.2026.109293": {
+      "first_seen_at": "2026-12-05T12:00:31.414041+00:00",
+      "item": {
+        "author_affiliations": {},
+        "authors": [
+          "Eva-Madeleine Schmidt",
+          "Erik Tuchtfeld",
+          "Mengchen Dong"
+        ],
+        "doi": "10.1016/j.chb.2026.109293",
+        "journal": "Computers in Human Behavior",
+        "journal_short": "CHB",
+        "publication_date": "2026-12-01",
+        "stable_id": "doi:10.1016/j.chb.2026.109293",
+        "title": "AI advice in legal decision-making shapes discretionary judgments and empathic engagement",
+        "url": "https://doi.org/10.1016/j.chb.2026.109293"
+      },
+      "last_checked_at": "2026-12-05T12:00:31.414041+00:00"
     },
     "doi:10.1080/15309576.2026.2772068": {
       "first_seen_at": "2026-12-04T12:00:36.013111+00:00",
@@ -40407,7 +40602,7 @@
         "title": "Epistemic Progress After Four Decades of Scholarship in Public Sector Innovation: A State of Theory Evaluation Using Neural Topic Modeling",
         "url": "https://doi.org/10.1080/15309576.2026.2772068"
       },
-      "last_checked_at": "2026-12-04T12:00:36.013111+00:00"
+      "last_checked_at": "2026-12-05T12:00:31.414041+00:00"
     },
     "doi:10.5465/annals.2023.0084": {
       "first_seen_at": "2026-12-04T12:00:36.013111+00:00",
@@ -40432,7 +40627,7 @@
         "title": "Boredom as a Feedback Signal: An Integrative Review and Research Agenda for Management",
         "url": "https://doi.org/10.5465/annals.2023.0084"
       },
-      "last_checked_at": "2026-12-04T12:00:36.013111+00:00"
+      "last_checked_at": "2026-12-05T12:00:31.414041+00:00"
     }
   },
   "skipped": {
