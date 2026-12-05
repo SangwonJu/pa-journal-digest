@@ -3800,6 +3800,14 @@
       "sent_at": "2026-11-28T16:54:49.165224+00:00",
       "title": "Conspiracy theory communication framing and support for antidemocratic behavior"
     },
+    "doi:10.1111/ajps.70093": {
+      "batch_id": "2026-12-05-0fe05b75d076aa84",
+      "doi": "10.1111/ajps.70093",
+      "journal": "American Journal of Political Science",
+      "publication_date": "2026-12-04",
+      "sent_at": "2026-12-05T12:10:19.099603+00:00",
+      "title": "Lifting the fog of nonviolent war: How protest movements signal peacefulness"
+    },
     "doi:10.1111/ajps.70094": {
       "batch_id": "2026-12-03-6ec032c450327241-resend-recent-20261203T181629Z",
       "doi": "10.1111/ajps.70094",
@@ -5016,6 +5024,14 @@
       "sent_at": "2026-11-29T14:08:17.164319+00:00",
       "title": "Acting Ethically in Corrupt Environments"
     },
+    "doi:10.1111/puar.70238": {
+      "batch_id": "2026-12-05-0fe05b75d076aa84",
+      "doi": "10.1111/puar.70238",
+      "journal": "Public Administration Review",
+      "publication_date": "2026-12-04",
+      "sent_at": "2026-12-05T12:10:19.099603+00:00",
+      "title": "Comparing Citizens' Outcome Perceptions of Co‐Produced and Regular Public Services: Findings From a Large‐n Vignette Experiment"
+    },
     "doi:10.1111/puar.70240": {
       "batch_id": "2026-12-02-6883358b01375424",
       "doi": "10.1111/puar.70240",
@@ -5024,6 +5040,14 @@
       "sent_at": "2026-12-02T12:17:19.064512+00:00",
       "title": "How Signals of Stewardship Motivation Counter Civil Service Politicization: Evidence From Trump‐Era Federal Workforce Policies"
     },
+    "doi:10.1111/puar.70241": {
+      "batch_id": "2026-12-05-0fe05b75d076aa84",
+      "doi": "10.1111/puar.70241",
+      "journal": "Public Administration Review",
+      "publication_date": "2026-12-04",
+      "sent_at": "2026-12-05T12:10:19.099603+00:00",
+      "title": "Cocreated Policy Formulation and Implementation of Green Agricultural Reforms"
+    },
     "doi:10.1111/puar.70242": {
       "batch_id": "2026-11-30-0e8939a5d608e7b2",
       "doi": "10.1111/puar.70242",
@@ -5031,6 +5055,14 @@
       "publication_date": "2026-11-29",
       "sent_at": "2026-11-30T16:51:13.325862+00:00",
       "title": "Media Reactions to Municipal Financial Performance: The Role of Informal and Formal Reference Points"
+    },
+    "doi:10.1111/puar.70243": {
+      "batch_id": "2026-12-05-0fe05b75d076aa84",
+      "doi": "10.1111/puar.70243",
+      "journal": "Public Administration Review",
+      "publication_date": "2026-12-04",
+      "sent_at": "2026-12-05T12:10:19.099603+00:00",
+      "title": "Public Administration Education Landscape in Pakistan"
     },
     "doi:10.1111/puar.70244": {
       "batch_id": "2026-12-01-dcb2b374c8c0b92e",
@@ -40517,7 +40549,8 @@
           "url": "https://doi.org/10.1111/puar.70243"
         }
       ],
-      "status": "prepared"
+      "sent_at": "2026-12-05T12:10:19.099603+00:00",
+      "status": "sent"
     }
   },
   "pending": {
