@@ -40551,13 +40551,104 @@
       ],
       "sent_at": "2026-12-05T12:10:19.099603+00:00",
       "status": "sent"
+    },
+    "2026-12-06-cfeb59be92f19bf9": {
+      "created_at": "2026-12-06T12:00:38.190406+00:00",
+      "idempotency_key": "pa-journal-digest-2026-12-06-cfeb59be92f19bf9",
+      "items": [
+        {
+          "abstract": "Boredom is a ubiquitous workplace experience with implications for employees and their organizations, yet its theoretical and conceptual development remains fragmented. To advance its integration within management scholarship, we conduct an integrative review that draws on adjacent social science fields and identifies three communities studying boredom. We conceptualize boredom as an experience comprising cognition (evaluating the present activity or situation as insufficiently satisfying), affect (an aversive feeling), and drive (being pushed to seek something more satisfying). Accordingly, we define boredom as an aversive, typically low-activation experience that arises when people are insufficiently satisfied with their present situation and pushed toward a more satisfying alternative. We develop an integrative model that positions boredom as an informative feedback signal indicating a mismatch between the present situation and a more satisfying alternative. This signal prompts cognitive, emotional, and behavioral regulation, leading people to adopt response strategies that approach or distance from the source of boredom. These strategies can produce positive or negative consequences depending on the referent and time horizon, while shaping conditions from which boredom subsequently emerges. Together, our review and integrative model establish a common conceptual foundation and research agenda for understanding boredom in organizational life.",
+          "abstract_source": "OpenAlex",
+          "ai_related": false,
+          "author_affiliations": {
+            "Anna M. Zabinski": [
+              "Mississippi State University"
+            ],
+            "Truit W. Gray": [
+              "Weber State University"
+            ]
+          },
+          "authors": [
+            "Anna M. Zabinski",
+            "Truit W. Gray"
+          ],
+          "constructs": [
+            "Boredom",
+            "Feedback Signal"
+          ],
+          "doi": "10.5465/annals.2023.0084",
+          "is_editorial": false,
+          "journal": "Academy of Management Annals",
+          "journal_short": "AMA",
+          "method": "이론/개념",
+          "method_detail": "개념적 모형",
+          "pa_related": false,
+          "publication_date": "2026-12-03",
+          "stable_id": "doi:10.5465/annals.2023.0084",
+          "summary_basis": "abstract",
+          "summary_ko": "직장 내 지루함을 인접 사회과학 분야의 논의를 바탕으로 통합적으로 검토하고 개념적 모형과 연구 의제를 제시했다. 지루함을 현재 상황이 충분히 만족스럽지 않다는 인지, 혐오적 정서, 더 만족스러운 대안을 찾게 하는 추동으로 구성된 경험으로 정의했으며, 현재 상황과 대안의 불일치를 알리는 피드백 신호가 인지·정서·행동 조절과 접근 또는 회피 전략을 촉발한다고 설명했다.",
+          "title": "Boredom as a Feedback Signal: An Integrative Review and Research Agenda for Management",
+          "topic_area": "행정이론·윤리",
+          "url": "https://doi.org/10.5465/annals.2023.0084"
+        },
+        {
+          "abstract": "Innovation is a central domain of research in public administration. A core line of inquiry for the past four decades has focused on the types of public sector innovation (PSI), largely studied inductively. Yet systematic, large-scale empirical evaluation of this literature remains scarce. By positing theory evaluation as a key epistemology development work, we deployed a relatively new neural topic modeling on 1,485 PSI articles (1985–2025) to assess how existing typologies map onto the full body of scholarship using three epistemological tools: coverage, differentiation and gap identification. Across the 21 identified core research topics, most topics aligned well with widely recognized PSI types while a substantial number spanned multiple types and revealed under-theorized dimensions. By juxtaposing the findings and the PSI literature, we proposed a multi-dimensional - functional, actor, and contextual - diagnostic framework that complements existing typologies and enables more precise positioning, systematic comparison, and gap identification in PSI research.",
+          "abstract_source": "OpenAlex",
+          "ai_related": false,
+          "author_affiliations": {
+            "Jianxiang Tan": [
+              "City University of Hong Kong"
+            ],
+            "Yanto Chandra": [
+              "City University of Hong Kong"
+            ]
+          },
+          "authors": [
+            "Jianxiang Tan",
+            "Yanto Chandra"
+          ],
+          "constructs": [
+            "Public Sector Innovation",
+            "Innovation Typologies"
+          ],
+          "doi": "10.1080/15309576.2026.2772068",
+          "is_editorial": false,
+          "journal": "Public Performance & Management Review",
+          "journal_short": "PPMR",
+          "method": "이론/개념",
+          "method_detail": "신경 토픽 모델링",
+          "pa_related": true,
+          "publication_date": "2026-12-03",
+          "stable_id": "doi:10.1080/15309576.2026.2772068",
+          "summary_basis": "abstract",
+          "summary_ko": "1985~2025년에 발표된 공공부문 혁신(PSI) 논문 1,485편을 대상으로 신경 토픽 모델링을 적용해 기존 PSI 유형론이 전체 연구 문헌을 얼마나 포괄하고 구분하는지, 이론화되지 않은 공백이 무엇인지 평가했다. 식별한 21개 핵심 연구 주제는 대체로 널리 인정된 PSI 유형과 부합했지만 여러 유형에 걸치는 주제와 이론화가 부족한 차원이 나타났으며, 이를 보완하는 기능·행위자·맥락의 다차원 진단 틀을 제안했다.",
+          "title": "Epistemic Progress After Four Decades of Scholarship in Public Sector Innovation: A State of Theory Evaluation Using Neural Topic Modeling",
+          "topic_area": "행정이론·윤리",
+          "url": "https://doi.org/10.1080/15309576.2026.2772068"
+        }
+      ],
+      "status": "prepared"
     }
   },
   "pending": {
     "doi:10.1016/j.chb.2026.109276": {
       "first_seen_at": "2026-12-05T12:00:31.414041+00:00",
       "item": {
-        "author_affiliations": {},
+        "author_affiliations": {
+          "Andree Hartanto": [
+            "Singapore Management University"
+          ],
+          "Eddie M.W. Tong": [
+            "National University of Singapore"
+          ],
+          "Gabriel R. Lau": [
+            "Nanyang Technological University"
+          ],
+          "Yeun Joon Kim": [
+            "University of Cambridge",
+            "Wellcome/MRC Institute of Metabolic Science"
+          ]
+        },
         "authors": [
           "Gabriel R. Lau",
           "Eddie M.W. Tong",
@@ -40572,12 +40663,22 @@
         "title": "When Humans Obey AI: Development of the Obedience to Artificial Intelligence Scale and a Dual-Pathway Motivational Framework of Obedience to AI",
         "url": "https://doi.org/10.1016/j.chb.2026.109276"
       },
-      "last_checked_at": "2026-12-05T12:00:31.414041+00:00"
+      "last_checked_at": "2026-12-06T12:00:38.190406+00:00"
     },
     "doi:10.1016/j.chb.2026.109283": {
       "first_seen_at": "2026-12-04T12:00:36.013111+00:00",
       "item": {
-        "author_affiliations": {},
+        "author_affiliations": {
+          "Jialei Zhang": [
+            "East China Normal University"
+          ],
+          "Yan Wang": [
+            "East China Normal University"
+          ],
+          "Ziyang Li": [
+            "East China Normal University"
+          ]
+        },
         "authors": [
           "Ziyang Li",
           "Jialei Zhang",
@@ -40586,12 +40687,12 @@
         "doi": "10.1016/j.chb.2026.109283",
         "journal": "Computers in Human Behavior",
         "journal_short": "CHB",
-        "publication_date": "2026-12-01",
+        "publication_date": "2027-04-01",
         "stable_id": "doi:10.1016/j.chb.2026.109283",
-        "title": "Congruity or Violation: Reactions to Recommendations by Gendered Artificial Intelligence",
+        "title": "Congruity or violation: Reactions to recommendations by gendered artificial intelligence",
         "url": "https://doi.org/10.1016/j.chb.2026.109283"
       },
-      "last_checked_at": "2026-12-05T12:00:31.414041+00:00"
+      "last_checked_at": "2026-12-06T12:00:38.190406+00:00"
     },
     "doi:10.1016/j.chb.2026.109293": {
       "first_seen_at": "2026-12-05T12:00:31.414041+00:00",
@@ -40610,57 +40711,32 @@
         "title": "AI advice in legal decision-making shapes discretionary judgments and empathic engagement",
         "url": "https://doi.org/10.1016/j.chb.2026.109293"
       },
-      "last_checked_at": "2026-12-05T12:00:31.414041+00:00"
+      "last_checked_at": "2026-12-06T12:00:38.190406+00:00"
     },
-    "doi:10.1080/15309576.2026.2772068": {
-      "first_seen_at": "2026-12-04T12:00:36.013111+00:00",
+    "doi:10.1080/14719037.2026.2772903": {
+      "first_seen_at": "2026-12-06T12:00:38.190406+00:00",
       "item": {
         "author_affiliations": {
-          "Jianxiang Tan": [
-            "City University of Hong Kong"
+          "Laura Porta": [
+            "Politecnico di Milano"
           ],
-          "Yanto Chandra": [
-            "City University of Hong Kong"
+          "Michela Arnaboldi": [
+            "Politecnico di Milano"
           ]
         },
         "authors": [
-          "Jianxiang Tan",
-          "Yanto Chandra"
+          "Laura Porta",
+          "Michela Arnaboldi"
         ],
-        "doi": "10.1080/15309576.2026.2772068",
-        "journal": "Public Performance & Management Review",
-        "journal_short": "PPMR",
-        "publication_date": "2026-12-03",
-        "stable_id": "doi:10.1080/15309576.2026.2772068",
-        "title": "Epistemic Progress After Four Decades of Scholarship in Public Sector Innovation: A State of Theory Evaluation Using Neural Topic Modeling",
-        "url": "https://doi.org/10.1080/15309576.2026.2772068"
+        "doi": "10.1080/14719037.2026.2772903",
+        "journal": "Public Management Review",
+        "journal_short": "PMR",
+        "publication_date": "2026-12-06",
+        "stable_id": "doi:10.1080/14719037.2026.2772903",
+        "title": "Legitimacy in the making: internal discursive processes and strategic activity legitimation in public organizations",
+        "url": "https://doi.org/10.1080/14719037.2026.2772903"
       },
-      "last_checked_at": "2026-12-05T12:00:31.414041+00:00"
-    },
-    "doi:10.5465/annals.2023.0084": {
-      "first_seen_at": "2026-12-04T12:00:36.013111+00:00",
-      "item": {
-        "author_affiliations": {
-          "Anna M. Zabinski": [
-            "Mississippi State University"
-          ],
-          "Truit W. Gray": [
-            "Weber State University"
-          ]
-        },
-        "authors": [
-          "Anna M. Zabinski",
-          "Truit W. Gray"
-        ],
-        "doi": "10.5465/annals.2023.0084",
-        "journal": "Academy of Management Annals",
-        "journal_short": "AMA",
-        "publication_date": "2026-12-03",
-        "stable_id": "doi:10.5465/annals.2023.0084",
-        "title": "Boredom as a Feedback Signal: An Integrative Review and Research Agenda for Management",
-        "url": "https://doi.org/10.5465/annals.2023.0084"
-      },
-      "last_checked_at": "2026-12-05T12:00:31.414041+00:00"
+      "last_checked_at": "2026-12-06T12:00:38.190406+00:00"
     }
   },
   "skipped": {
