@@ -3000,6 +3000,14 @@
       "sent_at": "2026-12-03T18:50:36.971649+00:00",
       "title": "Daily Enacted Emotional Intelligence and Supportive Change-Oriented Behavior in the Public Sector: Examining Job Tenure as a Potential Boundary Condition"
     },
+    "doi:10.1080/15309576.2026.2772068": {
+      "batch_id": "2026-12-06-cfeb59be92f19bf9",
+      "doi": "10.1080/15309576.2026.2772068",
+      "journal": "Public Performance & Management Review",
+      "publication_date": "2026-12-03",
+      "sent_at": "2026-12-06T12:09:11.902817+00:00",
+      "title": "Epistemic Progress After Four Decades of Scholarship in Public Sector Innovation: A State of Theory Evaluation Using Neural Topic Modeling"
+    },
     "doi:10.1086/735504": {
       "batch_id": "2026-10-01-6dbca5bf4d57c8e5",
       "doi": "10.1086/735504",
@@ -6175,6 +6183,14 @@
       "publication_date": "2026-12-01",
       "sent_at": "2026-12-03T18:50:36.971649+00:00",
       "title": "Navigating Vulnerability at Work: Conceptual Clarification and an Integrated Framework"
+    },
+    "doi:10.5465/annals.2023.0084": {
+      "batch_id": "2026-12-06-cfeb59be92f19bf9",
+      "doi": "10.5465/annals.2023.0084",
+      "journal": "Academy of Management Annals",
+      "publication_date": "2026-12-03",
+      "sent_at": "2026-12-06T12:09:11.902817+00:00",
+      "title": "Boredom as a Feedback Signal: An Integrative Review and Research Agenda for Management"
     }
   },
   "batches": {
@@ -40627,7 +40643,8 @@
           "url": "https://doi.org/10.1080/15309576.2026.2772068"
         }
       ],
-      "status": "prepared"
+      "sent_at": "2026-12-06T12:09:11.902817+00:00",
+      "status": "sent"
     }
   },
   "pending": {
