@@ -40645,6 +40645,89 @@
       ],
       "sent_at": "2026-12-06T12:09:11.902817+00:00",
       "status": "sent"
+    },
+    "2026-12-07-4b9abf55aa709930": {
+      "created_at": "2026-12-07T12:00:36.619521+00:00",
+      "idempotency_key": "pa-journal-digest-2026-12-07-4b9abf55aa709930",
+      "items": [
+        {
+          "abstract": "ABSTRACT This study advances blame avoidance theory by examining the paradoxical consequences of contractor deployment as an institutional scapegoat in public service delivery within authoritarian governance contexts. Employing a sequential mixed methods approach, the study triangulates evidence obtained from computational text analysis of social media discourse ( n = 12,035 posts), two nationally representative survey experiments testing causal mechanisms across crisis and routine healthcare scenarios ( n = 1200; n = 2080), and validation via large‐scale computational verification ( n = 96,037 posts). The results demonstrate that although the contracting strategy successfully shifts blame, it simultaneously undermines citizen trust in governments and the overall political system. Moreover, the repeated deployment of poorly performing contractors reduces the blame‐shifting effect and leads citizens to attach more blame to the government for its original contracting decision. These findings extend blame avoidance theory by revealing how blame‐shifting tactics in authoritarian public service governance can produce counterintuitive legitimacy outcomes.",
+          "abstract_source": "Crossref",
+          "ai_related": false,
+          "author_affiliations": {
+            "Binzizi Dong": [
+              "Centre for Public Affairs and Law City University of Hong Kong Hong Kong China"
+            ],
+            "Dongshu Liu": [
+              "Centre for Public Affairs and Law City University of Hong Kong Hong Kong China",
+              "Department of Public and International Affairs City University of Hong Kong Hong Kong China"
+            ],
+            "Richard M. Walker": [
+              "Department of Government and International Affairs Lingnan University Hong Kong China",
+              "Lingnan University Institute for Advanced Study Hong Kong China"
+            ]
+          },
+          "authors": [
+            "Binzizi Dong",
+            "Richard M. Walker",
+            "Dongshu Liu"
+          ],
+          "constructs": [
+            "Blame Avoidance",
+            "Political Trust"
+          ],
+          "doi": "10.1111/padm.70101",
+          "is_editorial": false,
+          "journal": "Public Administration",
+          "journal_short": "PA",
+          "method": "혼합방법론",
+          "method_detail": "순차 혼합",
+          "pa_related": true,
+          "publication_date": "2026-12-06",
+          "stable_id": "doi:10.1111/padm.70101",
+          "summary_basis": "abstract",
+          "summary_ko": "권위주의적 거버넌스 맥락에서 공공서비스 제공에 계약자를 배치해 비난을 전가하는 전략이 시민 신뢰와 정부 비난에 미치는 영향을 분석했다. 소셜미디어 게시물의 계산적 텍스트 분석, 위기·일상 의료 상황을 활용한 두 차례 전국 대표 설문실험, 대규모 계산적 검증을 순차적으로 결합했으며, 계약자는 비난 전가에는 성공했지만 정부와 정치체제에 대한 시민 신뢰를 약화시켰고, 성과가 낮은 계약자를 반복 배치하면 정부의 최초 계약 결정에 대한 비난이 커졌다.",
+          "title": "Blame Deflected Is Trust Eroded: The Paradox of Contractor Deployment in Public Service Delivery",
+          "topic_area": "거버넌스·협력",
+          "url": "https://doi.org/10.1111/padm.70101"
+        },
+        {
+          "abstract": "Public organizations are increasingly committed to help transform society and create long-term public value through their strategic work. Research and innovation (R&I), as a prime example of strategic activity, is gaining prominence in these organizations as a key function extending beyond traditional mandates. R&I is broadly considered beneficial, but its distance, uncertain outcomes and long-time horizons make it particularly dependent on legitimation. While previous perspectives highlight how R&I legitimation can be achieved externally, this paper explores how R&I is legitimated internally in a public organization operating in the field of welfare and social security. Building on a discursive understanding of legitimation as a process that is both dynamic and negotiated, our study shows how discursive strategies unfold over time and have effects on organizational alignment and coordination.",
+          "abstract_source": "OpenAlex",
+          "ai_related": false,
+          "author_affiliations": {
+            "Laura Porta": [
+              "Politecnico di Milano"
+            ],
+            "Michela Arnaboldi": [
+              "Politecnico di Milano"
+            ]
+          },
+          "authors": [
+            "Laura Porta",
+            "Michela Arnaboldi"
+          ],
+          "constructs": [
+            "Legitimation",
+            "Organizational Alignment"
+          ],
+          "doi": "10.1080/14719037.2026.2772903",
+          "is_editorial": false,
+          "journal": "Public Management Review",
+          "journal_short": "PMR",
+          "method": "질적연구",
+          "method_detail": "담론 과정 분석",
+          "pa_related": true,
+          "publication_date": "2026-12-06",
+          "stable_id": "doi:10.1080/14719037.2026.2772903",
+          "summary_basis": "abstract",
+          "summary_ko": "복지·사회보장 분야의 한 공공조직에서 연구·혁신(R&I)이 내부 담론 과정을 거쳐 어떻게 정당화되는지 질적으로 분석했다. 시간에 따라 전개되고 협상되는 담론 전략이 조직 내 정렬과 조정에 영향을 미치는 것으로 나타났다.",
+          "title": "Legitimacy in the making: internal discursive processes and strategic activity legitimation in public organizations",
+          "topic_area": "조직·인사",
+          "url": "https://doi.org/10.1080/14719037.2026.2772903"
+        }
+      ],
+      "status": "prepared"
     }
   },
   "pending": {
@@ -40680,7 +40763,7 @@
         "title": "When Humans Obey AI: Development of the Obedience to Artificial Intelligence Scale and a Dual-Pathway Motivational Framework of Obedience to AI",
         "url": "https://doi.org/10.1016/j.chb.2026.109276"
       },
-      "last_checked_at": "2026-12-06T12:00:38.190406+00:00"
+      "last_checked_at": "2026-12-07T12:00:36.619521+00:00"
     },
     "doi:10.1016/j.chb.2026.109283": {
       "first_seen_at": "2026-12-04T12:00:36.013111+00:00",
@@ -40709,12 +40792,24 @@
         "title": "Congruity or violation: Reactions to recommendations by gendered artificial intelligence",
         "url": "https://doi.org/10.1016/j.chb.2026.109283"
       },
-      "last_checked_at": "2026-12-06T12:00:38.190406+00:00"
+      "last_checked_at": "2026-12-07T12:00:36.619521+00:00"
     },
     "doi:10.1016/j.chb.2026.109293": {
       "first_seen_at": "2026-12-05T12:00:31.414041+00:00",
       "item": {
-        "author_affiliations": {},
+        "author_affiliations": {
+          "Erik Tuchtfeld": [
+            "Max Planck Institute for Human Development",
+            "Max Planck Institute for Comparative Public Law and International Law"
+          ],
+          "Eva-Madeleine Schmidt": [
+            "Max Planck Society",
+            "Max Planck Institute for Human Development"
+          ],
+          "Mengchen Dong": [
+            "Max Planck Institute for Human Development"
+          ]
+        },
         "authors": [
           "Eva-Madeleine Schmidt",
           "Erik Tuchtfeld",
@@ -40728,32 +40823,7 @@
         "title": "AI advice in legal decision-making shapes discretionary judgments and empathic engagement",
         "url": "https://doi.org/10.1016/j.chb.2026.109293"
       },
-      "last_checked_at": "2026-12-06T12:00:38.190406+00:00"
-    },
-    "doi:10.1080/14719037.2026.2772903": {
-      "first_seen_at": "2026-12-06T12:00:38.190406+00:00",
-      "item": {
-        "author_affiliations": {
-          "Laura Porta": [
-            "Politecnico di Milano"
-          ],
-          "Michela Arnaboldi": [
-            "Politecnico di Milano"
-          ]
-        },
-        "authors": [
-          "Laura Porta",
-          "Michela Arnaboldi"
-        ],
-        "doi": "10.1080/14719037.2026.2772903",
-        "journal": "Public Management Review",
-        "journal_short": "PMR",
-        "publication_date": "2026-12-06",
-        "stable_id": "doi:10.1080/14719037.2026.2772903",
-        "title": "Legitimacy in the making: internal discursive processes and strategic activity legitimation in public organizations",
-        "url": "https://doi.org/10.1080/14719037.2026.2772903"
-      },
-      "last_checked_at": "2026-12-06T12:00:38.190406+00:00"
+      "last_checked_at": "2026-12-07T12:00:36.619521+00:00"
     }
   },
   "skipped": {
