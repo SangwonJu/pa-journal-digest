@@ -2816,6 +2816,14 @@
       "sent_at": "2026-12-03T18:50:36.971649+00:00",
       "title": "Intensity matters: how telework affects mental health of government employees with long COVID"
     },
+    "doi:10.1080/14719037.2026.2772903": {
+      "batch_id": "2026-12-07-4b9abf55aa709930",
+      "doi": "10.1080/14719037.2026.2772903",
+      "journal": "Public Management Review",
+      "publication_date": "2026-12-06",
+      "sent_at": "2026-12-07T12:31:16.093979+00:00",
+      "title": "Legitimacy in the making: internal discursive processes and strategic activity legitimation in public organizations"
+    },
     "doi:10.1080/14719037.2026.2773097": {
       "batch_id": "2026-12-04-55d15af98ef79043-resend-recent-20261204T162432Z",
       "doi": "10.1080/14719037.2026.2773097",
@@ -4119,6 +4127,14 @@
       "publication_date": "2026-09-27",
       "sent_at": "2026-09-28T13:55:11.329001+00:00",
       "title": "A Replication of “Your Money, Your Life, or Your Freedom? A Discrete Choice Experiment on Trade‐Offs During a Public Health Crisis”"
+    },
+    "doi:10.1111/padm.70101": {
+      "batch_id": "2026-12-07-4b9abf55aa709930",
+      "doi": "10.1111/padm.70101",
+      "journal": "Public Administration",
+      "publication_date": "2026-12-06",
+      "sent_at": "2026-12-07T12:31:16.093979+00:00",
+      "title": "Blame Deflected Is Trust Eroded: The Paradox of Contractor Deployment in Public Service Delivery"
     },
     "doi:10.1111/pops.70126": {
       "batch_id": "2026-08-08-2d7215eaa0cc04f8-resend-20260808T072605Z",
@@ -40727,7 +40743,8 @@
           "url": "https://doi.org/10.1080/14719037.2026.2772903"
         }
       ],
-      "status": "prepared"
+      "sent_at": "2026-12-07T12:31:16.093979+00:00",
+      "status": "sent"
     }
   },
   "pending": {
