@@ -40745,6 +40745,99 @@
       ],
       "sent_at": "2026-12-07T12:31:16.093979+00:00",
       "status": "sent"
+    },
+    "2026-12-08-0790b886784c9165": {
+      "created_at": "2026-12-08T12:00:34.671387+00:00",
+      "idempotency_key": "pa-journal-digest-2026-12-08-0790b886784c9165",
+      "items": [
+        {
+          "abstract": "Forked proof-of-work blockchains face a cold-start problem. Although miners can easily move hash power to the new chain, they have little incentive to do so when the parent chain is more valuable, liquid, and stable. Bitcoin Cash, created through a contentious Bitcoin fork in August 2017, inherited Bitcoin’s mining protocol and difficulty adjustment algorithm (DAA). To attract miners, Bitcoin Cash introduced an Emergency Difficulty Adjustment (EDA) algorithm that temporarily lowered mining difficulty when block production slowed. This paper studies how miners responded to EDA and what their responses imply for the design of difficulty adjustment mechanisms in forked blockchains. We develop and estimate a dynamic game of Bitcoin and Bitcoin Cash mining using public blockchain data from April 2017 to February 2018. In the model, each miner makes mining decisions based on closed-form mining profits and the payoff from competition, where competition refers to competing miners’ mining activities on the same chain. Our estimates show that under the standard DAA environment, competition positively contributes to miners’ payoffs in both Bitcoin and Bitcoin Cash mining. Under Bitcoin Cash’s EDA environment, however, this positive effect disappears. By lowering difficulty after slow block production, EDA encouraged miners to wait for difficulty cuts and then mine Bitcoin Cash in bursts, thereby distorting the payoff role of competition. Counterfactual simulations further show that a smoother EDA would move block generation closer to the protocol target. This study contributes to the literature on the blockchain mining market and the design of EDA for blockchain forks, offering valuable managerial insights for the cold start of blockchain forks.",
+          "abstract_source": "Crossref",
+          "ai_related": false,
+          "author_affiliations": {
+            "Junzhi Xue": [
+              "University of Science and Technology of China, Management Science, Hefei, Anhui, China"
+            ],
+            "Lijia Ma": [
+              "University of Washington, Michael G. Foster School of Business, Seattle, Washington, United States"
+            ],
+            "Vipul Aggarwal": [
+              "University of Washington Michael G Foster School of Business, Department of Information Systems & Operations Management, Seattle, Washington, United States"
+            ],
+            "Yong Tan": [
+              "University of Washington, Michael G. Foster School of Business, Seattle, Washington, United States"
+            ]
+          },
+          "authors": [
+            "Vipul Aggarwal",
+            "Lijia Ma",
+            "Junzhi Xue",
+            "Yong Tan"
+          ],
+          "constructs": [
+            "Mining Competition",
+            "Difficulty Adjustment"
+          ],
+          "doi": "10.1287/isre.2023.0613",
+          "is_editorial": false,
+          "journal": "Information Systems Research",
+          "journal_short": "ISR",
+          "method": "실험",
+          "method_detail": "동태적 게임 추정",
+          "pa_related": false,
+          "publication_date": "2026-12-08",
+          "stable_id": "doi:10.1287/isre.2023.0613",
+          "summary_basis": "abstract",
+          "summary_ko": "Bitcoin Cash의 Emergency Difficulty Adjustment(EDA)에 대한 채굴자의 반응과 포크 블록체인의 난이도 조정 설계를 분석하기 위해, 2017년 4월부터 2018년 2월까지의 공개 블록체인 자료로 Bitcoin과 Bitcoin Cash 채굴의 동태적 게임을 추정했다. 표준 DAA에서는 경쟁이 두 체인 채굴자의 보수를 높였지만 EDA에서는 그 효과가 사라졌고, 채굴자가 난이도 인하를 기다렸다가 Bitcoin Cash를 집중 채굴했으며, 반사실 시뮬레이션에서는 더 완만한 EDA가 블록 생성을 목표치에 가깝게 했다.",
+          "title": "A Structural Analysis of Bitcoin Cash’s Emergency Difficulty Adjustment Algorithm",
+          "topic_area": "디지털정부",
+          "url": "https://doi.org/10.1287/isre.2023.0613"
+        },
+        {
+          "abstract": "Lobbying is one of the primary nonmarket strategies firms use to shape regulatory outcomes, yet it is often treated as either an informational input that helps regulators make better decisions or a distortionary influence that undermines bureaucratic judgment. We develop a reputation-based theory of how regulators interpret lobbying under uncertainty. Because agencies are evaluated for both acting too quickly and acting too slowly, regulators use discretion over decision time to manage reputational risk. From this perspective, lobbying matters less as persuasion and more as sustained engagement that affects regulators’ confidence that foreseeable risks have been identified and addressed. We argue that the effects of lobbying depend on firm-level reputational cues that influence how regulators interpret lobbying activity, ultimately affecting the speed at which agencies grant regulatory approval. Using a novel data set of U.S. Food and Drug Administration medical device approvals from 2002 to 2021, we find that lobbying is associated with faster approval on average. However, following product recalls this effect can reverse, suggesting that regulators treat interaction as misplaced confidence and increase scrutiny to reduce exposure to decisions that may become reputationally costly. By contrast, innovation reputation signals strengthen the approval-accelerating effect of lobbying by making timely approval more defensible to external audiences. Our theory suggests that the success of lobbying depends on how regulators interpret it in light of firm reputational cues, providing a reputation-based explanation for prior mixed findings on lobbying effectiveness. Supplemental Material: The online appendix is available at https://doi.org/10.1287/orsc.2024.19802 .",
+          "abstract_source": "Crossref",
+          "ai_related": false,
+          "author_affiliations": {
+            "Adele Xing": [
+              "Department of Management and Entrepreneurship, Santa Clara University, Santa Clara, California 95053"
+            ],
+            "Jake B. Grandy": [
+              "Department of Strategy, Entrepreneurship & Venture Innovation, Sam M. Walton College of Business, University of Arkansas, Fayetteville, Arkansas 72701"
+            ],
+            "Jieun Lee": [
+              "Department of Management, Saunders College of Business, Rochester Institute of Technology, Rochester, New York 14623"
+            ],
+            "Joel L. Andrus": [
+              "Department of Strategy, Entrepreneurship & Venture Innovation, Sam M. Walton College of Business, University of Arkansas, Fayetteville, Arkansas 72701"
+            ]
+          },
+          "authors": [
+            "Jake B. Grandy",
+            "Joel L. Andrus",
+            "Adele Xing",
+            "Jieun Lee"
+          ],
+          "constructs": [
+            "Reputation",
+            "Regulatory Discretion"
+          ],
+          "doi": "10.1287/orsc.2024.19802",
+          "is_editorial": false,
+          "journal": "Organization Science",
+          "journal_short": "OrgSci",
+          "method": "혼합방법론",
+          "method_detail": "평판 기반 모형·패널 분석",
+          "pa_related": true,
+          "publication_date": "2026-12-07",
+          "stable_id": "doi:10.1287/orsc.2024.19802",
+          "summary_basis": "abstract",
+          "summary_ko": "2002~2021년 미국 FDA 의료기기 승인 자료로, 규제기관이 불확실성 속에서 기업의 로비와 평판 단서를 어떻게 해석해 승인 시점을 조정하는지 분석했다. 로비는 평균적으로 승인 속도를 높였지만 제품 리콜 이후에는 심사를 강화해 그 효과가 반전됐고, 혁신 평판은 로비의 승인 가속 효과를 강화했다.",
+          "title": "Regulatory Agency Balancing Acts: Lobbying and Medical Device Approval",
+          "topic_area": "공공관리·성과",
+          "url": "https://doi.org/10.1287/orsc.2024.19802"
+        }
+      ],
+      "status": "prepared"
     }
   },
   "pending": {
@@ -40780,7 +40873,7 @@
         "title": "When Humans Obey AI: Development of the Obedience to Artificial Intelligence Scale and a Dual-Pathway Motivational Framework of Obedience to AI",
         "url": "https://doi.org/10.1016/j.chb.2026.109276"
       },
-      "last_checked_at": "2026-12-07T12:00:36.619521+00:00"
+      "last_checked_at": "2026-12-08T12:00:34.671387+00:00"
     },
     "doi:10.1016/j.chb.2026.109283": {
       "first_seen_at": "2026-12-04T12:00:36.013111+00:00",
@@ -40809,7 +40902,7 @@
         "title": "Congruity or violation: Reactions to recommendations by gendered artificial intelligence",
         "url": "https://doi.org/10.1016/j.chb.2026.109283"
       },
-      "last_checked_at": "2026-12-07T12:00:36.619521+00:00"
+      "last_checked_at": "2026-12-08T12:00:34.671387+00:00"
     },
     "doi:10.1016/j.chb.2026.109293": {
       "first_seen_at": "2026-12-05T12:00:31.414041+00:00",
@@ -40840,7 +40933,160 @@
         "title": "AI advice in legal decision-making shapes discretionary judgments and empathic engagement",
         "url": "https://doi.org/10.1016/j.chb.2026.109293"
       },
-      "last_checked_at": "2026-12-07T12:00:36.619521+00:00"
+      "last_checked_at": "2026-12-08T12:00:34.671387+00:00"
+    },
+    "doi:10.1037/apl0001435": {
+      "first_seen_at": "2026-12-08T12:00:34.671387+00:00",
+      "item": {
+        "author_affiliations": {},
+        "authors": [
+          "Peter T. Gallagher",
+          "Semin Park",
+          "Adam A. Roebuck",
+          "John E. Mathieu",
+          "Yuntao Dong"
+        ],
+        "doi": "10.1037/apl0001435",
+        "journal": "Journal of Applied Psychology",
+        "journal_short": "JAP",
+        "publication_date": "2026-12-07",
+        "stable_id": "doi:10.1037/apl0001435",
+        "title": "Blessing in disguise: Membership change and human capital resource utilization.",
+        "url": "https://doi.org/10.1037/apl0001435"
+      },
+      "last_checked_at": "2026-12-08T12:00:34.671387+00:00"
+    },
+    "doi:10.1037/apl0001443": {
+      "first_seen_at": "2026-12-08T12:00:34.671387+00:00",
+      "item": {
+        "author_affiliations": {},
+        "authors": [
+          "Louis Hickman",
+          "Angela L. Duckworth",
+          "Cade Massey",
+          "Lyle Ungar",
+          "Amanda R. Nerenberg"
+        ],
+        "doi": "10.1037/apl0001443",
+        "journal": "Journal of Applied Psychology",
+        "journal_short": "JAP",
+        "publication_date": "2026-12-07",
+        "stable_id": "doi:10.1037/apl0001443",
+        "title": "First impressions: The relative importance of what we say, how we say it, and how we act for perceptions of warmth, competence, and moral character.",
+        "url": "https://doi.org/10.1037/apl0001443"
+      },
+      "last_checked_at": "2026-12-08T12:00:34.671387+00:00"
+    },
+    "doi:10.1037/apl0001444": {
+      "first_seen_at": "2026-12-08T12:00:34.671387+00:00",
+      "item": {
+        "author_affiliations": {},
+        "authors": [
+          "Xin Liu",
+          "Bo Lv",
+          "Yinxu Zhou",
+          "Wansi Chen",
+          "Peter D. Harms"
+        ],
+        "doi": "10.1037/apl0001444",
+        "journal": "Journal of Applied Psychology",
+        "journal_short": "JAP",
+        "publication_date": "2026-12-07",
+        "stable_id": "doi:10.1037/apl0001444",
+        "title": "When self-lovers love others: The impacts of narcissistic leaders’ empathetic behavior on follower attributions, task performance, and leader effectiveness.",
+        "url": "https://doi.org/10.1037/apl0001444"
+      },
+      "last_checked_at": "2026-12-08T12:00:34.671387+00:00"
+    },
+    "doi:10.1037/apl0001456": {
+      "first_seen_at": "2026-12-08T12:00:34.671387+00:00",
+      "item": {
+        "author_affiliations": {},
+        "authors": [
+          "Yuxiang Luan",
+          "Christian Dormann",
+          "Ruijing Wu"
+        ],
+        "doi": "10.1037/apl0001456",
+        "journal": "Journal of Applied Psychology",
+        "journal_short": "JAP",
+        "publication_date": "2026-12-07",
+        "stable_id": "doi:10.1037/apl0001456",
+        "title": "Exploring the asymmetric reciprocal relationship between job attitudes and performance: A 50-year continuous time meta-analysis of panel studies.",
+        "url": "https://doi.org/10.1037/apl0001456"
+      },
+      "last_checked_at": "2026-12-08T12:00:34.671387+00:00"
+    },
+    "doi:10.1080/15309576.2026.2771411": {
+      "first_seen_at": "2026-12-08T12:00:34.671387+00:00",
+      "item": {
+        "author_affiliations": {
+          "Juniper Katz": [
+            "University of Massachusetts Amherst"
+          ],
+          "Thad D. Calabrese": [
+            "New York University"
+          ],
+          "Todd L. Ely": [
+            "University of Colorado Denver"
+          ]
+        },
+        "authors": [
+          "Juniper Katz",
+          "Thad D. Calabrese",
+          "Todd L. Ely"
+        ],
+        "doi": "10.1080/15309576.2026.2771411",
+        "journal": "Public Performance & Management Review",
+        "journal_short": "PPMR",
+        "publication_date": "2026-12-07",
+        "stable_id": "doi:10.1080/15309576.2026.2771411",
+        "title": "Co-Producing Disclosure Regulation: Stakeholder Engagement in the IRS Form 990 Redesign",
+        "url": "https://doi.org/10.1080/15309576.2026.2771411"
+      },
+      "last_checked_at": "2026-12-08T12:00:34.671387+00:00"
+    },
+    "doi:10.1086/745262": {
+      "first_seen_at": "2026-12-08T12:00:34.671387+00:00",
+      "item": {
+        "author_affiliations": {},
+        "authors": [
+          "Pilar Sánchez-Bellosta"
+        ],
+        "doi": "10.1086/745262",
+        "journal": "The Journal of Politics",
+        "journal_short": "JOP",
+        "publication_date": "2026-12-07",
+        "stable_id": "doi:10.1086/745262",
+        "title": "When Girls Are Taken: Political Consequences of Conflict-Related Sexual Violence in Nigeria",
+        "url": "https://doi.org/10.1086/745262"
+      },
+      "last_checked_at": "2026-12-08T12:00:34.671387+00:00"
+    },
+    "doi:10.5465/amj.2024.0499": {
+      "first_seen_at": "2026-12-08T12:00:34.671387+00:00",
+      "item": {
+        "author_affiliations": {
+          "Lucas Dufour": [
+            "Toronto Metropolitan University"
+          ],
+          "Meena Andiappan": [
+            "McMaster University"
+          ]
+        },
+        "authors": [
+          "Lucas Dufour",
+          "Meena Andiappan"
+        ],
+        "doi": "10.5465/amj.2024.0499",
+        "journal": "Academy of Management Journal",
+        "journal_short": "AMJ",
+        "publication_date": "2026-12-07",
+        "stable_id": "doi:10.5465/amj.2024.0499",
+        "title": "Anchored in Stigma: The Endurance of Harmful Stigmatized Practices in Longshore Work",
+        "url": "https://doi.org/10.5465/amj.2024.0499"
+      },
+      "last_checked_at": "2026-12-08T12:00:34.671387+00:00"
     }
   },
   "skipped": {
@@ -40981,6 +41227,12 @@
       "journal": "Nature Human Behaviour",
       "reason": "editorial",
       "title": "Deepfakes pollute digital space and need upstream safeguards"
+    },
+    "doi:10.1073/pnas.2617315123": {
+      "checked_at": "2026-12-08T12:00:34.671387+00:00",
+      "journal": "Proceedings of the National Academy of Sciences",
+      "reason": "not_ai",
+      "title": "Systematic evaluation of nation-state propaganda in LLM outputs"
     },
     "doi:10.1073/pnas.2625583123": {
       "checked_at": "2026-11-17T15:57:19.481357+00:00",
