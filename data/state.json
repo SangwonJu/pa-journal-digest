@@ -5680,6 +5680,14 @@
       "sent_at": "2026-11-19T15:53:19.638200+00:00",
       "title": "“Generate” the Future of Work Through AI: Empirical Evidence from Online Labor Markets"
     },
+    "doi:10.1287/isre.2023.0613": {
+      "batch_id": "2026-12-08-0790b886784c9165",
+      "doi": "10.1287/isre.2023.0613",
+      "journal": "Information Systems Research",
+      "publication_date": "2026-12-08",
+      "sent_at": "2026-12-08T12:11:07.607614+00:00",
+      "title": "A Structural Analysis of Bitcoin Cash’s Emergency Difficulty Adjustment Algorithm"
+    },
     "doi:10.1287/isre.2023.0718": {
       "batch_id": "2026-11-10-418e643876e0e943-resend-20261111T030859Z-resend-20261111T032511Z",
       "doi": "10.1287/isre.2023.0718",
@@ -6007,6 +6015,14 @@
       "publication_date": "2026-11-23",
       "sent_at": "2026-11-28T16:54:49.165224+00:00",
       "title": "Reconceptualizing Network Change: Robustness and Resilience of Interorganizational Networks"
+    },
+    "doi:10.1287/orsc.2024.19802": {
+      "batch_id": "2026-12-08-0790b886784c9165",
+      "doi": "10.1287/orsc.2024.19802",
+      "journal": "Organization Science",
+      "publication_date": "2026-12-07",
+      "sent_at": "2026-12-08T12:11:07.607614+00:00",
+      "title": "Regulatory Agency Balancing Acts: Lobbying and Medical Device Approval"
     },
     "doi:10.1287/orsc.2025.20487": {
       "batch_id": "2026-11-14-0ee96efc673753b5-resend-recent-20261114T211039Z",
@@ -40837,7 +40853,8 @@
           "url": "https://doi.org/10.1287/orsc.2024.19802"
         }
       ],
-      "status": "prepared"
+      "sent_at": "2026-12-08T12:11:07.607614+00:00",
+      "status": "sent"
     }
   },
   "pending": {
