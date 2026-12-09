@@ -40855,6 +40855,746 @@
       ],
       "sent_at": "2026-12-08T12:11:07.607614+00:00",
       "status": "sent"
+    },
+    "2026-12-09-5d3320f9fd890ed9": {
+      "created_at": "2026-12-09T12:00:41.544570+00:00",
+      "idempotency_key": "pa-journal-digest-2026-12-09-5d3320f9fd890ed9",
+      "items": [
+        {
+          "abstract": "This longitudinal study examines how and why longshore workers—a historically stigmatized occupation—maintained stigmatized practices even as the stigma surrounding their work and workers diminished over time. Drawing on data spanning 70 years, we find that longshore workers built occupational values in response to stigmatization. As technological advances reduced work-based stigma and declining employer and police violence lessened worker-based stigma, these changes were perceived to threaten values. Rather than abandoning stigmatized practices, longshore workers preserved physically demanding and violent behaviors, treating them as central to their occupation even when they became counterproductive. Their persistence illustrates how values built on stigmatization can anchor resistance to changes in work practices (e.g., mechanization, security measures) and labor relations (e.g., collaborative employer relations, police oversight)—even when they benefit the occupation. Through a mechanism we term “value anchoring,” we find that stigmatized practices can function as devices for protecting an occupation’s solidarity, autonomy, and boundaries, revealing how the legacies of stigma can persist long after the original conditions of stigma have receded.",
+          "abstract_source": "OpenAlex",
+          "ai_related": false,
+          "author_affiliations": {
+            "Lucas Dufour": [
+              "Toronto Metropolitan University"
+            ],
+            "Meena Andiappan": [
+              "McMaster University"
+            ]
+          },
+          "authors": [
+            "Lucas Dufour",
+            "Meena Andiappan"
+          ],
+          "constructs": [
+            "Stigma",
+            "Value Anchoring"
+          ],
+          "doi": "10.5465/amj.2024.0499",
+          "is_editorial": false,
+          "journal": "Academy of Management Journal",
+          "journal_short": "AMJ",
+          "method": "질적연구",
+          "method_detail": "70년 종단 자료",
+          "pa_related": false,
+          "publication_date": "2026-12-07",
+          "stable_id": "doi:10.5465/amj.2024.0499",
+          "summary_basis": "abstract",
+          "summary_ko": "70년에 걸친 자료를 바탕으로, 역사적으로 낙인찍힌 부두 노동자들이 작업과 노동자에 대한 낙인이 약해진 뒤에도 육체적으로 힘들고 폭력적인 관행을 어떻게 유지했는지 분석했다. 노동자들은 낙인에 대응해 형성한 직업 가치를 위협하는 기계화, 보안 조치, 협력적 노사관계와 경찰 감독에 저항했고, 낙인찍힌 관행을 직업의 연대·자율성·경계를 지키는 장치로 유지하는 ‘가치 고착’이 나타났다.",
+          "title": "Anchored in Stigma: The Endurance of Harmful Stigmatized Practices in Longshore Work",
+          "topic_area": "조직·인사",
+          "url": "https://doi.org/10.5465/amj.2024.0499"
+        },
+        {
+          "abstract": "Although the distinction between ideal and non-ideal theory is a familiar one in political philosophy, its application to the Constitution has gone unnoticed. This article fills this gap by arguing that the Reconstruction amendments, as understood by the Supreme Court, balance and check racial justice. On the one hand, Congress’s power under the Thirteenth Amendment to abolish the badges and incidents of slavery can advance racial justice in a non-ideal society. On the other hand, the Court’s power under the Fourteenth Amendment to enforce a default principle of racial or colorblindness can advance racial justice in an ideal society. This balance, moreover, can be justified as a matter of constitutional design based on a functional view of the separation of powers. The article concludes by arguing how the Court can check Congress’s power to advance racial justice under the Fifteenth Amendment.",
+          "abstract_source": "Crossref",
+          "ai_related": false,
+          "author_affiliations": {
+            "SONU BEDI": [
+              "Dartmouth College"
+            ]
+          },
+          "authors": [
+            "SONU BEDI"
+          ],
+          "constructs": [
+            "Ideal Theory",
+            "Separation of Powers"
+          ],
+          "doi": "10.1017/s0003055426102263",
+          "is_editorial": false,
+          "journal": "American Political Science Review",
+          "journal_short": "APSR",
+          "method": "이론/개념",
+          "method_detail": "헌법적 기능 모형",
+          "pa_related": false,
+          "publication_date": "2026-12-09",
+          "stable_id": "doi:10.1017/s0003055426102263",
+          "summary_basis": "abstract",
+          "summary_ko": "재건수정헌법을 이상이론과 비이상이론의 구분에 따라 해석하고, 인종정의와 권력분립의 관계를 검토했다. 대법원 해석상 제13조는 비이상적 사회에서 의회가 노예제의 표지와 사건을 폐지해 인종정의를 진전시키게 하며, 제14조는 이상적 사회에서 대법원이 인종·색채중립성의 기본 원칙을 집행해 이를 견제하도록 설계되었다고 주장했다.",
+          "title": "How the Reconstruction Amendments Balance and Check Racial Justice",
+          "topic_area": "행정이론·윤리",
+          "url": "https://doi.org/10.1017/s0003055426102263"
+        },
+        {
+          "abstract": "How do public-sector workers protest the state? This article excavates a distinctive social practice of dissent that I call “in and against the state” struggle, which was developed and theorized by social and community workers in 1970s Britain who sought to contest the welfare state’s capitalist features. In charting this episode in the history of British radical thought and reconstructing the theories and practices of these workers, I show that they converged on two tactics of in and against the state struggle: bureaucratic sabotage and oppositional politics. Attending to these tactics and the context from which they emerged expands the repertoire of dissent studied by theorists of social movements, offers a distinctive grammar of resistance to the state that goes beyond problems of obedience, and discloses a relational theory of the state that casts the state as a part of capitalist society and a site of anti-capitalist politics.",
+          "abstract_source": "Crossref",
+          "ai_related": false,
+          "author_affiliations": {
+            "KATRINA FORRESTER": [
+              "Harvard University"
+            ]
+          },
+          "authors": [
+            "KATRINA FORRESTER"
+          ],
+          "constructs": [
+            "Bureaucratic Sabotage",
+            "Oppositional Politics"
+          ],
+          "doi": "10.1017/s0003055426101786",
+          "is_editorial": false,
+          "journal": "American Political Science Review",
+          "journal_short": "APSR",
+          "method": "이론/개념",
+          "method_detail": "사상사적 재구성",
+          "pa_related": true,
+          "publication_date": "2026-12-09",
+          "stable_id": "doi:10.1017/s0003055426101786",
+          "summary_basis": "abstract",
+          "summary_ko": "1970년대 영국의 사회복지·지역사회 노동자들이 자본주의적 복지국가에 맞서 국가 내부에서 국가에 대항하는 투쟁을 어떻게 이론화하고 실천했는지 사상사적 사례를 재구성했다. 이들은 관료적 사보타주와 대항정치를 결합했으며, 이러한 실천은 국가를 자본주의 사회의 일부이자 반자본주의 정치의 장으로 보는 관계적 국가이론과 국가에 대한 저항의 독자적 문법을 제시했다.",
+          "title": "Public-Sector Workers and the Capitalist State: A Theory of Political Action “In and Against the State”",
+          "topic_area": "행정이론·윤리",
+          "url": "https://doi.org/10.1017/s0003055426101786"
+        },
+        {
+          "abstract": "The human capital resources (HCR) literature holds that performance recovery following membership change depends largely on whether incoming members replenish the lost HCR stock. This view implies a logic of convergence , whereby postchange trajectories gravitate toward a stock-determined baseline . We argue that this view overlooks HCR utilization—the alignment between a team ’s HCR and how tasks are allocated—which membership change can disrupt. Drawing on punctuated equilibrium theory, we propose that teams form utilization patterns early that become inertially anchored under stability . Membership change disrupts this inertia, making HCR utilization a stronger determinant of performance trajectories for changed teams than for stable teams. We tested this in a 10-round longitudinal , quasi-experimental study of 74 teams, of which 44 experienced a midpoint membership change. Discontinuous growth modeling revealed that, after accounting for HCR gained or lost, changed teams exhibited an initial performance decline followed by gradual recovery, consistent with convergence logic. Membership change also amplified dispersion in performance trajectories, consistent with punctuated equilibrium theory’s prediction that disruption loosens inertial constraints on established patterns. Among changed teams, those with higher postchange HCR utilization exhibited steeper performance trajectories than stable teams, whereas those with lower postchange HCR utilization exhibited relatively flatter trajectories. These findings show that the performance consequences of membership change depend not only on HCR gained or lost but also on how effectively teams use their available HCR following a membership change.",
+          "abstract_source": "OpenAlex",
+          "ai_related": false,
+          "author_affiliations": {},
+          "authors": [
+            "Peter T. Gallagher",
+            "Semin Park",
+            "Adam A. Roebuck",
+            "John E. Mathieu",
+            "Yuntao Dong"
+          ],
+          "constructs": [
+            "Human Capital Resources",
+            "Punctuated Equilibrium Theory"
+          ],
+          "doi": "10.1037/apl0001435",
+          "is_editorial": false,
+          "journal": "Journal of Applied Psychology",
+          "journal_short": "JAP",
+          "method": "준실험",
+          "method_detail": "종단 성장모형",
+          "pa_related": false,
+          "publication_date": "2026-12-07",
+          "stable_id": "doi:10.1037/apl0001435",
+          "summary_basis": "abstract",
+          "summary_ko": "팀 구성원 변화가 인적자원(HCR) 손실·획득과 HCR 활용에 따라 팀 성과 궤적에 어떤 영향을 미치는지 74개 팀을 대상으로 10라운드 종단 준실험으로 검토했다. 구성원 변화 팀은 초기 성과 하락 뒤 점진적으로 회복했고, 변화 이후 HCR 활용이 높을수록 성과가 더 가파르게 향상된 반면 HCR 활용이 낮을수록 성과 궤적이 안정 팀보다 평탄하게 나타났다.",
+          "title": "Blessing in disguise: Membership change and human capital resource utilization.",
+          "topic_area": "조직·인사",
+          "url": "https://doi.org/10.1037/apl0001435"
+        },
+        {
+          "abstract": "The relationship between job attitudes and performance is one of the most central topics in organizational psychology . For more than 50 years, researchers have debated whether job attitudes predict job performance or whether performance shapes attitudes, yet no clear consensus has emerged. To address this issue, we analyzed 45 panel studies conducted between 1974 and 2025, involving 17,697 participants who were tracked on both job attitudes and performance over time. Using continuous time meta-analysis , we examined how cross-lagged effects unfold across different time intervals . Both fixed- and random-intercept continuous time meta-analysis models indicate a reciprocal attitude–performance relationship but with different temporal dynamics : Effects peak around 17 months in the fixed-intercept model, reflecting slower, longer horizon dynamics that integrate within- and between-person variation , whereas they peak much earlier at around 0.4 months in the random-intercept model, reflecting rapid, short-term within-person dynamics. Distinguishing these perspectives is substantively important: Observed-level prediction informs longer term personnel decisions, whereas within-person dynamics more directly inform theories about how changes within individuals unfold over time. Performance orientation, employee tenure , performance measurement source, and satisfaction operationalization partially moderated key pathways in the temporal attitude–performance relationship. Taken together, these findings advance understanding of this long-standing debate by reframing the attitude–performance relationship as a dynamic and asymmetric reciprocal system whose effects depend on time horizons, autoregressive carryover, and levels of analysis.",
+          "abstract_source": "OpenAlex",
+          "ai_related": false,
+          "author_affiliations": {},
+          "authors": [
+            "Yuxiang Luan",
+            "Christian Dormann",
+            "Ruijing Wu"
+          ],
+          "constructs": [
+            "Job Attitudes",
+            "Job Performance"
+          ],
+          "doi": "10.1037/apl0001456",
+          "is_editorial": false,
+          "journal": "Journal of Applied Psychology",
+          "journal_short": "JAP",
+          "method": "혼합방법론",
+          "method_detail": "패널 메타분석",
+          "pa_related": false,
+          "publication_date": "2026-12-07",
+          "stable_id": "doi:10.1037/apl0001456",
+          "summary_basis": "abstract",
+          "summary_ko": "1974~2025년에 수행한 패널연구 45편과 17,697명의 자료를 연속시간 메타분석으로 분석해 직무태도와 성과의 상호지연 관계가 시간 간격과 분석 수준에 따라 어떻게 달라지는지 검토했다. 두 모형 모두 상호 관계를 나타냈지만, 효과 정점은 고정절편 모형에서 약 17개월, 무선절편 모형에서 약 0.4개월로 달랐으며, 성과지향성·근속기간·성과 측정원천·만족도 조작화가 일부 경로를 조절했다.",
+          "title": "Exploring the asymmetric reciprocal relationship between job attitudes and performance: A 50-year continuous time meta-analysis of panel studies.",
+          "topic_area": "조직·인사",
+          "url": "https://doi.org/10.1037/apl0001456"
+        },
+        {
+          "abstract": "When we meet someone for the first time, we quickly form an impression—judging their warmth, competence, and even their moral character. What kind of information matters for each of these cardinal dimensions of social cognition? This study compares the relative importance of verbal behavior (what you say), paraverbal behavior (how you say it), and nonverbal behavior (how you act). We recorded N = 525 adults making 90-s professional introductions. Next, a separate sample of 1,499 raters watched some of these videos, judging each speaker on their warmth, competence, and moral character. We measured a range of specific verbal, paraverbal, and nonverbal behaviors using both trained human raters and AI algorithms. The composite of human and AI ratings revealed the following: (a) Nonverbal behavior dominated impressions of warmth (explaining ≈ 54% of variance), (b) verbal behavior dominated impressions of competence (explaining ≈ 52% of variance) and moral character (explaining ≈ 67% of variance), and (c) paraverbal behavior contributed less dramatically but more consistently across these dimensions (explaining ≈ 23%, 31%, and 18%, respectively, of variance across dimensions). These results suggest that making a good impression—coming across as a warm, competent, and moral person—depends not only on what we say but also on how we say it and what we are doing while we speak.",
+          "abstract_source": "OpenAlex",
+          "ai_related": false,
+          "author_affiliations": {},
+          "authors": [
+            "Louis Hickman",
+            "Angela L. Duckworth",
+            "Cade Massey",
+            "Lyle Ungar",
+            "Amanda R. Nerenberg"
+          ],
+          "constructs": [
+            "Warmth",
+            "Competence"
+          ],
+          "doi": "10.1037/apl0001443",
+          "is_editorial": false,
+          "journal": "Journal of Applied Psychology",
+          "journal_short": "JAP",
+          "method": "실험",
+          "method_detail": "영상 평정 연구",
+          "pa_related": false,
+          "publication_date": "2026-12-07",
+          "stable_id": "doi:10.1037/apl0001443",
+          "summary_basis": "abstract",
+          "summary_ko": "첫 대면에서 말의 내용, 말하는 방식, 행동이 따뜻함·유능함·도덕적 성품에 대한 인상에 미치는 상대적 중요성을 검토했다. 성인 525명의 90초 직업 소개 영상과 평정자 1,499명의 평가를 분석한 결과, 비언어적 행동은 따뜻함을, 언어적 행동은 유능함과 도덕적 성품을 가장 잘 설명했으며, 준언어적 행동은 세 차원에 걸쳐 일관되게 기여했다.",
+          "title": "First impressions: The relative importance of what we say, how we say it, and how we act for perceptions of warmth, competence, and moral character.",
+          "topic_area": "분야 미상",
+          "url": "https://doi.org/10.1037/apl0001443"
+        },
+        {
+          "abstract": "Leaders are increasingly encouraged to act empathetically because of mounting evidence linking leader empathy with improved follower task performance and leader effectiveness. However, guided by attribution theory, we argue that leader empathetic behavior does not invariably produce positive reactions from followers because these reactions depend on the motives they attribute to such behavior. Specifically, follower reactions are shaped by whether they interpret leader empathetic behavior as being driven by impression management or prosocial motives. Furthermore, narcissism, a common trait in leaders characterized by low empathy, shapes followers’ attributions of leader empathetic behavior. When leader narcissism is higher, empathetic behavior is more likely to be attributed to impression management motives, which undermines follower performance and leader effectiveness. When leader narcissism is lower, the same behavior is more likely to elicit perceptions of prosocial motives, which enhances follower task performance and leader effectiveness. We tested these ideas in two studies: an experiment with 191 U.S. employees and a multiwave, multisource survey of 261 leader–follower dyads in China. Findings across two studies supported our conditional attribution model. These studies also ruled out a series of alternative explanations. This research advances the literature on leader empathy, leader narcissism, and attribution-based leadership processes.",
+          "abstract_source": "OpenAlex",
+          "ai_related": false,
+          "author_affiliations": {},
+          "authors": [
+            "Xin Liu",
+            "Bo Lv",
+            "Yinxu Zhou",
+            "Wansi Chen",
+            "Peter D. Harms"
+          ],
+          "constructs": [
+            "Attribution Theory",
+            "Leader Narcissism"
+          ],
+          "doi": "10.1037/apl0001444",
+          "is_editorial": false,
+          "journal": "Journal of Applied Psychology",
+          "journal_short": "JAP",
+          "method": "혼합방법론",
+          "method_detail": "설문 실험·패널 설문",
+          "pa_related": false,
+          "publication_date": "2026-12-07",
+          "stable_id": "doi:10.1037/apl0001444",
+          "summary_basis": "abstract",
+          "summary_ko": "리더의 공감 행동이 팔로워에게 어떤 동기로 귀인되는지, 리더의 나르시시즘 수준에 따라 팔로워의 과업 수행과 리더 효과성이 어떻게 달라지는지 실험과 다파장·다원천 설문으로 검토했다. 미국 직원 191명을 대상으로 한 실험과 중국 리더·팔로워 261쌍의 조사에서, 나르시시즘이 높은 리더의 공감 행동은 인상관리 동기로 귀인되어 수행과 효과성을 낮췄고, 나르시시즘이 낮은 리더의 같은 행동은 친사회적 동기로 귀인되어 이를 높였다.",
+          "title": "When self-lovers love others: The impacts of narcissistic leaders’ empathetic behavior on follower attributions, task performance, and leader effectiveness.",
+          "topic_area": "조직·인사",
+          "url": "https://doi.org/10.1037/apl0001444"
+        },
+        {
+          "abstract": "ABSTRACT Co‐leadership, or the formal assignment of equal leadership authority to two individuals over the same team, has traditionally been studied from a dyadic, structural perspective focused on how co‐leadership emerges and impacts the co‐leaders themselves. In contrast, we present a team‐centered, behavioral perspective, focused on how contrasts in co‐leader behaviors impact team functioning. Drawing on the principle of salience, we predict that (1) team coordination will benefit most from co‐leaders with contrasting levels of initiating structure, and (2) team social cohesion will benefit most from co‐leaders with contrasting levels of consideration. We test these hypotheses with both a field study and an experimental study, with similar findings across both studies. Results suggest that greater contrast between co‐leaders' initiating structure is associated with higher team coordination. We also find some evidence that greater contrast between co‐leaders' consideration is associated with higher team social cohesion. Practical and theoretical implications are discussed.",
+          "abstract_source": "Crossref",
+          "ai_related": false,
+          "author_affiliations": {
+            "Bradley Mecham": [
+              "Veterans Health Administration Iowa City Iowa USA"
+            ],
+            "Shawn T. McClean": [
+              "Price College of Business University of Oklahoma Norman Oklahoma USA"
+            ],
+            "Stephen H. Courtright": [
+              "Mays Business School Texas A&amp;M University College Station Texas USA"
+            ],
+            "Stephen M. Reid": [
+              "College of Business Florida Atlantic University Boca Raton Florida USA"
+            ],
+            "Troy A. Smith": [
+              "Price College of Business University of Oklahoma Norman Oklahoma USA"
+            ]
+          },
+          "authors": [
+            "Stephen M. Reid",
+            "Troy A. Smith",
+            "Stephen H. Courtright",
+            "Shawn T. McClean",
+            "Bradley Mecham"
+          ],
+          "constructs": [
+            "Co-Leadership",
+            "Initiating Structure"
+          ],
+          "doi": "10.1002/job.70140",
+          "is_editorial": false,
+          "journal": "Journal of Organizational Behavior",
+          "journal_short": "JOB",
+          "method": "실험",
+          "method_detail": "현장연구·실험연구",
+          "pa_related": false,
+          "publication_date": "2026-12-08",
+          "stable_id": "doi:10.1002/job.70140",
+          "summary_basis": "abstract",
+          "summary_ko": "두 공동리더의 행동 수준 차이가 팀 기능에 미치는 영향을 현장연구와 실험연구로 검토했다. 공동리더의 initiating structure 차이가 클수록 팀 조정이 높았고, consideration 차이와 팀 사회적 응집 간에는 일부 지지가 나타났다.",
+          "title": "It Takes Two: The Effects of Contrasting Co‐Leader Behaviors on Team Functioning",
+          "topic_area": "조직·인사",
+          "url": "https://doi.org/10.1002/job.70140"
+        },
+        {
+          "abstract": "Startups increasingly rely on controlled experiments such as A/B testing to navigate uncertainty as they grow. We theorize and provide evidence that the methodological rigor these experiments demand often clashes with the volatile realities of entrepreneurship. Relying on the idea of “entrepreneurs as scientists,” we contend that, as in academic research, valid inference requires certain methodological conditions: a stable data-generating process, ceteris paribus, and a sufficient sample size. Yet these conditions are often violated in startups’ uncertain and dynamic environment, and we theorize that experimental feedback becomes distorted in practice when these conditions are violated. Using panel data on 1,558 U.S. e-commerce startups from 2017–2023, we find that A/B testing is associated with higher performance on average, but that this association is weaker when these methodological conditions are not met and is concentrated among startups operating under relatively favorable conditions.",
+          "abstract_source": "Crossref",
+          "ai_related": false,
+          "author_affiliations": {
+            "Anavir Shermon": [
+              "The University of Texas at Dallas, Organizations, Strategy & International Management, Richardson, Texas, United States"
+            ],
+            "Ryan Allen": [
+              "Brigham Young University, Management, Provo, Utah, United States"
+            ],
+            "Todd Hall": [
+              "University of Kansas School of Business, Management and Entrepreneurship, Lawrence, Kansas, United States"
+            ],
+            "Travis Howell": [
+              "Arizona State University W P Carey School of Business, Strategy, Tempe, Arizona, United States"
+            ]
+          },
+          "authors": [
+            "Travis Howell",
+            "Ryan Allen",
+            "Anavir Shermon",
+            "Todd Hall"
+          ],
+          "constructs": [
+            "A/B Testing",
+            "Entrepreneurial Uncertainty"
+          ],
+          "doi": "10.1287/orsc.2025.21384",
+          "is_editorial": false,
+          "journal": "Organization Science",
+          "journal_short": "OrgSci",
+          "method": "준실험",
+          "method_detail": "패널 자료 분석",
+          "pa_related": false,
+          "publication_date": "2026-12-08",
+          "stable_id": "doi:10.1287/orsc.2025.21384",
+          "summary_basis": "abstract",
+          "summary_ko": "미국 전자상거래 스타트업 1,558곳의 2017~2023년 패널 자료로, 불확실하고 역동적인 환경에서 A/B 테스트가 요구하는 안정적 데이터 생성 과정, 다른 조건의 통제, 충분한 표본이 충족되지 않을 때 실험 피드백이 왜곡되는지 분석했다. A/B 테스트는 평균적으로 성과와 연관됐지만, 방법론적 조건이 충족되지 않으면 그 연관성이 약해졌고 상대적으로 유리한 조건의 스타트업에 집중됐다.",
+          "title": "Controlled Experiments in Uncontrolled Environments: The Limits of A/B Testing in Startups",
+          "topic_area": "조직·인사",
+          "url": "https://doi.org/10.1287/orsc.2025.21384"
+        },
+        {
+          "abstract": "We conduct a randomized controlled trial (RCT) at a large kitchen manufacturer to examine how formally implemented across-unit coactive vicarious learning (CVL) affects individual performance. The firm organizes 283 knowledge workers into 29 units to plan customized kitchens, a complex and error-prone task requiring situated judgment. Randomly selected workers participated in recurring practice exchanges with peers from other units, discussing solution practices for addressing planning problems. The intervention reduced worker-attributable customer complaints by 21%, corresponding to estimated annual profit gains of about half a million euros. The effect is positively moderated by interpersonal experiential variety among practice exchange peers. Qualitative evidence suggests one explanation for this moderation: problems that are routine in one unit may constitute edge cases in another, exposing workers to nonredundant problem-practice combinations. Additional analyses consistent with the proposed CVL process indicate that effects are stronger when worker discussion is more extensive and are more pronounced for kitchen components mentioned more often in the practice exchanges. The study provides causal evidence that formally implemented CVL can extend vicarious learning across unit boundaries and that even modest interpersonal experiential variety can strengthen its performance benefits.",
+          "abstract_source": "Crossref",
+          "ai_related": false,
+          "author_affiliations": {
+            "Fabian J. Sting": [
+              "University of Cologne, Faculty of Management, Economics and Social Sciences, Koln, Germany"
+            ],
+            "Johannes Schleef": [
+              "University of Cologne Faculty of Management Economics and Social Sciences, Faculty of Management Economics and Social Sciences, Cologne, NRW, Germany"
+            ],
+            "Maik Schlickel": [
+              "nobilia-Werke J. Stickling GmbH & Co. KG, Quality Management, Verl, Germany"
+            ],
+            "Matthias Heinz": [
+              "University of Cologne, Faculty of Management, Economics and Social Sciences, Cologne, Germany"
+            ]
+          },
+          "authors": [
+            "Fabian J. Sting",
+            "Matthias Heinz",
+            "Johannes Schleef",
+            "Maik Schlickel"
+          ],
+          "constructs": [
+            "Vicarious Learning",
+            "Experiential Variety"
+          ],
+          "doi": "10.1287/orsc.2024.19962",
+          "is_editorial": false,
+          "journal": "Organization Science",
+          "journal_short": "OrgSci",
+          "method": "실험",
+          "method_detail": "무작위대조시험",
+          "pa_related": false,
+          "publication_date": "2026-12-08",
+          "stable_id": "doi:10.1287/orsc.2024.19962",
+          "summary_basis": "abstract",
+          "summary_ko": "대형 주방 제조업체의 지식근로자 283명을 대상으로, 부서 간 실천 교류를 통한 공동적 대리학습(CVL)이 개인 성과에 미치는 효과를 무작위대조시험으로 검토했다. 개입은 근로자 귀책 고객 불만을 21% 줄였고, 교류 상대의 대인 경험 다양성이 높을수록 효과가 커졌으며, 논의가 많고 교류에서 더 자주 언급된 주방 구성요소일수록 효과가 강하게 나타났다.",
+          "title": "How Experiential Variety Fuels Coactive Vicarious Learning: An RCT with Across-Unit Practice Exchanges Among Kitchen Planning Employees",
+          "topic_area": "조직·인사",
+          "url": "https://doi.org/10.1287/orsc.2024.19962"
+        },
+        {
+          "abstract": "Affective polarization, which captures people’s tendency to feel warmth toward their own political group and strong animus toward opposing ones, has become one of the defining features of political life, with growing consequences for the firms and workplaces it touches. Yet management scholars studying political behavior in firms typically assume that political preferences are stable, coherent, and belief-driven, an assumption affective polarization directly challenges. We argue that this mismatch leads the field to misdiagnose the political dynamics increasingly shaping organizational life, from hiring and workplace conflict to consumer relationships and corporate political strategy. We develop an affective-relational account of political behavior in and around firms, in which identity and affect—not belief—anchor judgment and decision-making. We trace affective polarization’s consequences for firms across their institutional, task, and internal environments, identify the firm characteristics that shape exposure to these consequences, and propose a typology of strategic responses—suppression, balancing, and exploitation—that firms can use to manage the risks and exploit the opportunities affective polarization presents. In doing so, we offer management scholars a framework for understanding a highly consequential political phenomenon with which the field has yet to fully reckon.",
+          "abstract_source": "Crossref",
+          "ai_related": false,
+          "author_affiliations": {
+            "Christopher C. Bruno": [
+              "University College London School of Management, Strategy & Entrepreneurship, London, England, United Kingdom of Great Britain and Northern Ireland"
+            ],
+            "J. Adam Cobb": [
+              "The University of Texas at Austin Red McCombs School of Business, Business, Government, and Society, Austin, Texas, United States"
+            ],
+            "Timothy Werner": [
+              "The University of Texas at Austin Red McCombs School of Business, Business, Government & Society, Austin, Texas, United States"
+            ],
+            "Tyler Wry": [
+              "University of Pennsylvania The Wharton School, Managment, Philadelphia, Pennsylvania, United States"
+            ]
+          },
+          "authors": [
+            "J. Adam Cobb",
+            "Timothy Werner",
+            "Tyler Wry",
+            "Christopher C. Bruno"
+          ],
+          "constructs": [
+            "Affective Polarization",
+            "Affective-Relational Account"
+          ],
+          "doi": "10.1287/orsc.2025.20235",
+          "is_editorial": false,
+          "journal": "Organization Science",
+          "journal_short": "OrgSci",
+          "method": "이론/개념",
+          "method_detail": "개념적 모형",
+          "pa_related": false,
+          "publication_date": "2026-12-08",
+          "stable_id": "doi:10.1287/orsc.2025.20235",
+          "summary_basis": "abstract",
+          "summary_ko": "정치적 선호를 안정적이고 신념에 기반한 것으로 보는 기존 관점과 달리, 정체성과 감정이 판단과 의사결정을 떠받치는 정서적 관계 관점에서 기업 안팎의 affective polarization을 개념적으로 분석했다. 기업의 제도적·과업·내부 환경에서 나타나는 결과와 기업의 노출 조건을 정리하고, 기업의 대응 유형으로 억제, 균형, 활용을 제시했다.",
+          "title": "Organizational Studies in an Age of Affective Polarization",
+          "topic_area": "거버넌스·협력",
+          "url": "https://doi.org/10.1287/orsc.2025.20235"
+        },
+        {
+          "abstract": "A key role that decision-makers play in organizations is to provide causal explanations for their decisions. We study how AI affects decisions and their explanations, using a field experiment across mutual fund analysts at a leading investment research firm. We randomly assigned analysts to receive predictions from a proprietary machine learning algorithm and observed their decisions and explanations over six months. We find a tradeoff between decisions and explanations: machine predictions can improve one while worsening the other, a pattern most pronounced for inexperienced analysts. We argue this arises from a form of task interdependence: performing one task can build the understanding needed to perform another, which AI assistance can disrupt. These findings suggest that AI may improve decisions without building the understanding behind them.",
+          "abstract_source": "Crossref",
+          "ai_related": true,
+          "author_affiliations": {
+            "Hyunjin Kim": [
+              "INSEAD, Strategy, Fontainebleau, Île-de-France, France"
+            ],
+            "Xi Kang": [
+              "Vanderbilt University, Owen Graduate School of Management, Nashville, Tennessee, 37203, United States"
+            ]
+          },
+          "authors": [
+            "Xi Kang",
+            "Hyunjin Kim"
+          ],
+          "constructs": [
+            "Algorithmic Decision-Making",
+            "Causal Explanation"
+          ],
+          "doi": "10.1287/orsc.2024.19428",
+          "is_editorial": false,
+          "journal": "Organization Science",
+          "journal_short": "OrgSci",
+          "method": "실험",
+          "method_detail": "현장 무작위실험",
+          "pa_related": false,
+          "publication_date": "2026-12-09",
+          "stable_id": "doi:10.1287/orsc.2024.19428",
+          "summary_basis": "abstract",
+          "summary_ko": "선도 투자 리서치 기업의 뮤추얼펀드 애널리스트를 대상으로 6개월간 현장실험을 실시해, 독점 머신러닝 알고리즘의 예측 제공이 의사결정과 인과적 설명에 미치는 영향을 분석했다. 머신 예측은 두 과제 중 하나를 개선하면서 다른 하나를 악화시킬 수 있었고, 이런 상충은 경험이 적은 애널리스트에게서 가장 두드러졌으며 AI 지원이 한 과제 수행을 통해 형성되는 이해를 방해할 수 있다고 설명했다.",
+          "title": "Machine Predictions and Causal Explanations: Evidence from a Field Experiment",
+          "topic_area": "조직·인사",
+          "url": "https://doi.org/10.1287/orsc.2024.19428"
+        },
+        {
+          "abstract": "ABSTRACT This study investigates how digital public sentiment shapes the endurance of contested policies. Using the Multiple Streams Framework, this research examines Indonesia's nickel export ban during 2014–2024 through Twitter discourse collected from 2012 to 2024, moving beyond traditional agenda setting to examine policy maintenance. It explores how political entrepreneurs capitalize on the digital national mood during critical decision windows to shield the regulatory status quo. Through sentiment analysis combining machine learning and full human verification, alongside Latent Dirichlet Allocation of a longitudinal dataset capturing policy‐specific Twitter discourse, the study maps the convergence of the problem, policy, and political streams amid severe external shocks. The findings reveal that predominantly favorable digital sentiment anchored in national sovereignty narratives provides an empirical basis for assessing aggregate digital political capital amid acute pressures, notably World Trade Organization litigation. Concurrently, the government introduced tactical regulatory concessions that preserved the core policy mandate. By examining the alignment of digital discourse, tactical adaptation, and strategic framing through decision coupling, this study advances the framework's utility in explaining policy survival. Practically, the research highlights digital sentiment monitoring as a strategic tool for navigating complex resource governance.",
+          "abstract_source": "Crossref",
+          "ai_related": false,
+          "author_affiliations": {
+            "Alim Bubu Swarga": [
+              "College of Public Affairs and Policy Khon Kaen University Khon Kaen Thailand"
+            ],
+            "Grichawat Lowatcharin": [
+              "College of Public Affairs and Policy Khon Kaen University Khon Kaen Thailand"
+            ],
+            "Peerasit Kamnuansilpa": [
+              "College of Public Affairs and Policy Khon Kaen University Khon Kaen Thailand"
+            ],
+            "Prasongchai Setthasuravich": [
+              "Urban Transport Engineering and Planning Laboratory, Department of Civil and Environmental Engineering Nagaoka University of Technology Niigata Japan"
+            ]
+          },
+          "authors": [
+            "Alim Bubu Swarga",
+            "Grichawat Lowatcharin",
+            "Peerasit Kamnuansilpa",
+            "Prasongchai Setthasuravich"
+          ],
+          "constructs": [
+            "Multiple Streams Framework",
+            "Policy Maintenance"
+          ],
+          "doi": "10.1111/psj.70182",
+          "is_editorial": false,
+          "journal": "Policy Studies Journal",
+          "journal_short": "PSJ",
+          "method": "혼합방법론",
+          "method_detail": "감성분석·LDA",
+          "pa_related": true,
+          "publication_date": "2026-12-08",
+          "stable_id": "doi:10.1111/psj.70182",
+          "summary_basis": "abstract",
+          "summary_ko": "2014~2024년 인도네시아 니켈 수출 금지의 정책 유지를 설명하기 위해 2012~2024년 Twitter 담론을 대상으로 기계학습과 전수 인간 검증을 결합한 감성분석 및 LDA를 실시했다. 국가 주권 담론에 기반한 우호적 디지털 감성이 WTO 소송 압력 속에서 디지털 정치자본의 근거를 제공했고, 정부는 핵심 정책 명령을 유지하면서 전술적 규제 양보를 도입한 것으로 나타났다.",
+          "title": "Digital Sentiment and Policy Maintenance: A Multiple Streams Analysis of Indonesia's Nickel Export Ban",
+          "topic_area": "정책과정",
+          "url": "https://doi.org/10.1111/psj.70182"
+        },
+        {
+          "abstract": "Abstract In this article, we undertake a novel, bottom‐up approach to the measurement and study of public trust. Reflecting recent calls for trust research to ‘pay greater attention to the way trust is expressed by individuals’, we conducted telephone interviews of a representative sample of 1200 Australians, qualitatively measuring what trust means to them, and their reasons for trusting politicians and government agencies. Through our analysis of their responses, we make three important contributions to the public trust literature. First, allowing respondents to express trust in their own words highlights a richer array of ways in which citizens think about trust than are often presented in public trust research. Second, we reveal systematic differences in the way respondents talk about the trustworthiness of different public trust objects (politicians compared to government agencies), underscoring the need for greater nuance in the way public trust is conceptualized. Third, we use the first two insights to examine opportunities to enrich the measurement of public trust to better reflect the intricacies of the way citizens think about political actors.",
+          "abstract_source": "Crossref",
+          "ai_related": false,
+          "author_affiliations": {
+            "A. J. Brown": [
+              "School of Government and International Relations Griffith University Nathan Queensland Australia"
+            ],
+            "Andrea Carson": [
+              "School of Culture and Communication University of Melbourne Parkville Victoria Australia"
+            ],
+            "Jacob Deem": [
+              "Faculty of Law Bond University Robina Queensland Australia"
+            ],
+            "Max Grömping": [
+              "School of Government and International Relations Griffith University Nathan Queensland Australia"
+            ],
+            "Osbern Huang": [
+              "School of Government and International Relations Griffith University Nathan Queensland Australia"
+            ],
+            "Rodney Smith": [
+              "School of Social and Political Sciences University of Sydney Darlington New South Wales Australia"
+            ],
+            "Tenzin Liddy‐Corlett": [
+              "Department of Politics, Media and Philosophy La Trobe University Melbourne Victoria Australia"
+            ]
+          },
+          "authors": [
+            "Jacob Deem",
+            "Osbern Huang",
+            "Rodney Smith",
+            "Andrea Carson",
+            "Max Grömping",
+            "Tenzin Liddy‐Corlett",
+            "A. J. Brown"
+          ],
+          "constructs": [
+            "Public Trust",
+            "Trustworthiness"
+          ],
+          "doi": "10.1111/pops.70228",
+          "is_editorial": false,
+          "journal": "Political Psychology",
+          "journal_short": "PolPsych",
+          "method": "질적연구",
+          "method_detail": "전화 인터뷰",
+          "pa_related": true,
+          "publication_date": "2026-12-08",
+          "stable_id": "doi:10.1111/pops.70228",
+          "summary_basis": "abstract",
+          "summary_ko": "호주인 대표표본 1,200명을 대상으로 전화 인터뷰를 실시해 시민들이 정치인과 정부기관에 대한 신뢰를 어떻게 이해하고 표현하는지 질적으로 조사했다. 응답자들은 기존 연구보다 풍부한 방식으로 신뢰를 설명했으며, 정치인과 정부기관의 신뢰worthiness를 말하는 방식에도 체계적 차이가 나타나 공공신뢰 측정에서 대상별 개념화와 측정의 정교화가 필요함을 제시했다.",
+          "title": "Finding the ‘public’ in public trust: A bottom‐up study of trust in politicians and government agencies",
+          "topic_area": "거버넌스·협력",
+          "url": "https://doi.org/10.1111/pops.70228"
+        },
+        {
+          "abstract": "Grant peer review increasingly depends on fine-grained numerical scores to rank many formally excellent proposals. In the era of generative and agentic AI, this architecture may be losing resolution. We analyze score-distribution data from European Union Marie Skłodowska-Curie Actions Postdoctoral Fellowships and show sharp compression of evaluation scores in the 2025 call. Compared to 2024, there was a 64.6% increase in the volume of applications received, low-scoring proposals became rare, and ~20% of proposals received evaluation scores of ≥95%. The timing is consistent with AI-assisted optimization, but alternative structural explanations remain possible. Nonetheless, the score compression exposes a structural vulnerability of highly standardized evaluation systems: evaluation precision near the top of the scale may be more apparent than real. We thus propose three testable predictions for cross-funder comparison: compression should be strongest in schemes with explicit scoring rubrics, become more visible after broad diffusion of advanced AI drafting and reasoning tools, and intensify as these tools gain capabilities. Data from Human Frontier Science Program Postdoctoral Fellowships and Research Grants, which first screen short Letters of Intent before inviting selected applicants to submit Full Proposals, show broadly similar score distributions across years, with no comparable compression. Systematic cross-funder score tracking is therefore needed to distinguish scheme-specific disruptions from broader temporal shifts and identify designs that preserve evaluative resolution. If compression is becoming more widespread, funders should reconsider whether fine-grained ranking remains an efficient and fair way to select among many excellent proposals.",
+          "abstract_source": "Crossref",
+          "ai_related": true,
+          "author_affiliations": {
+            "James Wilsdon": [
+              "Research on Research Institute, Department of Science, Technology, Engineering and Public Policy, University College London"
+            ],
+            "Martin Bulla": [
+              "Bullab, Department of Ecology, Faculty of Environmental Sciences, Czech University of Life Sciences Prague"
+            ],
+            "Peter Mikula": [
+              "Bullab, Department of Ecology, Faculty of Environmental Sciences, Czech University of Life Sciences Prague"
+            ]
+          },
+          "authors": [
+            "Martin Bulla",
+            "James Wilsdon",
+            "Peter Mikula"
+          ],
+          "constructs": [
+            "Peer Review",
+            "Evaluation Compression"
+          ],
+          "doi": "10.1073/pnas.2623433123",
+          "is_editorial": false,
+          "journal": "Proceedings of the National Academy of Sciences",
+          "journal_short": "PNAS",
+          "method": "혼합방법론",
+          "method_detail": "기술통계 비교",
+          "pa_related": false,
+          "publication_date": "2026-12-08",
+          "stable_id": "doi:10.1073/pnas.2623433123",
+          "summary_basis": "abstract",
+          "summary_ko": "EU Marie Skłodowska-Curie Actions Postdoctoral Fellowships의 2024·2025년 점수 분포를 비교하고, Human Frontier Science Program 펠로십·연구비의 연도별 분포와 대조해 생성형·에이전트형 AI 확산이 과학 연구비 평가의 변별력을 약화했는지 검토했다. 2025년 EU 공모에서는 지원서가 64.6% 늘고 낮은 점수가 드물어졌으며 약 20%가 95점 이상을 받아 점수가 압축됐지만, HFSP 자료에서는 유사한 압축이 나타나지 않아 제도별 설명이 필요하다고 나타났다.",
+          "title": "Can grant evaluation still distinguish scientific excellence?",
+          "topic_area": "재무·예산",
+          "url": "https://doi.org/10.1073/pnas.2623433123"
+        },
+        {
+          "abstract": "Rapid advances in generative AI are giving rise to hybrid societies in which humans and machines are deeply interconnected. However, understanding how human–AI interaction shapes collective outcomes such as intelligence and creativity remains a challenge. We conducted large-scale social network experiments with 1,473 human participants and 8,590 AI agents who selected, modified, and transmitted stories from their neighbors over many iterations. We compared networks composed of humans, AI agents, and hybrid human–AI populations. Our results reveal an important trade-off: AI-only populations produced the most creative stories but rapidly departed from the original narrative and failed to sustain collective diversity. Human-only populations showed the opposite pattern, preserving narrative continuity and increasing diversity, but producing less creative outputs. Hybrid human–AI populations combined these strengths, achieving high creativity while preserving diversity and continuity over time. Computational semantic analyses revealed that this advantage emerged from complementary generative strategies, balancing humans’ tendency to preserve semantic structure with novel ideas introduced by AI agents. Exposure to AI-generated content altered human behavior, showing that indirect human–AI interactions can shape collective diversity. Finally, combining AI models (GPT and Claude) within the same networks reproduced some diversity benefits of human–AI populations, despite each model exhibiting low diversity in isolation. Together, these findings show that the collective performance of human–AI societies depends not simply on individual capabilities, but on how distinct generative strategies interact within populations. Diversity in generative strategies may therefore be key to balancing innovation and cultural diversity in human–AI hybrid systems.",
+          "abstract_source": "Crossref",
+          "ai_related": true,
+          "author_affiliations": {
+            "Manuel Anglada-Tort": [
+              "Computational Audition Group, Max Planck Institute for Empirical Aesthetics",
+              "Department of Psychology, Goldsmiths, University of London"
+            ],
+            "Nori Jacoby": [
+              "Computational Audition Group, Max Planck Institute for Empirical Aesthetics",
+              "Department of Psychology, Cornell University"
+            ],
+            "Raja Marjieh": [
+              "Department of Psychology, Princeton University"
+            ],
+            "Shota Shiiku": [
+              "Department of Information Science and Technology, Graduate School of Science and Technology, Shizuoka University",
+              "ExaWizards, Inc.",
+              "Computational Audition Group, Max Planck Institute for Empirical Aesthetics"
+            ],
+            "Thomas L. Griffiths": [
+              "Department of Psychology, Princeton University",
+              "Department of Computer Science, Princeton University"
+            ]
+          },
+          "authors": [
+            "Shota Shiiku",
+            "Raja Marjieh",
+            "Thomas L. Griffiths",
+            "Manuel Anglada-Tort",
+            "Nori Jacoby"
+          ],
+          "constructs": [
+            "Creativity",
+            "Cultural Diversity"
+          ],
+          "doi": "10.1073/pnas.2610278123",
+          "is_editorial": false,
+          "journal": "Proceedings of the National Academy of Sciences",
+          "journal_short": "PNAS",
+          "method": "실험",
+          "method_detail": "사회연결망 실험",
+          "pa_related": false,
+          "publication_date": "2026-12-08",
+          "stable_id": "doi:10.1073/pnas.2610278123",
+          "summary_basis": "abstract",
+          "summary_ko": "인간 1,473명과 AI 에이전트 8,590명이 이웃의 이야기를 선택·수정·전달하는 대규모 사회연결망 실험으로 인간, AI, 혼합 집단의 집단적 창의성과 서사 다양성·연속성을 비교했다. AI 집단은 창의성이 가장 높았지만 원래 서사에서 빠르게 이탈했고 다양성을 유지하지 못했으며, 인간·AI 혼합 집단은 인간의 의미 구조 보존과 AI의 새로운 아이디어를 결합해 높은 창의성, 다양성, 연속성을 함께 보였다.",
+          "title": "Hybrid human–AI societies balance creativity and diversity",
+          "topic_area": "거버넌스·협력",
+          "url": "https://doi.org/10.1073/pnas.2610278123"
+        },
+        {
+          "abstract": "This article examines how shared leadership emerges within intrapreneurial teams and how it conditions innovation capacity in public sector organizations. The empirical setting is ideiaLab, an internal initiative at the Brazilian Development Bank (BNDES) designed to mobilize employee-driven innovation. Drawing on an in-depth case study combining semi-structured interviews with team members and documentary analysis, the study applies grounded theory to trace the development of distinct leadership configurations. The study advances a process framework connecting team motivation, relational bonding, and distributed expertise to distinct patterns of shared leadership, highlighting the enabling role of boundary-spanning practices and executive sponsorship in innovation outcomes fostered by the initiative. By clarifying the mechanisms linking shared leadership dynamics to organizational problem-solving capacity, the article contributes to theoretical debates on public sector innovation, leadership, and innovation governance, while informing the design of intrapreneurial initiatives within rule bound, hierarchical, and bureaucratic settings.",
+          "abstract_source": "OpenAlex",
+          "ai_related": false,
+          "author_affiliations": {
+            "Flavia Cavazotte": [
+              "Pontifical Catholic University of Rio de Janeiro (PUC-RJ)"
+            ],
+            "Tereza Xavier": [
+              "Pontifical Catholic University of Rio de Janeiro (PUC-RJ)"
+            ]
+          },
+          "authors": [
+            "Flavia Cavazotte",
+            "Tereza Xavier"
+          ],
+          "constructs": [
+            "Shared Leadership",
+            "Boundary Spanning"
+          ],
+          "doi": "10.1080/14719037.2026.2771991",
+          "is_editorial": false,
+          "journal": "Public Management Review",
+          "journal_short": "PMR",
+          "method": "질적연구",
+          "method_detail": "심층 인터뷰",
+          "pa_related": true,
+          "publication_date": "2026-12-08",
+          "stable_id": "doi:10.1080/14719037.2026.2771991",
+          "summary_basis": "abstract",
+          "summary_ko": "브라질개발은행(BNDES)의 사내 직원 주도 혁신 이니셔티브 ideiaLab에서 공유 리더십이 어떻게 형성되고 기업가적 팀의 혁신 역량에 어떤 영향을 미치는지 분석했다. 팀원 반구조화 인터뷰와 문서 분석을 결합한 심층 사례연구와 근거이론 분석을 통해 팀 동기, 관계적 결속, 분산된 전문성이 공유 리더십의 구성 방식과 연결되며, 경계 확장 실천과 경영진 후원이 혁신 성과를 뒷받침하는 것으로 나타났다.",
+          "title": "Shared leadership and innovation performance in public sector intrapreneurial projects: evidence from a Brazilian Development Bank",
+          "topic_area": "공공관리·성과",
+          "url": "https://doi.org/10.1080/14719037.2026.2771991"
+        },
+        {
+          "abstract": "Co-production research has focused on service delivery and rarely on regulatory design. In 2007 the IRS redesigned Form 990, the nonprofit sector’s primary mandated disclosure, and sought public comment. We analyze the 271 submissions on four areas of the proposed form: compensation, governance, community benefit, and financial ratios. Few comments came from individuals. Most came from organizations that file the form and from associations and firms that represent or advise them. These organizations treated the four areas differently. They worked to revise the compensation and community benefit measures, disputed the IRS’s authority over governance, and opposed the financial ratios. We infer that two perceptions of legitimacy may explain these different responses: political (acceptance of the agency’s authority to require disclosure) and technical (acceptance of a proposed measure as valid). In our reading, commenters perceived both in the community benefit disclosure, political legitimacy in compensation, technical legitimacy in governance, and neither in the ratios. In each area the IRS changed the form in ways commenters had requested, and it entirely dropped the ratios. We read this exchange as co-production in regulatory design. Nonprofits engaging in rulemaking may find it useful to separate objections to authority from objections to measures.",
+          "abstract_source": "OpenAlex",
+          "ai_related": false,
+          "author_affiliations": {
+            "Juniper Katz": [
+              "University of Massachusetts Amherst"
+            ],
+            "Thad D. Calabrese": [
+              "New York University"
+            ],
+            "Todd L. Ely": [
+              "University of Colorado Denver"
+            ]
+          },
+          "authors": [
+            "Juniper Katz",
+            "Thad D. Calabrese",
+            "Todd L. Ely"
+          ],
+          "constructs": [
+            "Co-production",
+            "Regulatory legitimacy"
+          ],
+          "doi": "10.1080/15309576.2026.2771411",
+          "is_editorial": false,
+          "journal": "Public Performance & Management Review",
+          "journal_short": "PPMR",
+          "method": "질적연구",
+          "method_detail": "공개 의견 분석",
+          "pa_related": true,
+          "publication_date": "2026-12-07",
+          "stable_id": "doi:10.1080/15309576.2026.2771411",
+          "summary_basis": "abstract",
+          "summary_ko": "2007년 IRS Form 990 개편안의 보상, 거버넌스, 커뮤니티 혜택, 재무비율 관련 공개 의견 271건을 분석해 규제 설계에서 이해관계자 참여가 어떻게 나타났는지 검토했다. 의견 제출 조직은 보상과 커뮤니티 혜택 측정치를 수정하도록 요구했고, 거버넌스에 대한 IRS의 권한을 문제 삼았으며, 재무비율을 반대했다. IRS는 요청을 반영해 서식을 바꾸고 재무비율은 전면 삭제했으며, 연구진은 이를 규제 설계의 공동생산으로 해석했다.",
+          "title": "Co-Producing Disclosure Regulation: Stakeholder Engagement in the IRS Form 990 Redesign",
+          "topic_area": "거버넌스·협력",
+          "url": "https://doi.org/10.1080/15309576.2026.2771411"
+        },
+        {
+          "abstract": "Artificial intelligence (AI) systems are increasingly integrated into high-stakes legal decision-making. In these settings, human actors are typically presented with algorithmic advice rather than automated decisions. Crucially, such judgments are fundamentally shaped by affective processes. While prior research has focused on decision outcomes, less is known about how AI influences these affective processes underlying decision-making. The present study examines how AI decision-support systems shape both decisions and affective engagement in legal-administrative scenarios. Participants evaluated legal scenarios under varying AI advice conditions (rejection, mixed, approval, no advice), reporting both their decisions and affective responses. AI advice selectively influenced decision-making: approval-oriented recommendations increased approval tendencies, whereas rejection-oriented advice had no significant effect. Rather than indicating automation bias, this pattern suggests that AI functions less as a directive authority than as a permissive normative cue that legitimizes non-default decisions. A similar pattern emerged for affective responses: approval-oriented advice was associated with increased empathic engagement, responsibility and psychological closeness, whereas rejection-oriented advice had no reliable effect. This indicates that AI does not generally dampen affective engagement but selectively amplifies it when supporting approval. Importantly, the relationship between empathy and decision-making remained stable across conditions. Thus, while AI shifted both affective responses and decisions, it did not alter how affect relates to judgment, but rather shifted decisions along an existing affect–judgment relation. Together, these findings suggest that the influence of AI in high-stakes decision-making extends beyond outcomes: AI selectively shapes when and how affective considerations are engaged in discretionary judgment.",
+          "abstract_source": "OpenAlex",
+          "ai_related": true,
+          "author_affiliations": {
+            "Erik Tuchtfeld": [
+              "Max Planck Institute for Human Development",
+              "Max Planck Institute for Comparative Public Law and International Law"
+            ],
+            "Eva-Madeleine Schmidt": [
+              "Max Planck Institute for Human Development"
+            ],
+            "Mengchen Dong": [
+              "Max Planck Institute for Human Development"
+            ]
+          },
+          "authors": [
+            "Eva-Madeleine Schmidt",
+            "Erik Tuchtfeld",
+            "Mengchen Dong"
+          ],
+          "constructs": [
+            "Automation Bias",
+            "Empathic Engagement"
+          ],
+          "doi": "10.1016/j.chb.2026.109293",
+          "is_editorial": false,
+          "journal": "Computers in Human Behavior",
+          "journal_short": "CHB",
+          "method": "실험",
+          "method_detail": "시나리오 실험",
+          "pa_related": true,
+          "publication_date": "2026-12-01",
+          "stable_id": "doi:10.1016/j.chb.2026.109293",
+          "summary_basis": "abstract",
+          "summary_ko": "법·행정 상황에서 AI 의사결정 지원이 거부·혼합·승인·조언 없음 조건의 판단과 정서적 관여에 미치는 영향을 시나리오 실험으로 조사했다. 승인 권고는 승인 판단과 공감적 관여, 책임감, 심리적 근접성을 높였지만 거부 권고는 유의한 효과가 없었고, 공감과 판단의 관계 자체는 조건별로 달라지지 않았다.",
+          "title": "AI advice in legal decision-making shapes discretionary judgments and empathic engagement",
+          "topic_area": "행정이론·윤리",
+          "url": "https://doi.org/10.1016/j.chb.2026.109293"
+        }
+      ],
+      "status": "prepared"
     }
   },
   "pending": {
@@ -40890,7 +41630,7 @@
         "title": "When Humans Obey AI: Development of the Obedience to Artificial Intelligence Scale and a Dual-Pathway Motivational Framework of Obedience to AI",
         "url": "https://doi.org/10.1016/j.chb.2026.109276"
       },
-      "last_checked_at": "2026-12-08T12:00:34.671387+00:00"
+      "last_checked_at": "2026-12-09T12:00:41.544570+00:00"
     },
     "doi:10.1016/j.chb.2026.109283": {
       "first_seen_at": "2026-12-04T12:00:36.013111+00:00",
@@ -40919,149 +41659,37 @@
         "title": "Congruity or violation: Reactions to recommendations by gendered artificial intelligence",
         "url": "https://doi.org/10.1016/j.chb.2026.109283"
       },
-      "last_checked_at": "2026-12-08T12:00:34.671387+00:00"
+      "last_checked_at": "2026-12-09T12:00:41.544570+00:00"
     },
-    "doi:10.1016/j.chb.2026.109293": {
-      "first_seen_at": "2026-12-05T12:00:31.414041+00:00",
+    "doi:10.1080/14719037.2026.2776081": {
+      "first_seen_at": "2026-12-09T12:00:41.544570+00:00",
       "item": {
         "author_affiliations": {
-          "Erik Tuchtfeld": [
-            "Max Planck Institute for Human Development",
-            "Max Planck Institute for Comparative Public Law and International Law"
+          "Adi Arad": [
+            "Myers-JDC-Brookdale Institute"
           ],
-          "Eva-Madeleine Schmidt": [
-            "Max Planck Society",
-            "Max Planck Institute for Human Development"
+          "Alexander Zablotsky": [
+            "Myers-JDC-Brookdale Institute"
           ],
-          "Mengchen Dong": [
-            "Max Planck Institute for Human Development"
+          "Yaniv Reingewertz": [
+            "University of Haifa",
+            "Myers-JDC-Brookdale Institute"
           ]
         },
         "authors": [
-          "Eva-Madeleine Schmidt",
-          "Erik Tuchtfeld",
-          "Mengchen Dong"
+          "Yaniv Reingewertz",
+          "Alexander Zablotsky",
+          "Adi Arad"
         ],
-        "doi": "10.1016/j.chb.2026.109293",
-        "journal": "Computers in Human Behavior",
-        "journal_short": "CHB",
-        "publication_date": "2026-12-01",
-        "stable_id": "doi:10.1016/j.chb.2026.109293",
-        "title": "AI advice in legal decision-making shapes discretionary judgments and empathic engagement",
-        "url": "https://doi.org/10.1016/j.chb.2026.109293"
+        "doi": "10.1080/14719037.2026.2776081",
+        "journal": "Public Management Review",
+        "journal_short": "PMR",
+        "publication_date": "2026-12-08",
+        "stable_id": "doi:10.1080/14719037.2026.2776081",
+        "title": "Key performance indicators for municipal management: Israel as a case study",
+        "url": "https://doi.org/10.1080/14719037.2026.2776081"
       },
-      "last_checked_at": "2026-12-08T12:00:34.671387+00:00"
-    },
-    "doi:10.1037/apl0001435": {
-      "first_seen_at": "2026-12-08T12:00:34.671387+00:00",
-      "item": {
-        "author_affiliations": {},
-        "authors": [
-          "Peter T. Gallagher",
-          "Semin Park",
-          "Adam A. Roebuck",
-          "John E. Mathieu",
-          "Yuntao Dong"
-        ],
-        "doi": "10.1037/apl0001435",
-        "journal": "Journal of Applied Psychology",
-        "journal_short": "JAP",
-        "publication_date": "2026-12-07",
-        "stable_id": "doi:10.1037/apl0001435",
-        "title": "Blessing in disguise: Membership change and human capital resource utilization.",
-        "url": "https://doi.org/10.1037/apl0001435"
-      },
-      "last_checked_at": "2026-12-08T12:00:34.671387+00:00"
-    },
-    "doi:10.1037/apl0001443": {
-      "first_seen_at": "2026-12-08T12:00:34.671387+00:00",
-      "item": {
-        "author_affiliations": {},
-        "authors": [
-          "Louis Hickman",
-          "Angela L. Duckworth",
-          "Cade Massey",
-          "Lyle Ungar",
-          "Amanda R. Nerenberg"
-        ],
-        "doi": "10.1037/apl0001443",
-        "journal": "Journal of Applied Psychology",
-        "journal_short": "JAP",
-        "publication_date": "2026-12-07",
-        "stable_id": "doi:10.1037/apl0001443",
-        "title": "First impressions: The relative importance of what we say, how we say it, and how we act for perceptions of warmth, competence, and moral character.",
-        "url": "https://doi.org/10.1037/apl0001443"
-      },
-      "last_checked_at": "2026-12-08T12:00:34.671387+00:00"
-    },
-    "doi:10.1037/apl0001444": {
-      "first_seen_at": "2026-12-08T12:00:34.671387+00:00",
-      "item": {
-        "author_affiliations": {},
-        "authors": [
-          "Xin Liu",
-          "Bo Lv",
-          "Yinxu Zhou",
-          "Wansi Chen",
-          "Peter D. Harms"
-        ],
-        "doi": "10.1037/apl0001444",
-        "journal": "Journal of Applied Psychology",
-        "journal_short": "JAP",
-        "publication_date": "2026-12-07",
-        "stable_id": "doi:10.1037/apl0001444",
-        "title": "When self-lovers love others: The impacts of narcissistic leaders’ empathetic behavior on follower attributions, task performance, and leader effectiveness.",
-        "url": "https://doi.org/10.1037/apl0001444"
-      },
-      "last_checked_at": "2026-12-08T12:00:34.671387+00:00"
-    },
-    "doi:10.1037/apl0001456": {
-      "first_seen_at": "2026-12-08T12:00:34.671387+00:00",
-      "item": {
-        "author_affiliations": {},
-        "authors": [
-          "Yuxiang Luan",
-          "Christian Dormann",
-          "Ruijing Wu"
-        ],
-        "doi": "10.1037/apl0001456",
-        "journal": "Journal of Applied Psychology",
-        "journal_short": "JAP",
-        "publication_date": "2026-12-07",
-        "stable_id": "doi:10.1037/apl0001456",
-        "title": "Exploring the asymmetric reciprocal relationship between job attitudes and performance: A 50-year continuous time meta-analysis of panel studies.",
-        "url": "https://doi.org/10.1037/apl0001456"
-      },
-      "last_checked_at": "2026-12-08T12:00:34.671387+00:00"
-    },
-    "doi:10.1080/15309576.2026.2771411": {
-      "first_seen_at": "2026-12-08T12:00:34.671387+00:00",
-      "item": {
-        "author_affiliations": {
-          "Juniper Katz": [
-            "University of Massachusetts Amherst"
-          ],
-          "Thad D. Calabrese": [
-            "New York University"
-          ],
-          "Todd L. Ely": [
-            "University of Colorado Denver"
-          ]
-        },
-        "authors": [
-          "Juniper Katz",
-          "Thad D. Calabrese",
-          "Todd L. Ely"
-        ],
-        "doi": "10.1080/15309576.2026.2771411",
-        "journal": "Public Performance & Management Review",
-        "journal_short": "PPMR",
-        "publication_date": "2026-12-07",
-        "stable_id": "doi:10.1080/15309576.2026.2771411",
-        "title": "Co-Producing Disclosure Regulation: Stakeholder Engagement in the IRS Form 990 Redesign",
-        "url": "https://doi.org/10.1080/15309576.2026.2771411"
-      },
-      "last_checked_at": "2026-12-08T12:00:34.671387+00:00"
+      "last_checked_at": "2026-12-09T12:00:41.544570+00:00"
     },
     "doi:10.1086/745262": {
       "first_seen_at": "2026-12-08T12:00:34.671387+00:00",
@@ -41078,32 +41706,7 @@
         "title": "When Girls Are Taken: Political Consequences of Conflict-Related Sexual Violence in Nigeria",
         "url": "https://doi.org/10.1086/745262"
       },
-      "last_checked_at": "2026-12-08T12:00:34.671387+00:00"
-    },
-    "doi:10.5465/amj.2024.0499": {
-      "first_seen_at": "2026-12-08T12:00:34.671387+00:00",
-      "item": {
-        "author_affiliations": {
-          "Lucas Dufour": [
-            "Toronto Metropolitan University"
-          ],
-          "Meena Andiappan": [
-            "McMaster University"
-          ]
-        },
-        "authors": [
-          "Lucas Dufour",
-          "Meena Andiappan"
-        ],
-        "doi": "10.5465/amj.2024.0499",
-        "journal": "Academy of Management Journal",
-        "journal_short": "AMJ",
-        "publication_date": "2026-12-07",
-        "stable_id": "doi:10.5465/amj.2024.0499",
-        "title": "Anchored in Stigma: The Endurance of Harmful Stigmatized Practices in Longshore Work",
-        "url": "https://doi.org/10.5465/amj.2024.0499"
-      },
-      "last_checked_at": "2026-12-08T12:00:34.671387+00:00"
+      "last_checked_at": "2026-12-09T12:00:41.544570+00:00"
     }
   },
   "skipped": {
