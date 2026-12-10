@@ -41748,6 +41748,660 @@
       ],
       "sent_at": "2026-12-09T12:12:26.148176+00:00",
       "status": "sent"
+    },
+    "2026-12-10-9f9ad9e248562a9d": {
+      "created_at": "2026-12-10T12:01:04.483046+00:00",
+      "idempotency_key": "pa-journal-digest-2026-12-10-9f9ad9e248562a9d",
+      "items": [
+        {
+          "abstract": "AI-powered beauty filters and virtual makeup are changing how people present themselves online, yet their influence on trust has received limited attention. A new experimental study finds an asymmetric pattern in how enhanced profile photos affect behavior. Individuals who used an enhanced photo showed lower trust toward others, sending smaller amounts in a trust game. In contrast, those on the receiving end with an enhanced photo displayed greater trustworthiness by returning larger portions. These effects canceled out when both parties used enhanced photos. Further analysis suggests that enhancing one’s own self-presentation increases perceived risk, which helps explain the reduction in trust. The study also documents gender differences, with female senders showing a larger decrease in trust and male receivers showing a larger increase in trustworthiness. As AI-driven image tools become common in social media and online platforms, this research highlights their behavioral consequences for trust, a key element in digital interactions and online marketplaces. AI-powered beauty filters and virtual makeup are changing online self-presentation, yet their influence on trust has received limited attention. A new experimental study finds that individuals using enhanced profile photos showed lower trust toward others, sending smaller amounts in a trust game, whereas receivers with enhanced photos displayed greater trustworthiness by returning larger portions. These effects canceled out when both parties used enhanced photos. Further analysis suggests that enhancing self-presentation increases perceived risk, which explains the reduction in trust. The study also documents gender differences, with female senders showing a larger decline in trust and male receivers a larger increase in trustworthiness. These findings carry implications for social platforms and online marketplaces where profile images serve as credibility signals. Platform operators may consider transparency measures, such as disclosing AI enhancements, to help users calibrate trust. For policymakers, the results highlight the need to examine how AI-driven identity tools reshape digital interactions where trust is central. For users, the findings offer a reminder that digital self-presentation tools can have unintended consequences, influencing not only how others perceive them but also how they perceive and engage with others.",
+          "abstract_source": "Crossref",
+          "ai_related": true,
+          "author_affiliations": {
+            "Chong (Alex) Wang": [
+              "Department of Information Systems, The College of Business, City University of Hong Kong, Hong Kong"
+            ],
+            "Sijia Ma": [
+              "Department of Information Systems and Operations Management, Tilburg School of Economics and Management, Tilburg University, 5037 AB Tilburg, Netherlands"
+            ],
+            "Tao Lu": [
+              "Department of Information Systems and Management Engineering, College of Business, Southern University of Science and Technology, Shenzhen 518055, China"
+            ],
+            "Xiaoquan (Michael) Zhang": [
+              "Department of Decisions, Operations and Technology, CUHK Business School, The Chinese University of Hong Kong, New Territories, Hong Kong"
+            ]
+          },
+          "authors": [
+            "Sijia Ma",
+            "Tao Lu",
+            "Chong (Alex) Wang",
+            "Xiaoquan (Michael) Zhang"
+          ],
+          "constructs": [
+            "Trust",
+            "Perceived Risk"
+          ],
+          "doi": "10.1287/isre.2023.0431",
+          "is_editorial": false,
+          "journal": "Information Systems Research",
+          "journal_short": "ISR",
+          "method": "실험",
+          "method_detail": "신뢰게임 실험",
+          "pa_related": false,
+          "publication_date": "2026-12-09",
+          "stable_id": "doi:10.1287/isre.2023.0431",
+          "summary_basis": "abstract",
+          "summary_ko": "AI로 보정한 프로필 사진이 신뢰에 미치는 영향을 신뢰게임 실험으로 분석했다. 보정 사진을 사용한 발신자는 더 적은 금액을 보내 신뢰가 낮았고, 수신자는 더 많은 금액을 돌려줘 신뢰성이 높았으며, 양측이 모두 보정 사진을 사용하면 효과가 상쇄됐다.",
+          "title": "Facade of Trust: The Impact of Adopting AI-Enhanced Profile Pictures on Trust",
+          "topic_area": "거버넌스·협력",
+          "url": "https://doi.org/10.1287/isre.2023.0431"
+        },
+        {
+          "abstract": "This research advances understanding of when and why pay transparency (PT) may foster employees’ negative peer-directed behavior, extending beyond well-established injustice-based explanations. Drawing on evidence that threatening workplace stimuli can shift employees’ attention inward and away from others, we theorize that, among employees who perceive themselves as relatively underpaid, higher PT reduces social mindfulness (SM)—attentiveness to coworkers’ needs and interests—which, in turn, promotes negative peer-directed behaviors. A preliminary study found that employees who report higher levels of PT in their organization showed reduced SM when perceiving their pay position as relatively lower (but not higher) than that of peers. Study 1, a two-wave study, further showed that employees reporting higher PT levels who perceive their pay position as lower (but not higher) indicated increased self-focus cognitions, sequentially associated with reduced SM (measured at T1), which was in turn linked to increased counterproductive work behaviors targeting peers (measured at T2). Studies 2 and 3, experiments manipulating PT (high PT vs. secrecy/no-PT in Studies 2a–2b, and high PT vs. low PT in Study 3), revealed the unique role of SM in mediating the effect of PT on deceptive behavior targeting fellow participants whose pay was not visible to the participants. As theorized, the negative effect of PT on SM emerged only among lower-paid participants, not among similarly paid (Studies 2a–2b) or higher-paid (Study 2b) participants. Together, these studies reveal a complementary process through which PT may adversely affect employees’ treatment of their broader peer environment, clarifying its potential negative behavioral consequences.",
+          "abstract_source": "Crossref",
+          "ai_related": false,
+          "author_affiliations": {
+            "Ilanit SimanTov-Nachlieli": [
+              "Coller School of Management, Tel Aviv University"
+            ],
+            "Peter Bamberger": [
+              "Coller School of Management, Tel Aviv University"
+            ]
+          },
+          "authors": [
+            "Ilanit SimanTov-Nachlieli",
+            "Peter Bamberger"
+          ],
+          "constructs": [
+            "Pay Transparency",
+            "Social Mindfulness"
+          ],
+          "doi": "10.1177/01492063261508015",
+          "is_editorial": false,
+          "journal": "Journal of Management",
+          "journal_short": "JOM",
+          "method": "혼합방법론",
+          "method_detail": "종단 연구·실험",
+          "pa_related": false,
+          "publication_date": "2026-12-09",
+          "stable_id": "doi:10.1177/01492063261508015",
+          "summary_basis": "abstract",
+          "summary_ko": "임금 투명성(PT)이 상대적으로 저임금을 받는 직원의 social mindfulness(SM)를 낮춰 동료 대상 부정적 행동을 늘리는 경로를 2시점 연구와 실험으로 검토했다. 상대적 저임금 직원에게서 PT가 자기초점 인식을 높이고 SM을 낮춘 뒤 동료 대상 counterproductive work behaviors와 기만 행동을 증가시켰으며, 동료와 비슷하거나 더 높은 임금을 받는 직원에게서는 이 효과가 나타나지 않았다.",
+          "title": "Explaining the Impact of Pay Transparency on Negative Peer-Directed Behavior: The Role of Social Mindfulness",
+          "topic_area": "조직·인사",
+          "url": "https://doi.org/10.1177/01492063261508015"
+        },
+        {
+          "abstract": "The restoration of damaged stakeholder relationships after a transgression—“moral repair”—has become an important corporate practice. Yet, management and ethics research offers incomplete guidance because, despite organizational investments in moral repair, victims frequently report dissatisfaction. Critical scholars attribute these failures to systemic power but overlook organization-level repair tactics. Integrating these perspectives, we examine how systemic power shapes moral repair. Drawing on a case study of the 2012 Marikana massacre in South Africa, we show that enduring victim dissatisfaction arises from epistemic dominance, a form of hegemonic power rooted in the clash between “corporate” (formal-rational) and “communal” (substantive-rational) worldviews. Epistemic dominance manifests as an excessive corporate focus on a process that unintentionally silences victims’ voices and limits their ability to make sense of the status and meaning of harm and amends, producing epistemic incongruence between corporate actors and victims. This dynamic is modulated by victims’ perceived legitimacy, producing a hierarchy of “victim tiers” with unequal access to moral repair. Theoretically, our work (1) situates moral repair within power structures; (2) refines process theory on moral repair, identifying epistemic congruence as a boundary condition; and (3) further elucidates the emergence of counterhegemonic action, linking it to victims’ (social) legitimacy.",
+          "abstract_source": "Crossref",
+          "ai_related": false,
+          "author_affiliations": {
+            "Hugo van der Merwe": [
+              "Center for the Study of Violence and Reconciliation"
+            ],
+            "Imran Chowdhury": [
+              "Catawba College"
+            ],
+            "Jordi Vives-Gabriel": [
+              "Department of Business, Universitat Autònoma de Barcelona"
+            ],
+            "Wim Van Lent": [
+              "IESEG School of Management, Univ. Lille, CNRS, UMR 9221 – LEM – Lille Economie Management, F-59000 Lille, France"
+            ]
+          },
+          "authors": [
+            "Wim Van Lent",
+            "Jordi Vives-Gabriel",
+            "Imran Chowdhury",
+            "Hugo van der Merwe"
+          ],
+          "constructs": [
+            "Epistemic Dominance",
+            "Moral Repair"
+          ],
+          "doi": "10.1177/01492063261503491",
+          "is_editorial": false,
+          "journal": "Journal of Management",
+          "journal_short": "JOM",
+          "method": "질적연구",
+          "method_detail": "사례연구",
+          "pa_related": false,
+          "publication_date": "2026-12-09",
+          "stable_id": "doi:10.1177/01492063261503491",
+          "summary_basis": "abstract",
+          "summary_ko": "2012년 남아프리카공화국 Marikana 학살 사례연구를 통해, 초월적 권력이 조직 수준의 도덕적 복구 과정에 어떻게 작용하는지 분석했다. 기업의 형식합리적 절차가 피해자의 목소리를 억누르고 피해와 보상의 의미를 해석할 능력을 제한해 인식적 불일치를 만들었으며, 피해자의 지각된 정당성이 도덕적 복구에 대한 접근이 다른 ‘피해자 계층’을 형성했다.",
+          "title": "From Harm to Harmony? Epistemic Dominance and the Uneven Landscape of Moral Repair",
+          "topic_area": "거버넌스·협력",
+          "url": "https://doi.org/10.1177/01492063261503491"
+        },
+        {
+          "abstract": "Organizational-level occupational health interventions (OOHIs) aim to reduce or eliminate work stressors. Existing reviews of OOHIs have three key limitations: They focus primarily on outcome evaluation without considering implementation processes, precluding distinctions between theory failure and implementation failure; they narrowly examine either OOHIs targeting a single work stressor or aggregated interventions targeting different stressors; and they assess whether OOHIs are effective without examining the underlying mechanisms and boundary conditions. To address these issues, we conduct a systematic review of OOHIs targeting the 10 common work stressors (e.g., workload). Guided by resource-based theories and the Content-Context-Process-Outcome framework, our review examines not only whether OOHIs are effective, but also why and when they work. Synthesizing findings from 291 articles spanning 60 years, we confirm that OOHIs are generally effective in improving health and well-being. Regarding why OOHIs work, perceived improvements in directly targeted working conditions function as targeted mediators, whereas improvements in social support, group cohesion, and organizational health climate emerge as preliminary non-targeted mediators. Regarding when OOHIs work, we examine intervention content (proxied by the number of intervention activities), context (pre-intervention job demands and resources), and process (participant-level implementation and implementation fidelity), as well as employee readiness for change (pre-intervention personal resources and family demands) as boundary conditions. Our findings demonstrate that evaluating OOHI effectiveness requires attention to intervention content, context, process, and outcomes. Finally, we redefine OOHIs by highlighting the importance of enhancing job resources, differentiate between well-being and ill-being, and propose future research directions.",
+          "abstract_source": "Crossref",
+          "ai_related": false,
+          "author_affiliations": {
+            "Lixin Jiang": [
+              "University of Auckland"
+            ],
+            "Michael Ford": [
+              "The University of Alabama"
+            ],
+            "Niamh Harrop": [
+              "University of Auckland"
+            ],
+            "Xiaohong (Violet) Xu": [
+              "The University of Texas at San Antonio"
+            ]
+          },
+          "authors": [
+            "Lixin Jiang",
+            "Xiaohong (Violet) Xu",
+            "Michael Ford",
+            "Maree Roche",
+            "Niamh Harrop"
+          ],
+          "constructs": [
+            "Resource-Based Theories",
+            "Organizational Health Climate"
+          ],
+          "doi": "10.1177/01492063261505776",
+          "is_editorial": false,
+          "journal": "Journal of Management",
+          "journal_short": "JOM",
+          "method": "이론/개념",
+          "method_detail": "체계적 문헌고찰",
+          "pa_related": false,
+          "publication_date": "2026-12-09",
+          "stable_id": "doi:10.1177/01492063261505776",
+          "summary_basis": "abstract",
+          "summary_ko": "10개 공통 직무 스트레스 요인을 대상으로 한 조직 수준 직업건강 개입을 60년에 걸친 291편의 문헌으로 체계적으로 검토하고, Content-Context-Process-Outcome 틀과 자원 기반 이론으로 개입의 효과와 작동 조건을 분석했다. 개입은 전반적으로 건강과 웰빙을 개선했으며, 직접 개선한 근무조건이 표적 매개요인으로, 사회적 지지·집단 응집력·조직 건강풍토가 비표적 매개요인으로 나타났고, 개입 내용·맥락·과정과 변화 준비도가 효과의 경계조건으로 작용했다.",
+          "title": "Organizational-Level Occupational Health Interventions: A Systematic Review Using the Content-Context-Process-Outcome Framework",
+          "topic_area": "조직·인사",
+          "url": "https://doi.org/10.1177/01492063261505776"
+        },
+        {
+          "abstract": "This paper addresses the phenomenon in which meaningful work is experienced through ambiguity over what “counts” as meaningfulness. We ask: How is ambiguous meaningfulness constituted through multiple self–other relations? We draw on a relational approach and conceptualize ambiguous meaningfulness through “experienced evaluative plurality,” in which the same work retains grounds for meaningfulness but is interpreted differently across coexisting self–other relations as individuals encounter different or conflicting understandings of why their work matters. Drawing on a study of 48 female farmers working as daughters-in-law on family farms in rural Vietnam, we show how meaningfulness is experienced through relations with field sisters, affinal family members, and village community members and their moral gaze. The interplay among these relations generates three dynamics through which individuals work with conflicting understandings: return, combination, and redefinition. These dynamics give rise to three forms of ambiguous meaningfulness: bounded, composite, and redirected meaningfulness. Our contribution is threefold. First, this study extends relational accounts by showing how ambiguity can arise when coexisting self–other relations provide different, conflicting interpretations of the same work. We introduce “experienced evaluative plurality” to explain these differences, revealing a relational vulnerability: affirmation in one relation does not necessarily overcome partial inclusion or disregard experienced in another. Second, we identify three forms of ambiguous meaningfulness (bounded, composite, and redirected meaningfulness), showing how meaningfulness remains present yet unsettled under experienced evaluative plurality. Third, it broadens the scope of meaningful work research to encompass diverse, contextually grounded forms of work by drawing on a non-Western context and perspective.",
+          "abstract_source": "Crossref",
+          "ai_related": false,
+          "author_affiliations": {
+            "Mai Chi Vu": [
+              "Monash University"
+            ],
+            "Ziyun Fan": [
+              "University of York"
+            ]
+          },
+          "authors": [
+            "Mai Chi Vu",
+            "Ziyun Fan"
+          ],
+          "constructs": [
+            "Meaningful Work",
+            "Experienced Evaluative Plurality"
+          ],
+          "doi": "10.1177/01492063261507999",
+          "is_editorial": false,
+          "journal": "Journal of Management",
+          "journal_short": "JOM",
+          "method": "질적연구",
+          "method_detail": "사례 연구",
+          "pa_related": false,
+          "publication_date": "2026-12-09",
+          "stable_id": "doi:10.1177/01492063261507999",
+          "summary_basis": "abstract",
+          "summary_ko": "베트남 농촌 가족농장에서 며느리로 일하는 여성 농민 48명을 대상으로, 여러 자기·타자 관계 속에서 일이 의미 있다고 여겨지는 방식이 어떻게 모호해지는지 관계적 접근으로 분석했다. 밭 동료, 인척 가족, 마을 공동체의 도덕적 시선이 서로 다른 해석을 제공하면서, 참여자들은 상충하는 이해를 되돌림·결합·재정의의 방식으로 조정했고, 그 결과 경계된·복합적·전환된 의미 있는 일이 나타났다.",
+          "title": "The Ambiguity of Meaningful Work: Exploring Multiple Self–Other Dynamics in a Non-Western Context",
+          "topic_area": "조직·인사",
+          "url": "https://doi.org/10.1177/01492063261507999"
+        },
+        {
+          "abstract": "While some argue that effective leaders are prosocially motivated to help their followers, others contend that successful leaders are driven by self-interest and concern for their personal reputation. Prosocially motivated leaders can act on their motivation by empowering followers, a behavior that leaders associate with follower growth and performance, and that may benefit followers and leaders alike. Yet research shows that recognizing these benefits does not consistently translate into higher levels of empowering leadership. In the present research, we draw on egosystem-ecosystem theory of social motivation to propose that whether leaders act on their prosocial motivation by empowering followers depends on leaders’ reputation-related cognitions. Specifically, we argue that reputation maintenance concerns undermine the positive effect of leader prosocial motivation on empowering leadership by heightening leaders’ reluctance to accept the risks they may associate with empowering followers. Consistent with this tension perspective, evidence from one experiment and two field studies supports our central prediction that reputation maintenance concerns weaken the translation of prosocial motivation into empowering leadership and its downstream effects on follower performance and leader job satisfaction. Together, our findings reveal a motivational tension leaders can face when considering whether to empower followers: the pull to help others versus the desire to protect one’s reputation.",
+          "abstract_source": "Crossref",
+          "ai_related": false,
+          "author_affiliations": {
+            "Eric Kearney": [
+              "University of Potsdam"
+            ],
+            "Martin Buss": [
+              "University of Potsdam"
+            ]
+          },
+          "authors": [
+            "Martin Buss",
+            "Eric Kearney"
+          ],
+          "constructs": [
+            "Empowering Leadership",
+            "Reputation Maintenance Concerns"
+          ],
+          "doi": "10.1177/01492063261508011",
+          "is_editorial": false,
+          "journal": "Journal of Management",
+          "journal_short": "JOM",
+          "method": "실험",
+          "method_detail": "실험 및 현장연구",
+          "pa_related": false,
+          "publication_date": "2026-12-09",
+          "stable_id": "doi:10.1177/01492063261508011",
+          "summary_basis": "abstract",
+          "summary_ko": "리더의 친사회적 동기가 팔로워 권한위임으로 이어지는 과정에서 평판 유지 우려가 어떤 역할을 하는지 실험 1건과 현장 연구 2건으로 검토했다. 평판 유지 우려는 권한위임에 따르는 위험 수용을 꺼리게 해 친사회적 동기가 권한위임과 그에 따른 팔로워 성과 및 리더 직무만족으로 이어지는 효과를 약화시켰다.",
+          "title": "The Double Bind of Empowering Leadership: When Prosocially Motivated Leaders Worry About Their Reputation",
+          "topic_area": "조직·인사",
+          "url": "https://doi.org/10.1177/01492063261508011"
+        },
+        {
+          "abstract": "Employees increasingly use self-reflective job titles to express personalized views of their roles, typically in ways that enhance their legitimacy and influence. Previous research suggests that expressing self-reflective titles leads to positive psychological outcomes at work; however, we propose that expressing self-reflective titles negatively impacts behavioral outcomes, which carry important implications for leadership emergence in work teams. Drawing on self-completion theory, we theorize that publicly expressing self-reflective titles to team members serves as a substitute for performing behaviors that positively contribute to team interactions (i.e., interpersonal teamwork behavior), ultimately decreasing their informal leadership emergence. To explain how to mitigate the negative behavioral effects of self-reflective title expression, we draw on self-categorization theory and theorize that expressing self-reflective titles to more racially similar members increases the enactment of interpersonal teamwork behavior and members’ leadership emergence. We first tested our model using an experiment with adult workers interacting with AI-powered teammates (Study 1) and an experiment in an assessment center context (Study 2). Results from Studies 1 and 2 revealed divergent findings, so we conducted an additional study using data from MBA students (Study 3) to seed a generative agent-based simulation that examined the conditions under which the predicted racial similarity pattern emerged, further refining our theoretical account of the previous findings. Together, our findings offer a context-sensitive perspective on self-reflective titles and highlight how the social environment greatly influences when it is more or less beneficial to express self-reflective job titles.",
+          "abstract_source": "Crossref",
+          "ai_related": false,
+          "author_affiliations": {
+            "Bryan P. Acton": [
+              "Binghamton University"
+            ],
+            "G. James Lemoine": [
+              "University at Buffalo"
+            ],
+            "Patrick Coyle": [
+              "La Salle University"
+            ],
+            "Tyree D. Mitchell": [
+              "Louisiana State University"
+            ]
+          },
+          "authors": [
+            "Tyree D. Mitchell",
+            "Bryan P. Acton",
+            "Patrick Coyle",
+            "G. James Lemoine"
+          ],
+          "constructs": [
+            "Self-Completion Theory",
+            "Self-Categorization Theory"
+          ],
+          "doi": "10.1177/01492063261501921",
+          "is_editorial": false,
+          "journal": "Journal of Management",
+          "journal_short": "JOM",
+          "method": "혼합방법론",
+          "method_detail": "순차 혼합",
+          "pa_related": false,
+          "publication_date": "2026-12-09",
+          "stable_id": "doi:10.1177/01492063261501921",
+          "summary_basis": "abstract",
+          "summary_ko": "자기성찰적 직함을 공개적으로 표현하면 팀 상호작용에 기여하는 대인 팀워크 행동을 덜 수행해 비공식적 리더십 발현이 낮아지는지, 인종적 유사성이 이 효과를 완화하는지를 검토했다. 성인 근로자와 AI 팀원을 활용한 실험, 평가센터 실험, MBA 학생 자료로 구축한 생성 에이전트 기반 시뮬레이션을 실시했으며, 세 연구에서 결과가 엇갈렸고 인종적 유사성에 따른 패턴은 사회적 맥락에 따라 나타났다.",
+          "title": "When Public Identity Expression Prompts Premature Identity Completion: Self-Reflective Job Titles, Race, and Leadership Emergence",
+          "topic_area": "조직·인사",
+          "url": "https://doi.org/10.1177/01492063261501921"
+        },
+        {
+          "abstract": "ABSTRACT Welfare institutions play a critical yet underappreciated role in structuring mass politics under technological disruption. Existing scholarship has examined how technological risks influence public preferences, but far less is known about how welfare institutions condition public attitudes toward disruptive technologies such as artificial intelligence. Drawing on policy feedback theory, we argue that the interaction between welfare institutions and technological disruption can generate a polarized feedback effect: welfare institutions may widen attitudinal divergence between those who experience AI as a threat and those who experience it as an opportunity. Using Eurobarometer data from 2012 to 2024, we find a substitution–complementarity divide in public attitudes toward AI. Exposure to automation AI is associated with more negative attitudes, whereas exposure to augmentation AI leads to more positive attitudes. Crucially, this divide is wider in countries with more generous social expenditure and stricter employment protection legislation (EPL). EPL evidence, however, is less stable than that for social expenditure and sensitive to the inclusion of the 2024 wave. Moreover, the pattern is asymmetric: welfare institutions more consistently bolster favorable attitudes among respondents exposed to augmentation AI than they intensify unfavorable attitudes among those exposed to automation AI. This study advances research on heterogeneous policy feedback by theorizing polarized feedback as a process in which feedback effects diverge in both magnitude and direction across social groups.",
+          "abstract_source": "Crossref",
+          "ai_related": true,
+          "author_affiliations": {
+            "Alex Jingwei He": [
+              "Division of Public Policy The Hong Kong University of Science and Technology Hong Kong SAR China"
+            ],
+            "Jing Ning": [
+              "School of Government, University of International Business and Economics Beijing China"
+            ],
+            "Ziteng Fan": [
+              "Institute for Global Public Policy, Fudan University Shanghai China",
+              "LSE‐Fudan Research Centre for Global Public Policy, Fudan University Shanghai China"
+            ]
+          },
+          "authors": [
+            "Jing Ning",
+            "Alex Jingwei He",
+            "Ziteng Fan"
+          ],
+          "constructs": [
+            "Policy Feedback",
+            "Welfare Institutions"
+          ],
+          "doi": "10.1111/psj.70183",
+          "is_editorial": false,
+          "journal": "Policy Studies Journal",
+          "journal_short": "PSJ",
+          "method": "서베이",
+          "method_detail": "반복 횡단면",
+          "pa_related": false,
+          "publication_date": "2026-12-09",
+          "stable_id": "doi:10.1111/psj.70183",
+          "summary_basis": "abstract",
+          "summary_ko": "복지제도와 기술적 단절의 상호작용이 인공지능에 대한 대중 태도를 어떻게 갈라놓는지 2012~2024년 Eurobarometer 자료로 분석했다. 자동화 AI에 노출된 응답자는 더 부정적인 태도를, 증강 AI에 노출된 응답자는 더 긍정적인 태도를 보였으며, 사회지출이 관대한 국가에서 이 격차가 더 컸고 고용보호법제의 결과는 2024년 조사 포함 여부에 따라 덜 안정적이었다.",
+          "title": "Polarized Feedback Effect Amid Technological Disruption: Welfare Institutions and Public Attitudes Toward Artificial Intelligence",
+          "topic_area": "시민·민주성",
+          "url": "https://doi.org/10.1111/psj.70183"
+        },
+        {
+          "abstract": "ABSTRACT The public provision of drinking water that is clean and safe is a key “place‐based” dimension of public services that shape views of and trust in government. Yet, there has been growing consumption of bottled water in the US, especially among lower‐income and minoritized households. We draw on qualitative interviews with 75 mothers with low incomes who live in two metropolitan areas, most of whom identify as women of color, to examine their perceptions of water safety and their decisions about water consumption. We find that most mothers purchased bottled water or modified their tap water for consumption. The majority of these mothers expressed concerns about the safety of publicly provisioned water and, as such, allocated resources to privately secure safe water as a means to protect their children and families. They drew on their social roles as mothers in explaining their concerns and resulting water consumption practices. Some mothers indicated a generalized mistrust of tap water, while other mothers specified distrust in their local municipality or housing infrastructure, suggesting place‐based policy feedback loops in the provision of public utilities, like tap water.",
+          "abstract_source": "Crossref",
+          "ai_related": false,
+          "author_affiliations": {
+            "Carolyn Barnes": [
+              "Crown Family School of Social Work, Policy, and Practice The University of Chicago Chicago Illinois USA"
+            ],
+            "Grace Landrum‐Hall": [
+              "Sandra Rosenbaum School of Social Work University of Wisconsin‐Madison Madison Wisconsin USA"
+            ],
+            "Jill Hoiting": [
+              "Institute for Research on Poverty University of Wisconsin‐Madison Madison Wisconsin USA"
+            ],
+            "Sarah Halpern‐Meekin": [
+              "School of Human Ecology University of Wisconsin‐Madison Madison Wisconsin USA"
+            ]
+          },
+          "authors": [
+            "Carolyn Barnes",
+            "Sarah Halpern‐Meekin",
+            "Jill Hoiting",
+            "Grace Landrum‐Hall"
+          ],
+          "constructs": [
+            "Policy Feedback",
+            "Institutional Trust"
+          ],
+          "doi": "10.1111/psj.70186",
+          "is_editorial": false,
+          "journal": "Policy Studies Journal",
+          "journal_short": "PSJ",
+          "method": "질적연구",
+          "method_detail": "심층 인터뷰",
+          "pa_related": true,
+          "publication_date": "2026-12-09",
+          "stable_id": "doi:10.1111/psj.70186",
+          "summary_basis": "abstract",
+          "summary_ko": "저소득층 어머니 75명을 대상으로 두 대도시에서 질적 인터뷰를 실시해 공공 식수의 안전성 인식과 물 소비 결정을 살펴봤다. 대부분이 생수 구매나 수돗물 변형으로 안전한 물을 확보했으며, 일부는 수돗물 자체를, 일부는 지방자치단체나 주거 인프라를 불신해 가족을 보호하기 위한 자원을 사적 물 확보에 배분했다.",
+          "title": "“I Don't Trust the Faucet”: Race, Place, and Bottled Water Consumption Among Low‐Income Mothers",
+          "topic_area": "거버넌스·협력",
+          "url": "https://doi.org/10.1111/psj.70186"
+        },
+        {
+          "abstract": "ABSTRACT Public administration research has established the existence of trickle‐down effects of public service motivation (PSM) within organizations, yet little is known about whether PSM can extend beyond organizational boundaries to influence external stakeholders (i.e., trickle‐out effects). To address this gap, this study develops a trickle‐out model of PSM by examining whether street‐level bureaucrats' PSM shapes citizens' prosocial behavior. Drawing on a large‐scale matched survey of 465 street‐level bureaucrats and 6884 citizens in China, we find that street‐level bureaucrats' PSM is positively associated with citizens' prosocial behavior, providing empirical support for the trickle‐out effect of PSM. Furthermore, this effect operates through three theoretical mechanisms, namely learning, reciprocity, and identification, as evidenced by the mediating roles of sense of community responsibility, political trust, and sense of community. These findings provide new insights into the underlying theories of PSM, trickle effects, and bureaucrat–citizen interactions.",
+          "abstract_source": "Crossref",
+          "ai_related": false,
+          "author_affiliations": {
+            "Pucheng Lan": [
+              "School of Public Policy &amp; Management Tsinghua University Beijing China",
+              "China Institute for Rural Studies Tsinghua University Beijing China"
+            ],
+            "Quanfeng Shu": [
+              "School of Public Policy &amp; Management Tsinghua University Beijing China",
+              "China Institute for Rural Studies Tsinghua University Beijing China"
+            ],
+            "Yahua Wang": [
+              "School of Public Policy &amp; Management Tsinghua University Beijing China",
+              "China Institute for Rural Studies Tsinghua University Beijing China"
+            ]
+          },
+          "authors": [
+            "Pucheng Lan",
+            "Yahua Wang",
+            "Quanfeng Shu"
+          ],
+          "constructs": [
+            "Public Service Motivation",
+            "Prosocial Behavior"
+          ],
+          "doi": "10.1111/padm.70100",
+          "is_editorial": false,
+          "journal": "Public Administration",
+          "journal_short": "PA",
+          "method": "서베이",
+          "method_detail": "연계 설문조사",
+          "pa_related": true,
+          "publication_date": "2026-12-09",
+          "stable_id": "doi:10.1111/padm.70100",
+          "summary_basis": "abstract",
+          "summary_ko": "중국의 거리 관료 465명과 시민 6,884명을 연결한 대규모 설문으로 거리 관료의 PSM이 시민의 친사회적 행동에 영향을 미치는지 분석했다. 거리 관료의 PSM은 시민의 친사회적 행동과 정(+)의 관련을 보였으며, 공동체 책임감, 정치적 신뢰, 공동체 의식이 각각 학습, 호혜성, 동일시의 매개 역할을 했다.",
+          "title": "From Solo to Ensemble: How Street‐Level Bureaucrats' PSM Trickles Out to Affect Citizens' Prosocial Behavior",
+          "topic_area": "공공관리·성과",
+          "url": "https://doi.org/10.1111/padm.70100"
+        },
+        {
+          "abstract": "ABSTRACT Scholarship on public administration has long treated widening interdisciplinarity as a possible sign of fragmentation. This article revisits that diagnosis using 89,994 articles from 48 journals published over a century. It decomposes diversity into variety, balance, and disparity, benchmarks semantic dispersion against a pooled‐embedding null model, and tests integration with mutual‐KNN and threshold‐percolation checks. Across the century, more topics become visible, attention is less concentrated, and articles occupy a wider semantic space. At the same time, the topic structure continues to contain a dominant connected backbone and a stable half‐percolation threshold. We describe this combination as structured diversification. The results suggest that topical differentiation and rising modularity do not, by themselves, establish structural disintegration. They also describe a field that absorbs new problems while keeping its links to recurring concerns of state capacity, accountability, service provision, and democratic control.",
+          "abstract_source": "Crossref",
+          "ai_related": false,
+          "author_affiliations": {
+            "Guoxian Bao": [
+              "School of Management Lanzhou University Lanzhou China",
+              "Northwest Normal University Lanzhou China"
+            ],
+            "Yapeng Zhao": [
+              "School of International Relations and Public Affairs Fudan University Shanghai China"
+            ],
+            "Yi Zhang": [
+              "School of Management Lanzhou University Lanzhou China"
+            ],
+            "Zheng Dai": [
+              "School of Humanities and Law Northeastern University Shenyang China"
+            ]
+          },
+          "authors": [
+            "Zheng Dai",
+            "Yi Zhang",
+            "Guoxian Bao",
+            "Yapeng Zhao"
+          ],
+          "constructs": [
+            "Interdisciplinarity",
+            "Modularity"
+          ],
+          "doi": "10.1111/padm.70103",
+          "is_editorial": false,
+          "journal": "Public Administration",
+          "journal_short": "PA",
+          "method": "혼합방법론",
+          "method_detail": "임베딩 네트워크 분석",
+          "pa_related": true,
+          "publication_date": "2026-12-09",
+          "stable_id": "doi:10.1111/padm.70103",
+          "summary_basis": "abstract",
+          "summary_ko": "1926~2025년 48개 학술지의 논문 89,994편을 대상으로 주제 다양성을 variety·balance·disparity로 분해하고, pooled-embedding null model과 mutual-KNN 및 threshold-percolation 검사를 적용했다. 주제 수와 의미적 분산은 증가했지만 지배적인 연결 backbone과 안정적인 half-percolation threshold가 유지되어, 분야가 분화하면서도 국가역량·책무성·서비스 제공·민주적 통제라는 반복 주제와 연결된 구조적 다변화를 보였다.",
+          "title": "Structured Diversification in Public Administration and Public Management: A Century of Topics, 1926–2025",
+          "topic_area": "행정이론·윤리",
+          "url": "https://doi.org/10.1111/padm.70103"
+        },
+        {
+          "abstract": "Can standardized performance measurement fairly compare municipalities serving diverse populations? Drawing on expert input and international literature, we developed a benchmarking framework of 36 key performance indicators across eight domains and applied it to Israel’s local authorities. Performance disparities track socioeconomic status and ethnicity, most sharply in education and tax collection. Principal component analysis further reveals that indicators cluster differently in Jewish and Arab municipalities. These findings challenge New Public Management’s universalism, supporting ‘contextual standardization’: common metrics interpreted in light of institutional context. The study’s reliance on input indicators and publicly available data limits its comprehensiveness.",
+          "abstract_source": "OpenAlex",
+          "ai_related": false,
+          "author_affiliations": {
+            "Adi Arad": [
+              "Myers-JDC-Brookdale Institute"
+            ],
+            "Alexander Zablotsky": [
+              "Myers-JDC-Brookdale Institute"
+            ],
+            "Yaniv Reingewertz": [
+              "University of Haifa",
+              "Myers-JDC-Brookdale Institute"
+            ]
+          },
+          "authors": [
+            "Yaniv Reingewertz",
+            "Alexander Zablotsky",
+            "Adi Arad"
+          ],
+          "constructs": [
+            "Performance Measurement",
+            "Contextual Standardization"
+          ],
+          "doi": "10.1080/14719037.2026.2776081",
+          "is_editorial": false,
+          "journal": "Public Management Review",
+          "journal_short": "PMR",
+          "method": "혼합방법론",
+          "method_detail": "전문가 의견·주성분분석",
+          "pa_related": true,
+          "publication_date": "2026-12-08",
+          "stable_id": "doi:10.1080/14719037.2026.2776081",
+          "summary_basis": "abstract",
+          "summary_ko": "이스라엘 지방정부를 대상으로 전문가 의견과 국제 문헌을 바탕으로 8개 영역, 36개 핵심성과지표의 벤치마킹 체계를 개발하고 적용했다. 성과 격차는 사회경제적 지위와 민족성에 따라 나타났으며 교육과 세금 징수에서 가장 뚜렷했고, 주성분분석에서는 유대인 지방정부와 아랍 지방정부의 지표 군집이 다르게 나타나 맥락을 반영해 공통 지표를 해석하는 ‘맥락적 표준화’를 제시했다.",
+          "title": "Key performance indicators for municipal management: Israel as a case study",
+          "topic_area": "공공관리·성과",
+          "url": "https://doi.org/10.1080/14719037.2026.2776081"
+        },
+        {
+          "abstract": "With the increasing spread of citizen participation, understanding both sides’ willingness to engage has gained importance in research and practice. While citizens’ intentions have been widely examined, much less is known about public servants’ willingness to collaborate with citizens at an operational level. This study addresses the gap from a socio-cognitive perspective, suggesting that public servants’ implicit citizenship theories (ICTs) serve as benchmarks for evaluating citizens as collaborators and thus as potential drivers or inhibitors of citizen participation. Comparative findings from a single-profile conjoint experiment in Germany (n = 379) and Taiwan (n = 365) show that ICTs indeed influence the initiation of collaborative activities of public servants, with ideal ICTs traits playing a greater role than typical ones, and with stronger effects in Germany than in Taiwan. Overall, this study advances the literature by theorizing the socio-cognitive dimension of citizen participation, further develops this approach as a conceptual lens for citizen–state interactions more broadly, and contributes to comparative public administration through high-contrast comparisons between Western and Eastern administrative and cultural traditions.",
+          "abstract_source": "OpenAlex",
+          "ai_related": false,
+          "author_affiliations": {
+            "Anne Dahlweg": [
+              "University of Hamburg"
+            ],
+            "Helen Liu": [
+              "National Taiwan University"
+            ],
+            "Rick Vogel": [
+              "University of Hamburg"
+            ],
+            "Yuwei Guo": [
+              "National Taiwan University"
+            ]
+          },
+          "authors": [
+            "Anne Dahlweg",
+            "Yuwei Guo",
+            "Helen Liu",
+            "Rick Vogel"
+          ],
+          "constructs": [
+            "Implicit Citizenship Theories",
+            "Citizen Participation"
+          ],
+          "doi": "10.1080/15309576.2026.2772067",
+          "is_editorial": false,
+          "journal": "Public Performance & Management Review",
+          "journal_short": "PPMR",
+          "method": "실험",
+          "method_detail": "컨조인트 실험",
+          "pa_related": true,
+          "publication_date": "2026-12-09",
+          "stable_id": "doi:10.1080/15309576.2026.2772067",
+          "summary_basis": "abstract",
+          "summary_ko": "독일(n=379)과 대만(n=365)의 공무원을 대상으로 single-profile conjoint experiment를 실시해, 공무원의 implicit citizenship theories(ICTs)가 시민과의 협력 활동을 시작하려는 의향에 영향을 미치는지 비교했다. ICTs의 ideal traits가 typical traits보다 더 큰 영향을 미쳤고, 그 효과는 대만보다 독일에서 강하게 나타났다.",
+          "title": "Public Servants’ Implicit Citizenship Theories and Willingness to Collaborate with Citizens: A Cross-Country study",
+          "topic_area": "거버넌스·협력",
+          "url": "https://doi.org/10.1080/15309576.2026.2772067"
+        },
+        {
+          "abstract": "Abstract Research Summary Abduction is a mode of reasoning that generates or refines plausible explanations for an observed empirical pattern. It is gaining increasing attention in strategic management research, yet substantial variation remains in how it is interpreted and applied. This variation causes ambiguity, and, with artificial intelligence (AI) playing a growing role in identifying patterns and generating explanations, risks the degeneration of theorizing into overfitting and post hoc storytelling at scale. We suggest conceptual clarifications and propose a framework that guides a disciplined abductive approach. We first sharpen the distinction between the abductive approach, which combines abduction with induction (to detect patterns) and/or deduction (to derive and test the implications of explanations generated through abduction), from the more narrowly defined abduction. Further, we suggest a set of research practices for integrating AI into the abductive approach while managing associated risks. These include separating the detection of patterns from their explanation, using machine learning for robust pattern detection, and leveraging generative AI to help formulate, screen, and test possible explanations. We argue that these practices are particularly valuable in causally dense domains such as strategic management, where many different and often interacting causes may lead to the same outcome and various outcomes may arise from the same cause. Managerial Summary Managers often face unexpected outcomes: a competitor reacts unexpectedly, or a positive market signal precedes a decline in demand. Abduction—a mode of reasoning that generates or refines plausible explanations for an observed pattern—can turn surprises into real learning rather than post hoc storytelling. Our framework helps decision makers find robust patterns in data, generate competing explanations for those patterns, and use fresh evidence to distinguish among plausible explanations. This framework is especially valuable in strategic decision‐making, where outcomes often reflect many interacting causes. We further outline how to leverage AI tools: predictive AI can strengthen pattern detection, while generative AI can broaden the set of explanations and suggest testable implications. Because AI may produce persuasive but incorrect explanations, human judgment remains essential. Used carefully, an abductive approach that integrates AI tools can support sharper diagnoses, better decisions, and evidence‐based strategic adaptation.",
+          "abstract_source": "Crossref",
+          "ai_related": true,
+          "author_affiliations": {
+            "Phanish Puranam": [
+              "INSEAD Singapore Singapore"
+            ],
+            "Vivianna Fang He": [
+              "UCL School of Management University College London London UK"
+            ]
+          },
+          "authors": [
+            "Vivianna Fang He",
+            "Phanish Puranam"
+          ],
+          "constructs": [
+            "Abduction",
+            "Artificial Intelligence"
+          ],
+          "doi": "10.1002/smj.70149",
+          "is_editorial": false,
+          "journal": "Strategic Management Journal",
+          "journal_short": "SMJ",
+          "method": "이론/개념",
+          "method_detail": "개념적 모형",
+          "pa_related": false,
+          "publication_date": "2026-12-10",
+          "stable_id": "doi:10.1002/smj.70149",
+          "summary_basis": "abstract",
+          "summary_ko": "전략경영 연구에서 귀납·연역과 결합한 절제된 귀추적 탐구가 어떻게 AI를 활용해 경험적 패턴을 탐지하고 설명을 생성·검증할 수 있는지 개념적으로 정리했다. 패턴 탐지와 설명을 분리하고, 머신러닝으로 패턴의 견고성을 확인하며, 생성형 AI로 경쟁적 설명과 검증 가능한 함의를 마련해야 과적합과 사후적 서사화를 줄일 수 있다고 제안했다.",
+          "title": "Abduction in strategic management research: A framework for disciplined inquiry in the AI era",
+          "topic_area": "행정이론·윤리",
+          "url": "https://doi.org/10.1002/smj.70149"
+        },
+        {
+          "abstract": "Abstract Research Summary New innovation industries offer considerable potential for addressing grand challenges, but their emergence is often hindered by institutional voids. How can a hypothetical new industry be orchestrated into reality? Our inductive study of the U.S. cultivated meat industry illuminates one pathway by which nonprofit organizations (NPOs) can do so. The NPOs we study first matched grand challenges to a hypothetical new industry solution, reframing them into a more defined commercial problem. Then, to drive this solution into reality, they employed an impartial advocacy strategy to bridge institutional voids and catalyze industry emergence. Having bridged these voids, the NPOs shifted from center to periphery to allow commercial activity to flourish. Our findings illustrate how NPOs can proactively orchestrate new industries into reality to tackle grand challenges. Managerial Summary How can organizations address grand challenges? Our inductive study of the U.S. cultivated meat industry illuminates one pathway by which nonprofit organizations (NPOs) can jump‐start innovation industries to do so. Using rich qualitative data, we unpack impartial advocacy : an orchestration strategy of advocating for an industry as a whole while remaining non‐preferential toward its specific developmental path. The two NPOs we studied reframed grand challenges as a tractable commercial problem by matching them to a new innovation industry solution. They leveraged their perceived impartiality to catalyze the institutional foundations upon which commercial activity could flourish. From there, they receded to a less central position. Although NPOs lack the resources of corporations and governments, our findings illustrate how they can harness impartiality to confront grand challenges.",
+          "abstract_source": "Crossref",
+          "ai_related": false,
+          "author_affiliations": {
+            "Alicia DeSantola": [
+              "University of Washington, Foster School of Business Seattle Washington USA"
+            ],
+            "Cheng Gao": [
+              "University of Michigan, Ross School of Business Ann Arbor Michigan USA"
+            ],
+            "Nina Guilbeault": [
+              "University of California, Berkeley, Haas School of Business Berkeley California USA"
+            ]
+          },
+          "authors": [
+            "Alicia DeSantola",
+            "Cheng Gao",
+            "Nina Guilbeault"
+          ],
+          "constructs": [
+            "Impartial Advocacy",
+            "Institutional Voids"
+          ],
+          "doi": "10.1002/smj.70141",
+          "is_editorial": false,
+          "journal": "Strategic Management Journal",
+          "journal_short": "SMJ",
+          "method": "질적연구",
+          "method_detail": "귀납적 사례연구",
+          "pa_related": false,
+          "publication_date": "2026-12-10",
+          "stable_id": "doi:10.1002/smj.70141",
+          "summary_basis": "abstract",
+          "summary_ko": "미국 배양육 산업이 제도적 공백 속에서 어떻게 출현했는지를 귀납적 질적 자료로 분석했다. 비영리단체는 거대 사회문제를 구체적 상업 문제로 재구성하고, 산업 전체를 옹호하되 특정 발전 경로에는 비편향적인 전략으로 제도적 기반을 마련한 뒤 주변부로 물러나 상업 활동을 촉진했다.",
+          "title": "Confronting grand challenges: Nonprofit actors, impartial advocacy, and the orchestration of a new industry",
+          "topic_area": "거버넌스·협력",
+          "url": "https://doi.org/10.1002/smj.70141"
+        },
+        {
+          "abstract": "Abstract Research Summary This paper examines the association between a firm's visual representation of its sustainability achievements (relative to its industry peers) or excess (sustainability) visualization and its inclusion in the Dow Jones Sustainability World Index (DJSI). Drawing on impression management research and interviews with sustainability raters, we theorize that the negative association between excess visualization and DJSI inclusion may reflect two potential mechanisms: reactance to suspected greenwashing and greater information‐processing demands. We apply machine‐learning image‐identification methods to 430,697 images from 5441 reports published by 2570 firms between 2018 and 2020. In regression analyses, we compare 684 sustainability‐comparable firm‐year observations slightly below and above the DJSI inclusion threshold. We find evidence that images related to nature, biodiversity, and human diversity are associated with a lower likelihood of DJSI inclusion, although efforts to improve a firm's communication credibility reduce this negative association. This paper contributes to impression management research, methods for analyzing visual content, and the influence of visualization on strategic outcomes. Managerial Summary Sustainability rankings can shape corporate reputation and access to sustainability‐oriented capital. We examine whether firms' visual communication influences inclusion in the Dow Jones Sustainability World Index (DJSI). Using machine‐learning methods to analyze 430,697 images from reports issued by 2570 firms, we compare candidates with similar sustainability performance around the index inclusion threshold. Firms that use more imagery related to nature, biodiversity, and human diversity than their industry peers are less likely to be included. Interviews with sustainability raters suggest two possible explanations: such imagery may appear promotional or indicative of greenwashing, and it may make reports more burdensome to evaluate. Importantly, this negative association is weaker when firms support their communication with verifiable commitments and external assurance. Managers should therefore benchmark visual practices against peers, avoid oversized or decorative sustainability imagery, and connect visuals directly to credible, verifiable evidence of performance.",
+          "abstract_source": "Crossref",
+          "ai_related": false,
+          "author_affiliations": {
+            "Alexandre Madelaine": [
+              "Rotterdam School of Management Erasmus University Rotterdam Rotterdam the Netherlands"
+            ],
+            "Hervé Stolowy": [
+              "HEC Paris Jouy‐en‐Josas France"
+            ],
+            "Luc Paugam": [
+              "Forvis Mazars Chair for Purposeful Governance HEC Paris Jouy‐en‐Josas France"
+            ],
+            "Rodolphe Durand": [
+              "Joly Family Chair in Purposeful Leadership HEC Paris Jouy‐en‐Josas France"
+            ]
+          },
+          "authors": [
+            "Rodolphe Durand",
+            "Alexandre Madelaine",
+            "Luc Paugam",
+            "Hervé Stolowy"
+          ],
+          "constructs": [
+            "Impression Management",
+            "Greenwashing"
+          ],
+          "doi": "10.1002/smj.70138",
+          "is_editorial": false,
+          "journal": "Strategic Management Journal",
+          "journal_short": "SMJ",
+          "method": "혼합방법론",
+          "method_detail": "이미지 분석·인터뷰",
+          "pa_related": false,
+          "publication_date": "2026-12-10",
+          "stable_id": "doi:10.1002/smj.70138",
+          "summary_basis": "abstract",
+          "summary_ko": "기업이 산업 동종기업보다 자연·생물다양성·인간 다양성 이미지를 과도하게 사용하면 Dow Jones Sustainability World Index(DJSI) 편입 가능성이 낮아지는지, 2018~2020년 2570개 기업의 보고서 5441건에 포함된 이미지 430,697개와 편입 기준선 주변의 684개 기업-연도 관측치를 분석했다. 기계학습 이미지 식별과 회귀분석 결과, 해당 이미지의 과도한 시각화는 DJSI 편입과 음의 관련을 보였으며, 검증 가능한 약속과 외부 assurance가 있으면 이 관련성이 약해졌다.",
+          "title": "Excess visualization and expert raters' decisions: Evidence from the Dow Jones Sustainability World Index",
+          "topic_area": "거버넌스·협력",
+          "url": "https://doi.org/10.1002/smj.70138"
+        }
+      ],
+      "status": "prepared"
     }
   },
   "pending": {
@@ -41783,7 +42437,7 @@
         "title": "When Humans Obey AI: Development of the Obedience to Artificial Intelligence Scale and a Dual-Pathway Motivational Framework of Obedience to AI",
         "url": "https://doi.org/10.1016/j.chb.2026.109276"
       },
-      "last_checked_at": "2026-12-09T12:00:41.544570+00:00"
+      "last_checked_at": "2026-12-10T12:01:04.483046+00:00"
     },
     "doi:10.1016/j.chb.2026.109283": {
       "first_seen_at": "2026-12-04T12:00:36.013111+00:00",
@@ -41812,37 +42466,7 @@
         "title": "Congruity or violation: Reactions to recommendations by gendered artificial intelligence",
         "url": "https://doi.org/10.1016/j.chb.2026.109283"
       },
-      "last_checked_at": "2026-12-09T12:00:41.544570+00:00"
-    },
-    "doi:10.1080/14719037.2026.2776081": {
-      "first_seen_at": "2026-12-09T12:00:41.544570+00:00",
-      "item": {
-        "author_affiliations": {
-          "Adi Arad": [
-            "Myers-JDC-Brookdale Institute"
-          ],
-          "Alexander Zablotsky": [
-            "Myers-JDC-Brookdale Institute"
-          ],
-          "Yaniv Reingewertz": [
-            "University of Haifa",
-            "Myers-JDC-Brookdale Institute"
-          ]
-        },
-        "authors": [
-          "Yaniv Reingewertz",
-          "Alexander Zablotsky",
-          "Adi Arad"
-        ],
-        "doi": "10.1080/14719037.2026.2776081",
-        "journal": "Public Management Review",
-        "journal_short": "PMR",
-        "publication_date": "2026-12-08",
-        "stable_id": "doi:10.1080/14719037.2026.2776081",
-        "title": "Key performance indicators for municipal management: Israel as a case study",
-        "url": "https://doi.org/10.1080/14719037.2026.2776081"
-      },
-      "last_checked_at": "2026-12-09T12:00:41.544570+00:00"
+      "last_checked_at": "2026-12-10T12:01:04.483046+00:00"
     },
     "doi:10.1086/745262": {
       "first_seen_at": "2026-12-08T12:00:34.671387+00:00",
@@ -41859,7 +42483,32 @@
         "title": "When Girls Are Taken: Political Consequences of Conflict-Related Sexual Violence in Nigeria",
         "url": "https://doi.org/10.1086/745262"
       },
-      "last_checked_at": "2026-12-09T12:00:41.544570+00:00"
+      "last_checked_at": "2026-12-10T12:01:04.483046+00:00"
+    },
+    "doi:10.5465/amr.2026.1420": {
+      "first_seen_at": "2026-12-10T12:01:04.483046+00:00",
+      "item": {
+        "author_affiliations": {
+          "Aseem Kaul": [
+            "University of Minnesota"
+          ],
+          "Jill Perry-Smith": [
+            "Emory University"
+          ]
+        },
+        "authors": [
+          "Jill Perry-Smith",
+          "Aseem Kaul"
+        ],
+        "doi": "10.5465/amr.2026.1420",
+        "journal": "Academy of Management Review",
+        "journal_short": "AMR",
+        "publication_date": "2026-12-09",
+        "stable_id": "doi:10.5465/amr.2026.1420",
+        "title": "Championing the Best New Ideas in Management",
+        "url": "https://doi.org/10.5465/amr.2026.1420"
+      },
+      "last_checked_at": "2026-12-10T12:01:04.483046+00:00"
     }
   },
   "skipped": {
