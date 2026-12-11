@@ -560,6 +560,14 @@
       "sent_at": "2026-12-03T18:50:36.971649+00:00",
       "title": "AI-mediated communication can reduce opinion-based network segregation"
     },
+    "doi:10.1016/j.chb.2026.109276": {
+      "batch_id": "2026-12-11-4a8ae03e6040cfbd",
+      "doi": "10.1016/j.chb.2026.109276",
+      "journal": "Computers in Human Behavior",
+      "publication_date": "2026-12-01",
+      "sent_at": "2026-12-11T12:05:17.972940+00:00",
+      "title": "When Humans Obey AI: Development of the Obedience to Artificial Intelligence Scale and a Dual-Pathway Motivational Framework of Obedience to AI"
+    },
     "doi:10.1016/j.chb.2026.109286": {
       "batch_id": "2026-12-03-6ec032c450327241-resend-recent-20261203T181629Z",
       "doi": "10.1016/j.chb.2026.109286",
@@ -903,6 +911,14 @@
       "publication_date": "2026-11-27",
       "sent_at": "2026-11-28T16:54:49.165224+00:00",
       "title": "The Earth Moves, but So Does the Bias: Systematic Upward Bias of the Wasserstein (Earth-Mover) Distance and Permutation-Based Null Calibration"
+    },
+    "doi:10.1017/pan.2026.10076": {
+      "batch_id": "2026-12-11-4a8ae03e6040cfbd",
+      "doi": "10.1017/pan.2026.10076",
+      "journal": "Political Analysis",
+      "publication_date": "2026-12-11",
+      "sent_at": "2026-12-11T12:05:17.972940+00:00",
+      "title": "Using Issue Attitudes as Group-Level Predictors to Measure Opinion in Districts and Cities with Small Surveys"
     },
     "doi:10.1017/s0003055425101135": {
       "batch_id": "2026-10-28-76e232541b4242da",
@@ -2120,6 +2136,14 @@
       "sent_at": "2026-11-20T15:34:57.899643+00:00",
       "title": "When Attitude and Partisanship Collide: The Role of Cognitive Dissonance and Psychological Reactance on Pro-Attitudinal News Selection"
     },
+    "doi:10.1080/10584609.2026.2763436": {
+      "batch_id": "2026-12-11-4a8ae03e6040cfbd",
+      "doi": "10.1080/10584609.2026.2763436",
+      "journal": "Political Communication",
+      "publication_date": "2026-12-08",
+      "sent_at": "2026-12-11T12:05:17.972940+00:00",
+      "title": "A Taxonomy of Artificial Intelligence (AI) Systems: Classifying Functions, Approaches, Capabilities, and Explainability (FACE)"
+    },
     "doi:10.1080/10967494.2026.2642317": {
       "batch_id": "2026-10-25-eefb0329436ecb37",
       "doi": "10.1080/10967494.2026.2642317",
@@ -2832,6 +2856,14 @@
       "sent_at": "2026-11-06T15:08:10.195885+00:00",
       "title": "The difficulties of reducing administrative burden via the nonprofit sector: how sedimented governance stifles care coordination"
     },
+    "doi:10.1080/14719037.2026.2760461": {
+      "batch_id": "2026-12-11-4a8ae03e6040cfbd",
+      "doi": "10.1080/14719037.2026.2760461",
+      "journal": "Public Management Review",
+      "publication_date": "2026-12-10",
+      "sent_at": "2026-12-11T12:05:17.972940+00:00",
+      "title": "Hiring refugees: public and private employer responses to integration programmes"
+    },
     "doi:10.1080/14719037.2026.2764194": {
       "batch_id": "2026-11-21-8fa46c2152c3d1da",
       "doi": "10.1080/14719037.2026.2764194",
@@ -3111,6 +3143,14 @@
       "publication_date": "2026-12-02",
       "sent_at": "2026-12-03T18:50:36.971649+00:00",
       "title": "Fiscal Stress and Local Government Contracting Decisions: Evidence from New York State"
+    },
+    "doi:10.1080/15309576.2026.2770538": {
+      "batch_id": "2026-12-11-4a8ae03e6040cfbd",
+      "doi": "10.1080/15309576.2026.2770538",
+      "journal": "Public Performance & Management Review",
+      "publication_date": "2026-12-10",
+      "sent_at": "2026-12-11T12:05:17.972940+00:00",
+      "title": "Shadows Behind the Spotlight: How Occupational Stigma Erodes the Public Service Motivation Among Chinese Civil Servants"
     },
     "doi:10.1080/15309576.2026.2771409": {
       "batch_id": "2026-12-03-6ec032c450327241-resend-recent-20261203T181629Z",
@@ -42739,7 +42779,8 @@
           "url": "https://doi.org/10.1016/j.chb.2026.109276"
         }
       ],
-      "status": "prepared"
+      "sent_at": "2026-12-11T12:05:17.972940+00:00",
+      "status": "sent"
     }
   },
   "pending": {
