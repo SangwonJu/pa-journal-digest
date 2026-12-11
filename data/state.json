@@ -42531,43 +42531,218 @@
       ],
       "sent_at": "2026-12-10T12:05:50.751367+00:00",
       "status": "sent"
+    },
+    "2026-12-11-4a8ae03e6040cfbd": {
+      "created_at": "2026-12-11T12:00:39.105383+00:00",
+      "idempotency_key": "pa-journal-digest-2026-12-11-4a8ae03e6040cfbd",
+      "items": [
+        {
+          "abstract": "Abstract In this article, I show that including survey-derived measures of district- and city-level issue attitudes as geographic group-level predictors in an MRP model and using lasso regularization improves the accuracy of opinion estimates. I call this approach Lasso MRP+i. Furthermore, I demonstrate that the target issue’s divisiveness (the absolute gap in support between Democrats and Republicans) and the Brier score of the hierarchical model provide useful guidance for forecasting the performance of this approach. The empirical results of this article suggest that by using Lasso MRP+i in combination with publicly available large-scale opinion surveys, such as the Cooperative Election Study or Nationscape, scholars can estimate opinion in congressional districts with a sample size of 1,000, opinion in state senate districts with a sample size of 2,500 and opinion in state house districts and cities with a sample size of 5,000.",
+          "abstract_source": "Crossref",
+          "ai_related": false,
+          "author_affiliations": {
+            "John Murphy": [
+              "University of California"
+            ]
+          },
+          "authors": [
+            "John Murphy"
+          ],
+          "constructs": [
+            "MRP",
+            "Lasso Regularization"
+          ],
+          "doi": "10.1017/pan.2026.10076",
+          "is_editorial": false,
+          "journal": "Political Analysis",
+          "journal_short": "PolAnalysis",
+          "method": "혼합방법론",
+          "method_detail": "소규모 설문 추정",
+          "pa_related": false,
+          "publication_date": "2026-12-11",
+          "stable_id": "doi:10.1017/pan.2026.10076",
+          "summary_basis": "abstract",
+          "summary_ko": "지역 및 도시 수준의 이슈 태도 측정치와 lasso 정규화를 MRP 모형의 지리적 집단 예측변수로 결합한 Lasso MRP+i가 소규모 표본에서 의견 추정 정확도를 높이는지 검토했다. 표적 이슈의 정당 간 지지 격차와 계층모형의 Brier score가 성능 예측에 유용했으며, 공개 대규모 의견조사와 결합하면 의회 선거구는 1,000명, 주 상원 선거구는 2,500명, 주 하원 선거구와 도시는 5,000명 표본으로 의견을 추정할 수 있다고 나타났다.",
+          "title": "Using Issue Attitudes as Group-Level Predictors to Measure Opinion in Districts and Cities with Small Surveys",
+          "topic_area": "시민·민주성",
+          "url": "https://doi.org/10.1017/pan.2026.10076"
+        },
+        {
+          "abstract": "AI is reshaping the boundaries of human-machine interaction, including the field of political communication, with examples ranging from AI-generated campaign content and political chatbots to algorithmic content moderation and opaque disinformation-detection systems. Yet the field lacks a framework for classifying these systems, their functions, and their societal implications. This paper introduces the FACE taxonomy, a four-dimensional classification encompassing Functionality, Approach and Techniques, Capability, and Explainability, which organizes AI into reactive machines, limited memory, theory-of-mind, and speculative self-aware agents. It also distinguishes Artificial Narrow, General, and Superintelligence, and identifies technical approaches (e.g. machine learning, deep learning, and natural language processing) alongside explainability and transparency considerations central to regulatory debates (e.g. the EU AI Act). By moving beyond existing AI performance-autonomy frameworks, FACE gives political communication, and social scientists, conceptual tools to classify how AI systems mediate political discourse, shape democratic trust, and evade accountability, supporting empirical research on AI’s growing role in elections, disinformation, and civic engagement while offering policymakers a shared vocabulary for evaluating AI’s political and societal risks.",
+          "abstract_source": "OpenAlex",
+          "ai_related": true,
+          "author_affiliations": {
+            "Homero Gil de Zúñiga": [
+              "Pennsylvania State University",
+              "University of Salamanca",
+              "Universidad Diego Portales"
+            ],
+            "Manuel Goyanes": [
+              "Carlos III University (UC3M)"
+            ],
+            "Timilehin Durotoye": [
+              "Pennsylvania State University"
+            ]
+          },
+          "authors": [
+            "Timilehin Durotoye",
+            "Manuel Goyanes",
+            "Homero Gil de Zúñiga"
+          ],
+          "constructs": [
+            "Explainability",
+            "Algorithmic Accountability"
+          ],
+          "doi": "10.1080/10584609.2026.2763436",
+          "is_editorial": false,
+          "journal": "Political Communication",
+          "journal_short": "PolComm",
+          "method": "이론/개념",
+          "method_detail": "개념적 분류체계",
+          "pa_related": false,
+          "publication_date": "2026-12-08",
+          "stable_id": "doi:10.1080/10584609.2026.2763436",
+          "summary_basis": "abstract",
+          "summary_ko": "정치적 담론을 매개하는 AI 시스템의 기능, 기술적 접근, 능력, 설명가능성을 어떻게 분류할지 검토하고, Functionality·Approach and Techniques·Capability·Explainability의 네 차원으로 구성된 FACE 분류체계를 제안했다. 이 체계는 AI의 유형과 설명가능성·투명성을 정리해 선거, 허위정보, 시민참여에서 AI가 민주적 신뢰와 책임성에 미치는 영향을 분석하고 정책 위험을 평가할 공통 개념을 제공했다.",
+          "title": "A Taxonomy of Artificial Intelligence (AI) Systems: Classifying Functions, Approaches, Capabilities, and Explainability (FACE)",
+          "topic_area": "거버넌스·협력",
+          "url": "https://doi.org/10.1080/10584609.2026.2763436"
+        },
+        {
+          "abstract": "Public-sector organizations often rely on formalized, merit-based hiring procedures to ensure fair and competent selection, but these procedures may disadvantage refugees when foreign-acquired qualifications and experiences are difficult to recognize. Using a conjoint experiment with 641 Dutch hiring professionals, we investigate how labour market integration programs influence Dutch public- and private-sector HR professionals’ evaluations of refugee applicants. Refugee applicants face substantial discrimination in stated evaluations in both sectors. Participation in integration programs can mitigate these disadvantages. Importantly, public-sector professionals are more responsive to refugee applicants’ integration-related attributes than private-sector professionals, particularly in evaluations of further training after hiring. Our study bridges research on refugee labour market integration with public administration theory by showing how formalized, merit-based systems may disadvantage refugees when existing competencies are less readily legible. By focusing on integration activities, we expand the concept of merit in public administration and show how they provide recognizable evidence of competence.",
+          "abstract_source": "OpenAlex",
+          "ai_related": false,
+          "author_affiliations": {
+            "Agnieszka Kanas": [
+              "Erasmus University Rotterdam"
+            ],
+            "Menno Fenger": [
+              "Erasmus University Rotterdam"
+            ],
+            "Sheeling Neo": [
+              "American University"
+            ]
+          },
+          "authors": [
+            "Sheeling Neo",
+            "Agnieszka Kanas",
+            "Menno Fenger"
+          ],
+          "constructs": [
+            "Merit",
+            "Discrimination"
+          ],
+          "doi": "10.1080/14719037.2026.2760461",
+          "is_editorial": false,
+          "journal": "Public Management Review",
+          "journal_short": "PMR",
+          "method": "실험",
+          "method_detail": "컨조인트 실험",
+          "pa_related": true,
+          "publication_date": "2026-12-10",
+          "stable_id": "doi:10.1080/14719037.2026.2760461",
+          "summary_basis": "abstract",
+          "summary_ko": "641명의 네덜란드 채용 담당자를 대상으로 한 conjoint experiment에서 노동시장 통합 프로그램이 난민 지원자에 대한 공공·민간 부문 HR 전문가의 평가에 미치는 영향을 분석했다. 두 부문 모두 난민 지원자를 차별적으로 평가했지만, 통합 프로그램 참여는 불이익을 완화했고 공공부문 전문가는 특히 채용 후 추가 훈련과 관련된 통합 속성에 민간부문 전문가보다 더 민감하게 반응했다.",
+          "title": "Hiring refugees: public and private employer responses to integration programmes",
+          "topic_area": "조직·인사",
+          "url": "https://doi.org/10.1080/14719037.2026.2760461"
+        },
+        {
+          "abstract": "Although civil servants have traditionally enjoyed relatively high occupational status in China, they are confronted with occupational stigma as well. However, the impact of such conflicting social evaluations on their work motivation remains underexplored. Drawing upon cognitive dissonance theory, this study examines whether, how, and when occupational stigma affects public service motivation (PSM) among Chinese civil servants. Based on data from a two-wave survey of 332 civil servants, the results indicate that occupational stigma is negatively associated with PSM and that ambivalent occupational identification mediates this association. Furthermore, an internal locus of control moderates this indirect effect; specifically, the indirect effect is weaker among civil servants with a higher level of internal locus of control. These findings shed light on the potential negative impact of external occupational evaluations, such as occupational stigma, on PSM.",
+          "abstract_source": "OpenAlex",
+          "ai_related": false,
+          "author_affiliations": {
+            "Cheng Chen": [
+              "Huazhong University of Science & Technology"
+            ],
+            "Jiayi Zhao": [
+              "Huazhong University of Science & Technology"
+            ],
+            "Peng Lyu": [
+              "Huazhong University of Science & Technology"
+            ],
+            "Peng Wen": [
+              "Central China Normal University"
+            ],
+            "Ting Liu": [
+              "Huazhong University of Science & Technology"
+            ]
+          },
+          "authors": [
+            "Cheng Chen",
+            "Peng Lyu",
+            "Jiayi Zhao",
+            "Peng Wen",
+            "Ting Liu"
+          ],
+          "constructs": [
+            "Public Service Motivation",
+            "Occupational Stigma"
+          ],
+          "doi": "10.1080/15309576.2026.2770538",
+          "is_editorial": false,
+          "journal": "Public Performance & Management Review",
+          "journal_short": "PPMR",
+          "method": "서베이",
+          "method_detail": "2시점 설문",
+          "pa_related": true,
+          "publication_date": "2026-12-10",
+          "stable_id": "doi:10.1080/15309576.2026.2770538",
+          "summary_basis": "abstract",
+          "summary_ko": "중국 공무원 332명을 대상으로 2시점 설문을 실시해 직업 낙인이 public service motivation(PSM)에 미치는 영향과 그 경로 및 조건을 분석했다. 직업 낙인은 PSM을 낮췄고, 양가적 직업 동일시가 이를 매개했으며, 내적 통제소재가 높을수록 이 간접효과는 약해졌다.",
+          "title": "Shadows Behind the Spotlight: How Occupational Stigma Erodes the Public Service Motivation Among Chinese Civil Servants",
+          "topic_area": "조직·인사",
+          "url": "https://doi.org/10.1080/15309576.2026.2770538"
+        },
+        {
+          "abstract": "As artificial intelligence (AI) systems increasingly function as authority-like sources of direction, understanding why individuals obey AI directives is essential for anticipating when such deference may facilitate ethically problematic outcomes. This research conceptualises obedience to AI as the tendency to perceive AI systems as legitimate sources of authority and to defer to their directives, grounded in a dual-pathway motivational framework identifying conformity-submission and dominance-exploitation routes to obedience to AI. Across seven studies ( N = 1,642), we developed and validated the 10-item Obedience to AI Scale. Study 1 generated and content-validated scale items. Study 2 identified a two-factor structure (perceived legitimacy of AI authority and deference to AI authority) via EFA. Study 3 confirmed this two-factor model and provided evidence of strong internal consistency and substantial factor loadings. Study 4 provided evidence of convergent and discriminant validity and supported measurement invariance across sex. Within the nomological network, obedience to AI was associated with lower openness and agreeableness, and elevated Dark Triad traits. Study 5 provided evidence of one-week test–retest reliability. Study 6 provided behavioural criterion validity evidence, with higher obedience to AI predicting greater obedience to an AI chatbot experimenter’s unethical instruction to cheat in a die-roll paradigm, while Study 7 provided deception-free evidence that higher obedience to AI predicted exact obedience to a rule-violating AI chatbot instruction. These findings provide a validated tool for examining obedience to AI and offer an empirical foundation for understanding how obedience to AI may shape ethical behaviour in human-AI interaction.",
+          "abstract_source": "OpenAlex",
+          "ai_related": true,
+          "author_affiliations": {
+            "Andree Hartanto": [
+              "Singapore Management University"
+            ],
+            "Eddie M.W. Tong": [
+              "National University of Singapore"
+            ],
+            "Gabriel R. Lau": [
+              "Nanyang Technological University"
+            ],
+            "Yeun Joon Kim": [
+              "University of Cambridge",
+              "Wellcome/MRC Institute of Metabolic Science"
+            ]
+          },
+          "authors": [
+            "Gabriel R. Lau",
+            "Eddie M.W. Tong",
+            "Yeun Joon Kim",
+            "Andree Hartanto"
+          ],
+          "constructs": [
+            "Obedience to AI",
+            "Dark Triad"
+          ],
+          "doi": "10.1016/j.chb.2026.109276",
+          "is_editorial": false,
+          "journal": "Computers in Human Behavior",
+          "journal_short": "CHB",
+          "method": "혼합방법론",
+          "method_detail": "척도개발 행동실험",
+          "pa_related": false,
+          "publication_date": "2026-12-01",
+          "stable_id": "doi:10.1016/j.chb.2026.109276",
+          "summary_basis": "abstract",
+          "summary_ko": "AI를 권위적 지시원으로 인식하고 지시에 따르는 경향을 개념화하고, 7개 연구(N=1,642)에서 10문항 Obedience to AI Scale을 개발·검증했다. 척도는 AI 권위의 정당성 인식과 권위에 대한 복종의 2요인 구조를 보였으며, 점수가 높을수록 AI 챗봇의 부정행위 및 규칙 위반 지시에 정확히 따르는 행동이 나타났다.",
+          "title": "When Humans Obey AI: Development of the Obedience to Artificial Intelligence Scale and a Dual-Pathway Motivational Framework of Obedience to AI",
+          "topic_area": "거버넌스·협력",
+          "url": "https://doi.org/10.1016/j.chb.2026.109276"
+        }
+      ],
+      "status": "prepared"
     }
   },
   "pending": {
-    "doi:10.1016/j.chb.2026.109276": {
-      "first_seen_at": "2026-12-05T12:00:31.414041+00:00",
-      "item": {
-        "author_affiliations": {
-          "Andree Hartanto": [
-            "Singapore Management University"
-          ],
-          "Eddie M.W. Tong": [
-            "National University of Singapore"
-          ],
-          "Gabriel R. Lau": [
-            "Nanyang Technological University"
-          ],
-          "Yeun Joon Kim": [
-            "University of Cambridge",
-            "Wellcome/MRC Institute of Metabolic Science"
-          ]
-        },
-        "authors": [
-          "Gabriel R. Lau",
-          "Eddie M.W. Tong",
-          "Yeun Joon Kim",
-          "Andree Hartanto"
-        ],
-        "doi": "10.1016/j.chb.2026.109276",
-        "journal": "Computers in Human Behavior",
-        "journal_short": "CHB",
-        "publication_date": "2026-12-01",
-        "stable_id": "doi:10.1016/j.chb.2026.109276",
-        "title": "When Humans Obey AI: Development of the Obedience to Artificial Intelligence Scale and a Dual-Pathway Motivational Framework of Obedience to AI",
-        "url": "https://doi.org/10.1016/j.chb.2026.109276"
-      },
-      "last_checked_at": "2026-12-10T12:01:04.483046+00:00"
-    },
     "doi:10.1016/j.chb.2026.109283": {
       "first_seen_at": "2026-12-04T12:00:36.013111+00:00",
       "item": {
@@ -42595,7 +42770,32 @@
         "title": "Congruity or violation: Reactions to recommendations by gendered artificial intelligence",
         "url": "https://doi.org/10.1016/j.chb.2026.109283"
       },
-      "last_checked_at": "2026-12-10T12:01:04.483046+00:00"
+      "last_checked_at": "2026-12-11T12:00:39.105383+00:00"
+    },
+    "doi:10.1080/14719037.2026.2774336": {
+      "first_seen_at": "2026-12-11T12:00:39.105383+00:00",
+      "item": {
+        "author_affiliations": {
+          "Fangda Ding": [
+            "Department of Politics and Public Administration, The University of Hong Kong, Hong Kong SAR, China"
+          ],
+          "Yifan Chen": [
+            "School of International and Public Affairs, The China Institute for Urban Governance, The Shanghai Research Center for Innovation and Policy Evaluation, Shanghai Jiao Tong University, Shanghai, China"
+          ]
+        },
+        "authors": [
+          "Fangda Ding",
+          "Yifan Chen"
+        ],
+        "doi": "10.1080/14719037.2026.2774336",
+        "journal": "Public Management Review",
+        "journal_short": "PMR",
+        "publication_date": "2026-12-11",
+        "stable_id": "doi:10.1080/14719037.2026.2774336",
+        "title": "How social media exposure affects ethnic minorities’ engagement with different digital public services: a mixed-methods study in Hong Kong",
+        "url": "https://doi.org/10.1080/14719037.2026.2774336"
+      },
+      "last_checked_at": "2026-12-11T12:00:39.105383+00:00"
     },
     "doi:10.1086/745262": {
       "first_seen_at": "2026-12-08T12:00:34.671387+00:00",
@@ -42612,7 +42812,7 @@
         "title": "When Girls Are Taken: Political Consequences of Conflict-Related Sexual Violence in Nigeria",
         "url": "https://doi.org/10.1086/745262"
       },
-      "last_checked_at": "2026-12-10T12:01:04.483046+00:00"
+      "last_checked_at": "2026-12-11T12:00:39.105383+00:00"
     },
     "doi:10.5465/amr.2026.1420": {
       "first_seen_at": "2026-12-10T12:01:04.483046+00:00",
@@ -42637,7 +42837,7 @@
         "title": "Championing the Best New Ideas in Management",
         "url": "https://doi.org/10.5465/amr.2026.1420"
       },
-      "last_checked_at": "2026-12-10T12:01:04.483046+00:00"
+      "last_checked_at": "2026-12-11T12:00:39.105383+00:00"
     }
   },
   "skipped": {
