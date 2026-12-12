@@ -2944,6 +2944,14 @@
       "sent_at": "2026-12-03T18:50:36.971649+00:00",
       "title": "Does accountability matter in collaborative governance and how? Insights from a necessary condition analysis and generalized analytic induction"
     },
+    "doi:10.1080/14719037.2026.2771990": {
+      "batch_id": "2026-12-12-e4c9c50aa96931e0",
+      "doi": "10.1080/14719037.2026.2771990",
+      "journal": "Public Management Review",
+      "publication_date": "2026-12-11",
+      "sent_at": "2026-12-12T12:05:25.354699+00:00",
+      "title": "Pro-social rule-breaking in public healthcare: ‘upcoding’ as a strategy to cope with institutional complexity by professional street-level bureaucrats"
+    },
     "doi:10.1080/14719037.2026.2771991": {
       "batch_id": "2026-12-09-5d3320f9fd890ed9",
       "doi": "10.1080/14719037.2026.2771991",
@@ -2975,6 +2983,14 @@
       "publication_date": "2026-12-04",
       "sent_at": "2026-12-04T16:36:29.864441+00:00",
       "title": "From private blueprint to hybrid governance: translating the holding company model in a municipality"
+    },
+    "doi:10.1080/14719037.2026.2774336": {
+      "batch_id": "2026-12-12-e4c9c50aa96931e0",
+      "doi": "10.1080/14719037.2026.2774336",
+      "journal": "Public Management Review",
+      "publication_date": "2026-12-11",
+      "sent_at": "2026-12-12T12:05:25.354699+00:00",
+      "title": "How social media exposure affects ethnic minorities’ engagement with different digital public services: a mixed-methods study in Hong Kong"
     },
     "doi:10.1080/14719037.2026.2776081": {
       "batch_id": "2026-12-10-9f9ad9e248562a9d",
@@ -4023,6 +4039,14 @@
       "publication_date": "2026-11-12",
       "sent_at": "2026-11-14T21:19:08.147291+00:00",
       "title": "America's most “far‐reaching institution”: The work and legacies of the Freedmen's Bureau"
+    },
+    "doi:10.1111/ajps.70097": {
+      "batch_id": "2026-12-12-e4c9c50aa96931e0",
+      "doi": "10.1111/ajps.70097",
+      "journal": "American Journal of Political Science",
+      "publication_date": "2026-12-11",
+      "sent_at": "2026-12-12T12:05:25.354699+00:00",
+      "title": "Stacking the charges: Prosecutorial discretion in criminal charging decisions"
     },
     "doi:10.1111/gove.70148": {
       "batch_id": "2026-08-07-e44e788bbaf25d83-resend-20260807T091716Z-resend-20260807T092548Z",
@@ -5327,6 +5351,14 @@
       "publication_date": "2026-11-28",
       "sent_at": "2026-11-29T14:08:17.164319+00:00",
       "title": "Postcolonial Discretion: How Colonial Legacies Shape Street‐Level Frontline Work in La Réunion"
+    },
+    "doi:10.1111/puar.70246": {
+      "batch_id": "2026-12-12-e4c9c50aa96931e0",
+      "doi": "10.1111/puar.70246",
+      "journal": "Public Administration Review",
+      "publication_date": "2026-12-11",
+      "sent_at": "2026-12-12T12:05:25.354699+00:00",
+      "title": "The American Idea of Self‐Government v. the Gerrymander: Nested Legislative and Administrative Districts and Representational Integrity"
     },
     "doi:10.1126/science.aem6487": {
       "batch_id": "2026-11-11-3cc6351fe52c7937",
@@ -42931,7 +42963,8 @@
           "url": "https://doi.org/10.1080/14719037.2026.2771990"
         }
       ],
-      "status": "prepared"
+      "sent_at": "2026-12-12T12:05:25.354699+00:00",
+      "status": "sent"
     }
   },
   "pending": {
