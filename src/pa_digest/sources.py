@@ -11,6 +11,7 @@ from datetime import date
 from html.parser import HTMLParser
 from typing import Any, Callable
 from urllib.parse import quote
+from xml.etree import ElementTree
 
 import httpx
 
@@ -22,6 +23,7 @@ CROSSREF_API = "https://api.crossref.org"
 SEMANTIC_SCHOLAR_API = "https://api.semanticscholar.org/graph/v1"
 OPENALEX_API = "https://api.openalex.org"
 EUROPE_PMC_API = "https://www.ebi.ac.uk/europepmc/webservices/rest/search"
+NCBI_EUTILS_API = "https://eutils.ncbi.nlm.nih.gov/entrez/eutils"
 PUBLISHER_READER_API ="https://r.jina.ai/http://"
 
 PUBLISHER_ABSTRACT_META_NAMES = {
@@ -361,8 +363,32 @@ class MetadataClient:
             if abstract:
                 article.abstract = abstract
                 article.abstract_source = "Europe PMC"
-        # Three lookups only (Semantic Scholar, OpenAlex, Europe PMC). Publisher-page scraping was
-        # dropped: it rarely found an abstract and each miss cost up to a minute of timeouts.
+        if not article.abstract:
+            abstract = complete_abstract(self._pubmed_abstract(article.doi))
+            if abstract:
+                article.abstract = abstract
+                article.abstract_source = "PubMed"
+        # Four lookups only (Semantic Scholar, OpenAlex, Europe PMC, PubMed). Publisher-page scraping
+        # was dropped: it rarely found an abstract and each miss cost up to a minute of timeouts.
+
+    def _pubmed_abstract(self, doi: str) -> str | None:
+        """NCBI PubMed, for records Europe PMC has not picked up yet. NCBI_API_KEY raises the rate limit."""
+        params = {"db": "pubmed", "term": f"{doi}[doi]", "retmode": "json", "retmax": "5"}
+        api_key = os.getenv("NCBI_API_KEY")
+        if api_key:
+            params["api_key"] = api_key
+        try:
+            response = self._get(f"{NCBI_EUTILS_API}/esearch.fcgi", params=params)
+            ids = response.json().get("esearchresult", {}).get("idlist") or []
+            if not ids:
+                return None
+            fetch_params = {"db": "pubmed", "id": ",".join(ids), "retmode": "xml"}
+            if api_key:
+                fetch_params["api_key"] = api_key
+            response = self._get(f"{NCBI_EUTILS_API}/efetch.fcgi", params=fetch_params)
+            return pubmed_abstract_from_xml(response.text, doi)
+        except (httpx.HTTPError, KeyError, TypeError, ValueError):
+            return None
 
     def _europe_pmc_abstract(self, doi: str) -> str | None:
         """PubMed and other Europe PMC records carry abstracts for many psychology and policy papers."""
@@ -488,6 +514,31 @@ def publisher_abstract_from_markdown(document: str, title: str) -> str | None:
     candidate = re.sub(r"\[([^]]+)]\([^)]*\)", r"\1", candidate)
     candidate = re.sub(r"(?m)^[-*]\s+", "", candidate)
     return _valid_abstract_candidate(candidate, title)
+
+
+def pubmed_abstract_from_xml(document: str, doi: str) -> str | None:
+    """Return the abstract of the PubMed record whose DOI matches; the [doi] search is fuzzy."""
+    try:
+        root = ElementTree.fromstring(document)
+    except ElementTree.ParseError:
+        return None
+    wanted = normalize_doi(doi)
+    for record in root.iter("PubmedArticle"):
+        dois = {
+            normalize_doi(node.text)
+            for node in record.iter()
+            if node.tag in {"ArticleId", "ELocationID"} and node.get("IdType", node.get("EIdType")) == "doi"
+        }
+        if wanted not in dois:
+            continue
+        parts = []
+        for node in record.iter("AbstractText"):
+            text = " ".join("".join(node.itertext()).split())
+            if text:
+                label = node.get("Label")
+                parts.append(f"{label}: {text}" if label else text)
+        return " ".join(parts) or None
+    return None
 
 
 def abstract_from_inverted_index(inverted: dict[str, list[int]] | None) -> str | None:

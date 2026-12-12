@@ -101,7 +101,7 @@ new articles at all, only the confirmation notice is sent.
 1. Crossref is queried for each journal's articles by ISSN and a publication date within the last
    seven days.
 2. If Crossref lacks an abstract or author affiliations, other sources are checked in order:
-   Semantic Scholar, OpenAlex, and Europe PMC (PubMed records); publisher pages are not scraped. An
+   Semantic Scholar, OpenAlex, Europe PMC, and NCBI PubMed; publisher pages are not scraped. An
    incomplete abstract is treated as missing and the next source is tried: fewer than 50 words, a
    snippet cut off with `...`, a fragment starting mid-sentence, or an image URL scraped in place of
    the abstract. An article without a complete abstract waits on a list and is checked again on each
@@ -132,6 +132,8 @@ Add the following under the repository's **Settings â†’ Secrets and variables â†
 | `RESEND_API_KEY` | Resend API key |
 | `CROSSREF_MAILTO` | Contact email for the Crossref polite pool |
 | `NEWSLETTER_TO` | Email address that receives the newsletter |
+| `OPENALEX_API_KEY` | OpenAlex API key (optional; higher rate limit for abstract lookups) |
+| `NCBI_API_KEY` | NCBI E-utilities API key (optional; PubMed abstract lookups at 10 requests/s) |
 
 Never paste API keys into code, commits, issues, or chats. If a key is exposed, revoke it and issue
 a new one.

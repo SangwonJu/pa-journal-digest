@@ -56,6 +56,8 @@ jobs:
     timeout-minutes: 60
     env:
       CROSSREF_MAILTO: ${{ secrets.CROSSREF_MAILTO }}
+      OPENALEX_API_KEY: ${{ secrets.OPENALEX_API_KEY }}
+      NCBI_API_KEY: ${{ secrets.NCBI_API_KEY }}
       NEWSLETTER_TO: ${{ secrets.NEWSLETTER_TO }}
       NEWSLETTER_FROM: ${{ vars.NEWSLETTER_FROM || 'PA Journal Digest <onboarding@resend.dev>' }}
       OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}

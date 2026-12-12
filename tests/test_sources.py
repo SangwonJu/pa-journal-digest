@@ -309,3 +309,48 @@ def test_discover_skips_a_journal_that_keeps_failing(monkeypatch) -> None:
     monkeypatch.setattr(sources.MetadataClient, "_crossref_journal", boom)
     client = sources.MetadataClient("digest-check@example.com")
     assert client.discover(date(2026, 12, 1), date(2026, 12, 4)) == []
+
+
+def test_enrich_metadata_falls_back_to_pubmed_and_checks_the_doi(monkeypatch) -> None:
+    import httpx
+
+    from pa_digest import sources
+
+    monkeypatch.setenv("NCBI_API_KEY", "test-key")
+    abstract = " ".join(["Caseworkers used an algorithmic risk score in benefit decisions."] * 8)
+    xml = f"""<PubmedArticleSet>
+      <PubmedArticle><MedlineCitation><Article><Abstract>
+        <AbstractText>Wrong paper text.</AbstractText></Abstract></Article></MedlineCitation>
+        <PubmedData><ArticleIdList><ArticleId IdType="doi">10.9999/other</ArticleId></ArticleIdList></PubmedData>
+      </PubmedArticle>
+      <PubmedArticle><MedlineCitation><Article><Abstract>
+        <AbstractText Label="BACKGROUND">{abstract}</AbstractText></Abstract></Article></MedlineCitation>
+        <PubmedData><ArticleIdList><ArticleId IdType="doi">10.1234/PUBMED</ArticleId></ArticleIdList></PubmedData>
+      </PubmedArticle>
+    </PubmedArticleSet>"""
+
+    def handler(request: httpx.Request) -> httpx.Response:
+        if request.url.host == "eutils.ncbi.nlm.nih.gov":
+            assert request.url.params["api_key"] == "test-key"
+            if request.url.path.endswith("esearch.fcgi"):
+                assert request.url.params["term"] == "10.1234/pubmed[doi]"
+                return httpx.Response(200, json={"esearchresult": {"idlist": ["1", "2"]}})
+            assert request.url.params["id"] == "1,2"
+            return httpx.Response(200, text=xml)
+        if request.url.host == "www.ebi.ac.uk":
+            return httpx.Response(200, json={"resultList": {"result": []}})
+        return httpx.Response(404)
+
+    client = sources.MetadataClient("digest-check@example.com")
+    client.client = httpx.Client(transport=httpx.MockTransport(handler))
+    article = Article(
+        doi="10.1234/pubmed",
+        title="A Study",
+        journal="Governance",
+        journal_short="Governance",
+        publication_date=date(2026, 8, 7),
+        url="https://doi.org/10.1234/pubmed",
+    )
+    client.enrich_metadata(article)
+    assert article.abstract_source == "PubMed"
+    assert article.abstract == f"BACKGROUND: {abstract}"
