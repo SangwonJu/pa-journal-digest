@@ -42966,6 +42966,158 @@
       "sent_at": "2026-12-12T12:05:25.354699+00:00",
       "status": "sent"
     },
+    "2026-12-13-7e208b7542a287b7-resend-recent-20261213T121613Z": {
+      "created_at": "2026-12-13T12:16:13.123756+00:00",
+      "idempotency_key": "pa-journal-digest-2026-12-13-7e208b7542a287b7-resend-recent-20261213T121613Z",
+      "items": [
+        {
+          "abstract": null,
+          "abstract_source": null,
+          "ai_related": false,
+          "author_affiliations": {
+            "Aseem Kaul": [
+              "University of Minnesota"
+            ],
+            "Jill Perry-Smith": [
+              "Emory University"
+            ]
+          },
+          "authors": [
+            "Jill Perry-Smith",
+            "Aseem Kaul"
+          ],
+          "constructs": [
+            "새로운 아이디어",
+            "아이디어 챔피언십"
+          ],
+          "doi": "10.5465/amr.2026.1420",
+          "is_editorial": false,
+          "journal": "Academy of Management Review",
+          "journal_short": "AMR",
+          "method": "방법 미상",
+          "method_detail": null,
+          "pa_related": false,
+          "publication_date": "2026-12-09",
+          "stable_id": "doi:10.5465/amr.2026.1420",
+          "summary_basis": "title",
+          "summary_ko": "제목 기준: 경영에서 가장 유망한 새로운 아이디어를 지지하고 확산시키는 챔피언의 역할과 새로운 아이디어의 선택을 다룬 것으로 보인다.",
+          "title": "Championing the Best New Ideas in Management",
+          "topic_area": "조직·인사",
+          "url": "https://doi.org/10.5465/amr.2026.1420"
+        },
+        {
+          "abstract": null,
+          "abstract_source": null,
+          "ai_related": true,
+          "author_affiliations": {
+            "Jay J. Van Bavel": [
+              "New York University",
+              "Norwegian School of Economics"
+            ],
+            "Laura Globig": [
+              "New York University"
+            ],
+            "Rachel Xu": [
+              "Google (United States)"
+            ],
+            "Steve Rathje": [
+              "New York University"
+            ]
+          },
+          "authors": [
+            "Laura Globig",
+            "Rachel Xu",
+            "Steve Rathje",
+            "Jay J. Van Bavel"
+          ],
+          "constructs": [
+            "인식된 정렬 또는 비정렬",
+            "국가 간 차이"
+          ],
+          "doi": "10.1016/j.chb.2026.109270",
+          "is_editorial": false,
+          "journal": "Computers in Human Behavior",
+          "journal_short": "CHB",
+          "method": "방법 미상",
+          "method_detail": null,
+          "pa_related": false,
+          "publication_date": "2026-12-01",
+          "stable_id": "doi:10.1016/j.chb.2026.109270",
+          "summary_basis": "title",
+          "summary_ko": "제목 기준: 생성형 인공지능에 대한 인식된 정렬 또는 비정렬이 국가별로 어떻게 다른지 다룬 주제로 보인다.",
+          "title": "Perceived (Mis)alignment in generative Artificial Intelligence Varies Across Countries",
+          "topic_area": "분야 미상",
+          "url": "https://doi.org/10.1016/j.chb.2026.109270"
+        },
+        {
+          "abstract": null,
+          "abstract_source": null,
+          "ai_related": false,
+          "author_affiliations": {},
+          "authors": [
+            "Pilar Sánchez-Bellosta"
+          ],
+          "constructs": [
+            "분쟁 관련 성폭력",
+            "정치적 결과"
+          ],
+          "doi": "10.1086/745262",
+          "is_editorial": false,
+          "journal": "The Journal of Politics",
+          "journal_short": "JOP",
+          "method": "방법 미상",
+          "method_detail": null,
+          "pa_related": false,
+          "publication_date": "2026-12-07",
+          "stable_id": "doi:10.1086/745262",
+          "summary_basis": "title",
+          "summary_ko": "제목 기준: 나이지리아에서 분쟁 관련 성폭력으로 소녀들이 납치되는 현상과 그 정치적 결과를 다뤘다.",
+          "title": "When Girls Are Taken: Political Consequences of Conflict-Related Sexual Violence in Nigeria",
+          "topic_area": "시민·민주성",
+          "url": "https://doi.org/10.1086/745262"
+        },
+        {
+          "abstract": null,
+          "abstract_source": null,
+          "ai_related": true,
+          "author_affiliations": {
+            "Jialei Zhang": [
+              "East China Normal University"
+            ],
+            "Yan Wang": [
+              "East China Normal University"
+            ],
+            "Ziyang Li": [
+              "East China Normal University"
+            ]
+          },
+          "authors": [
+            "Ziyang Li",
+            "Jialei Zhang",
+            "Yan Wang"
+          ],
+          "constructs": [
+            "성별화된 인공지능",
+            "추천에 대한 반응과 성별 규범의 일치 또는 위반"
+          ],
+          "doi": "10.1016/j.chb.2026.109283",
+          "is_editorial": false,
+          "journal": "Computers in Human Behavior",
+          "journal_short": "CHB",
+          "method": "방법 미상",
+          "method_detail": null,
+          "pa_related": false,
+          "publication_date": "2027-04-01",
+          "stable_id": "doi:10.1016/j.chb.2026.109283",
+          "summary_basis": "title",
+          "summary_ko": "제목 기준: 성별화된 인공지능의 추천에 대한 반응과 성별 규범과의 일치 또는 위반을 다룬다.",
+          "title": "Congruity or violation: Reactions to recommendations by gendered artificial intelligence",
+          "topic_area": "분야 미상",
+          "url": "https://doi.org/10.1016/j.chb.2026.109283"
+        }
+      ],
+      "status": "prepared"
+    },
     "2026-12-13-e3b0c44298fc1c14": {
       "created_at": "2026-12-13T12:00:37.389085+00:00",
       "idempotency_key": "pa-journal-digest-2026-12-13-e3b0c44298fc1c14",
@@ -42974,79 +43126,7 @@
       "status": "sent"
     }
   },
-  "pending": {
-    "doi:10.1016/j.chb.2026.109283": {
-      "first_seen_at": "2026-12-04T12:00:36.013111+00:00",
-      "item": {
-        "author_affiliations": {
-          "Jialei Zhang": [
-            "East China Normal University"
-          ],
-          "Yan Wang": [
-            "East China Normal University"
-          ],
-          "Ziyang Li": [
-            "East China Normal University"
-          ]
-        },
-        "authors": [
-          "Ziyang Li",
-          "Jialei Zhang",
-          "Yan Wang"
-        ],
-        "doi": "10.1016/j.chb.2026.109283",
-        "journal": "Computers in Human Behavior",
-        "journal_short": "CHB",
-        "publication_date": "2027-04-01",
-        "stable_id": "doi:10.1016/j.chb.2026.109283",
-        "title": "Congruity or violation: Reactions to recommendations by gendered artificial intelligence",
-        "url": "https://doi.org/10.1016/j.chb.2026.109283"
-      },
-      "last_checked_at": "2026-12-13T12:00:37.389085+00:00"
-    },
-    "doi:10.1086/745262": {
-      "first_seen_at": "2026-12-08T12:00:34.671387+00:00",
-      "item": {
-        "author_affiliations": {},
-        "authors": [
-          "Pilar Sánchez-Bellosta"
-        ],
-        "doi": "10.1086/745262",
-        "journal": "The Journal of Politics",
-        "journal_short": "JOP",
-        "publication_date": "2026-12-07",
-        "stable_id": "doi:10.1086/745262",
-        "title": "When Girls Are Taken: Political Consequences of Conflict-Related Sexual Violence in Nigeria",
-        "url": "https://doi.org/10.1086/745262"
-      },
-      "last_checked_at": "2026-12-13T12:00:37.389085+00:00"
-    },
-    "doi:10.5465/amr.2026.1420": {
-      "first_seen_at": "2026-12-10T12:01:04.483046+00:00",
-      "item": {
-        "author_affiliations": {
-          "Aseem Kaul": [
-            "University of Minnesota"
-          ],
-          "Jill Perry-Smith": [
-            "Emory University"
-          ]
-        },
-        "authors": [
-          "Jill Perry-Smith",
-          "Aseem Kaul"
-        ],
-        "doi": "10.5465/amr.2026.1420",
-        "journal": "Academy of Management Review",
-        "journal_short": "AMR",
-        "publication_date": "2026-12-09",
-        "stable_id": "doi:10.5465/amr.2026.1420",
-        "title": "Championing the Best New Ideas in Management",
-        "url": "https://doi.org/10.5465/amr.2026.1420"
-      },
-      "last_checked_at": "2026-12-13T12:00:37.389085+00:00"
-    }
-  },
+  "pending": {},
   "skipped": {
     "doi:10.1002/pam.70127": {
       "checked_at": "2026-12-04T12:00:36.013111+00:00",
