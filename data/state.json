@@ -560,6 +560,14 @@
       "sent_at": "2026-12-03T18:50:36.971649+00:00",
       "title": "AI-mediated communication can reduce opinion-based network segregation"
     },
+    "doi:10.1016/j.chb.2026.109270": {
+      "batch_id": "2026-12-13-7e208b7542a287b7-resend-recent-20261213T121613Z",
+      "doi": "10.1016/j.chb.2026.109270",
+      "journal": "Computers in Human Behavior",
+      "publication_date": "2026-12-01",
+      "sent_at": "2026-12-13T12:36:25.899768+00:00",
+      "title": "Perceived (Mis)alignment in generative Artificial Intelligence Varies Across Countries"
+    },
     "doi:10.1016/j.chb.2026.109276": {
       "batch_id": "2026-12-11-4a8ae03e6040cfbd",
       "doi": "10.1016/j.chb.2026.109276",
@@ -567,6 +575,14 @@
       "publication_date": "2026-12-01",
       "sent_at": "2026-12-11T12:05:17.972940+00:00",
       "title": "When Humans Obey AI: Development of the Obedience to Artificial Intelligence Scale and a Dual-Pathway Motivational Framework of Obedience to AI"
+    },
+    "doi:10.1016/j.chb.2026.109283": {
+      "batch_id": "2026-12-13-7e208b7542a287b7-resend-recent-20261213T121613Z",
+      "doi": "10.1016/j.chb.2026.109283",
+      "journal": "Computers in Human Behavior",
+      "publication_date": "2027-04-01",
+      "sent_at": "2026-12-13T12:36:25.899768+00:00",
+      "title": "Congruity or violation: Reactions to recommendations by gendered artificial intelligence"
     },
     "doi:10.1016/j.chb.2026.109286": {
       "batch_id": "2026-12-03-6ec032c450327241-resend-recent-20261203T181629Z",
@@ -3584,6 +3600,14 @@
       "sent_at": "2026-12-03T18:50:36.971649+00:00",
       "title": "Trusting an Authoritarian Government without Women? Gender Representation and Regime Legitimacy in China"
     },
+    "doi:10.1086/745262": {
+      "batch_id": "2026-12-13-7e208b7542a287b7-resend-recent-20261213T121613Z",
+      "doi": "10.1086/745262",
+      "journal": "The Journal of Politics",
+      "publication_date": "2026-12-07",
+      "sent_at": "2026-12-13T12:36:25.899768+00:00",
+      "title": "When Girls Are Taken: Political Consequences of Conflict-Related Sexual Violence in Nigeria"
+    },
     "doi:10.1093/jopart/muag020": {
       "batch_id": "2026-08-07-e44e788bbaf25d83-resend-20260807T091716Z-resend-20260807T092548Z",
       "doi": "10.1093/jopart/muag020",
@@ -6559,6 +6583,14 @@
       "publication_date": "2026-11-20",
       "sent_at": "2026-11-23T18:12:53.018715+00:00",
       "title": "Organizational Goal Hierarchies in the Age of Artificial Intelligence: A Dynamic Behavioral Perspective"
+    },
+    "doi:10.5465/amr.2026.1420": {
+      "batch_id": "2026-12-13-7e208b7542a287b7-resend-recent-20261213T121613Z",
+      "doi": "10.5465/amr.2026.1420",
+      "journal": "Academy of Management Review",
+      "publication_date": "2026-12-09",
+      "sent_at": "2026-12-13T12:36:25.899768+00:00",
+      "title": "Championing the Best New Ideas in Management"
     },
     "doi:10.5465/annals.2022.0199": {
       "batch_id": "2026-12-03-6ec032c450327241-resend-recent-20261203T181629Z",
@@ -43116,7 +43148,8 @@
           "url": "https://doi.org/10.1016/j.chb.2026.109283"
         }
       ],
-      "status": "prepared"
+      "sent_at": "2026-12-13T12:36:25.899768+00:00",
+      "status": "sent"
     },
     "2026-12-13-e3b0c44298fc1c14": {
       "created_at": "2026-12-13T12:00:37.389085+00:00",
