@@ -6,7 +6,7 @@ import json
 import os
 import sys
 from concurrent.futures import ThreadPoolExecutor
-from datetime import UTC, datetime, timedelta
+from datetime import UTC, date, datetime, timedelta
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
@@ -25,8 +25,13 @@ DEFAULT_ARCHIVE = Path("data/PA_Journal_Digest_Archive.xlsx")
 NEW_YORK = ZoneInfo("America/New_York")
 AI_ONLY_JOURNALS = {journal.short_name for journal in JOURNALS if journal.ai_social_only}
 AI_OR_PA_JOURNALS = {journal.short_name for journal in JOURNALS if journal.ai_or_pa_only}
-# A paper waits this long for a complete abstract; then it is sent with a title-based summary.
-ABSTRACT_WAIT = timedelta(days=14)
+# A paper without a complete abstract waits until Sunday (New York time); that day every waiting
+# paper goes out together, with a title-based summary where the abstract is still missing.
+WAITING_SEND_WEEKDAY = 6  # Monday is 0
+
+
+def sends_waiting_on(day: date) -> bool:
+    return day.weekday() == WAITING_SEND_WEEKDAY
 # Papers this old that never got an abstract are not worth a late title-only entry.
 STALE_AFTER = timedelta(days=30)
 
@@ -123,13 +128,7 @@ def prepare(args: argparse.Namespace) -> int:
                 article
                 for article in waiting
                 if article not in stale
-                and (
-                    windowed
-                    or (
-                        (first_seen := state.pending_first_seen(article.stable_id)) is not None
-                        and now - first_seen >= ABSTRACT_WAIT
-                    )
-                )
+                and (windowed or sends_waiting_on(local_today))
             ]
             articles += overdue
             waiting = [article for article in waiting if article not in stale and article not in overdue]

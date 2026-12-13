@@ -2,9 +2,17 @@ from argparse import Namespace
 from datetime import UTC, datetime
 from pathlib import Path
 
+import pytest
+
 from pa_digest import cli
 from pa_digest.models import Article, PreparedBatch
 from pa_digest.state import StateStore
+
+
+@pytest.fixture(autouse=True)
+def weekday_run(monkeypatch):
+    """Runs are weekday runs unless a test says otherwise, so results do not depend on today."""
+    monkeypatch.setattr(cli, "sends_waiting_on", lambda day: False)
 
 
 class EmptyMetadataClient:
@@ -172,14 +180,11 @@ def _waiting_args(state_path, output_path):
     )
 
 
-def test_pending_article_goes_out_title_only_after_waiting(tmp_path, monkeypatch) -> None:
-    from datetime import timedelta
-
+def test_waiting_articles_go_out_together_on_sunday(tmp_path, monkeypatch) -> None:
     state_path = tmp_path / "state.json"
     output_path = tmp_path / "build" / "batch.json"
     store = StateStore(state_path)
-    waited_since = datetime.now(UTC) - cli.ABSTRACT_WAIT - timedelta(hours=1)
-    store.update_pending([article_with_abstract(None)], set(), waited_since.isoformat())
+    store.update_pending([article_with_abstract(None)], set(), datetime.now(UTC).isoformat())
     store.save()
     monkeypatch.setenv("CROSSREF_MAILTO", "researcher@example.edu")
     monkeypatch.setattr(cli, "MetadataClient", StillMissingMetadataClient)
@@ -187,9 +192,27 @@ def test_pending_article_goes_out_title_only_after_waiting(tmp_path, monkeypatch
 
     assert cli.prepare(_waiting_args(state_path, output_path)) == 0
     batch = PreparedBatch.model_validate_json(output_path.read_text(encoding="utf-8"))
+    assert batch.articles == []
+    store = StateStore(state_path)
+    assert len(store.pending_records) == 1
+    store.mark_sent(batch.batch_id, [], datetime.now(UTC).isoformat())  # the weekday email went out
+    store.save()
+
+    monkeypatch.setattr(cli, "sends_waiting_on", lambda day: True)
+    assert cli.prepare(_waiting_args(state_path, output_path)) == 0
+    batch = PreparedBatch.model_validate_json(output_path.read_text(encoding="utf-8"))
     assert [item.stable_id for item in batch.articles] == [article_with_abstract(None).stable_id]
     assert batch.articles[0].abstract is None
     assert StateStore(state_path).pending_records == []
+
+
+def test_sunday_is_the_waiting_send_day() -> None:
+    from datetime import date
+
+    from pa_digest.cli import WAITING_SEND_WEEKDAY
+
+    assert date(2026, 12, 13).weekday() == WAITING_SEND_WEEKDAY  # a Sunday
+    assert date(2026, 12, 14).weekday() != WAITING_SEND_WEEKDAY
 
 
 def test_old_pending_article_without_abstract_is_retired(tmp_path, monkeypatch) -> None:
