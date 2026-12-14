@@ -928,6 +928,14 @@
       "sent_at": "2026-11-28T16:54:49.165224+00:00",
       "title": "The Earth Moves, but So Does the Bias: Systematic Upward Bias of the Wasserstein (Earth-Mover) Distance and Permutation-Based Null Calibration"
     },
+    "doi:10.1017/pan.2026.10074": {
+      "batch_id": "2026-12-14-c7bc29bcb78c7324",
+      "doi": "10.1017/pan.2026.10074",
+      "journal": "Political Analysis",
+      "publication_date": "2026-12-14",
+      "sent_at": "2026-12-14T12:05:03.505102+00:00",
+      "title": "Benchmarking Parallel Trends Violations in Regression Imputation Difference-in-Differences"
+    },
     "doi:10.1017/pan.2026.10076": {
       "batch_id": "2026-12-11-4a8ae03e6040cfbd",
       "doi": "10.1017/pan.2026.10076",
@@ -1191,6 +1199,14 @@
       "publication_date": "2026-10-29",
       "sent_at": "2026-10-29T13:06:15.690690+00:00",
       "title": "Globalization and the Hinterland: International Trade and the Rural–Urban Divide"
+    },
+    "doi:10.1017/s0003055426102123": {
+      "batch_id": "2026-12-14-c7bc29bcb78c7324",
+      "doi": "10.1017/s0003055426102123",
+      "journal": "American Political Science Review",
+      "publication_date": "2026-12-14",
+      "sent_at": "2026-12-14T12:05:03.505102+00:00",
+      "title": "Promoting Democracy Online: Evidence from a 33-Country Experiment"
     },
     "doi:10.1017/s0003055426102135": {
       "batch_id": "2026-11-28-f48b7c13b5c2835e-resend-recent-20261128T164450Z",
@@ -5687,6 +5703,14 @@
       "publication_date": "2026-12-09",
       "sent_at": "2026-12-10T12:05:50.751367+00:00",
       "title": "From Harm to Harmony? Epistemic Dominance and the Uneven Landscape of Moral Repair"
+    },
+    "doi:10.1177/01492063261503493": {
+      "batch_id": "2026-12-14-c7bc29bcb78c7324",
+      "doi": "10.1177/01492063261503493",
+      "journal": "Journal of Management",
+      "publication_date": "2026-12-13",
+      "sent_at": "2026-12-14T12:05:03.505102+00:00",
+      "title": "Coactive Constructive Resistance: Women’s Collective Agency and Empowerment in Marginalized Contexts"
     },
     "doi:10.1177/01492063261503495": {
       "batch_id": "2026-12-03-6ec032c450327241-resend-recent-20261203T181629Z",
@@ -43276,7 +43300,8 @@
           "url": "https://doi.org/10.1017/pan.2026.10074"
         }
       ],
-      "status": "prepared"
+      "sent_at": "2026-12-14T12:05:03.505102+00:00",
+      "status": "sent"
     }
   },
   "pending": {},
