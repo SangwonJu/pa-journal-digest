@@ -43157,6 +43157,126 @@
       "items": [],
       "sent_at": "2026-12-13T12:05:54.236049+00:00",
       "status": "sent"
+    },
+    "2026-12-14-c7bc29bcb78c7324": {
+      "created_at": "2026-12-14T12:00:45.853308+00:00",
+      "idempotency_key": "pa-journal-digest-2026-12-14-c7bc29bcb78c7324",
+      "items": [
+        {
+          "abstract": "Democracy promotion programs are vital for strengthening democracies, but key questions about their impact remain: (1) Can they be effective online? (2) Which pro-democracy arguments work best? (3) Do context or individual traits matter? This study explores these issues through online experiments in 33 countries with 40,000+ participants. Respondents watched one of four videos on civic rights, separation of powers, economic and social outcomes, or a placebo. Results showed increased democratic support, knowledge, and willingness to defend democracy against hypothetical anti-democratic candidates. Arguments based on intrinsic principles (civic rights and separation of powers) were most persuasive, with positive effects lasting up to 10 days. Surprisingly, political and economic contexts and individual differences did not consistently influence outcomes. These findings highlight the universal benefits of online educational democracy promotion programs across diverse populations.",
+          "abstract_source": "Crossref",
+          "ai_related": false,
+          "author_affiliations": {
+            "ANJA NEUNDORF": [
+              "University of Glasgow"
+            ],
+            "AYKUT ÖZTÜRK": [
+              "University of Glasgow"
+            ],
+            "ERICKA RASCÓN RAMÍREZ": [
+              "Center for Research and Teaching in Economics (CIDE), Mexico, and Middlesex University London"
+            ],
+            "STEVEN E. FINKEL": [
+              "University of Pittsburgh"
+            ]
+          },
+          "authors": [
+            "ANJA NEUNDORF",
+            "AYKUT ÖZTÜRK",
+            "STEVEN E. FINKEL",
+            "ERICKA RASCÓN RAMÍREZ"
+          ],
+          "constructs": [
+            "Democratic Support",
+            "Democracy Promotion"
+          ],
+          "doi": "10.1017/s0003055426102123",
+          "is_editorial": false,
+          "journal": "American Political Science Review",
+          "journal_short": "APSR",
+          "method": "실험",
+          "method_detail": "설문 실험",
+          "pa_related": false,
+          "publication_date": "2026-12-14",
+          "stable_id": "doi:10.1017/s0003055426102123",
+          "summary_basis": "abstract",
+          "summary_ko": "33개국 4만 명 이상을 대상으로 시민권, 권력분립, 경제·사회적 성과를 다룬 동영상과 위약 동영상을 비교한 온라인 실험을 실시했다. 민주주의 지지, 관련 지식, 반민주적 후보에 맞서 민주주의를 수호하려는 의향이 증가했으며, 시민권과 권력분립에 근거한 주장이 가장 설득력 있고 효과가 최대 10일 지속됐지만 정치·경제적 맥락과 개인 특성의 영향은 일관되지 않았다.",
+          "title": "Promoting Democracy Online: Evidence from a 33-Country Experiment",
+          "topic_area": "시민·민주성",
+          "url": "https://doi.org/10.1017/s0003055426102123"
+        },
+        {
+          "abstract": "How can women-led collective enterprises confront entrenched relations of domination and generate durable empowerment in resource-scarce, hierarchical contexts? Drawing on the socialist strand of Critical Feminist Theory (SCFT) and more than a decade of qualitative study of WCoop, a women-owned and governed cooperative in rural India, we theorize coactive constructive resistance as a collaborative mode of transformative organizing through which marginalized women and allied actors progressively reconfigure power relations. This process unfolds through three mutually reinforcing practices. Coactive participation builds relational trust and shared problem definitions grounded in women’s lived experience. Constructive work creates women-governed counter-institutions, commons, shared infrastructure, and rules that anchor collective autonomy. Discursive resistance contests gendered norms and legitimates new forms of authority and social worth. Together, these practices shift power away from power-over and toward women’s power-within, power-to, and power-with, producing durable empowerment. The study advances entrepreneurship scholarship by showing when intermediary involvement amplifies rather than displaces local agency and by identifying the conditions under which entrepreneurial resistance becomes collective, constructive, and enduring. It advances empowerment scholarship by explaining how gains in voice, solidarity, and recognition become embedded in shared assets, governance arrangements, and collectively enforced rules. We therefore show how collective entrepreneurship, under conditions of coactive constructive resistance, can serve as a vehicle for transformative organizing, institutional transformation, and the pursuit of non-domination, rather than being understood merely as market participation or individual advancement.",
+          "abstract_source": "Crossref",
+          "ai_related": false,
+          "author_affiliations": {
+            "Babita Bhatt": [
+              "Queen’s University Belfast"
+            ],
+            "Israr Qureshi": [
+              "Queen’s University Belfast"
+            ]
+          },
+          "authors": [
+            "Babita Bhatt",
+            "Israr Qureshi"
+          ],
+          "constructs": [
+            "Critical Feminist Theory",
+            "Collective Agency"
+          ],
+          "doi": "10.1177/01492063261503493",
+          "is_editorial": false,
+          "journal": "Journal of Management",
+          "journal_short": "JOM",
+          "method": "질적연구",
+          "method_detail": "장기 사례연구",
+          "pa_related": false,
+          "publication_date": "2026-12-13",
+          "stable_id": "doi:10.1177/01492063261503493",
+          "summary_basis": "abstract",
+          "summary_ko": "인도 농촌의 여성 소유·운영 협동조합 WCoop을 10년 넘게 질적으로 연구해, 여성 주도 집단기업이 자원 부족과 위계적 맥락에서 지배관계를 재구성하고 지속적 역량강화를 만드는 과정을 분석했다. 공동 참여, 여성 통치의 대항제도 구축, 젠더 규범에 대한 담론적 저항이 결합한 ‘공동행동적 건설적 저항’이 지역 행위성을 대체하지 않으면서 권력을 재구성하고, 목소리·연대·인정을 공유 자산과 거버넌스 및 공동 규칙에 정착시키는 것으로 나타났다.",
+          "title": "Coactive Constructive Resistance: Women’s Collective Agency and Empowerment in Marginalized Contexts",
+          "topic_area": "거버넌스·협력",
+          "url": "https://doi.org/10.1177/01492063261503493"
+        },
+        {
+          "abstract": "Abstract Difference-in-differences (DiD) studies increasingly use regression imputation methods as an alternative to the conventional two-way fixed effects (TWFE) estimator, fitting a TWFE regression on the controls to impute treated counterfactuals. A common method for obtaining pre-trend placebo estimates uses the same model to impute outcomes for control units—the default in the popular fect R package. We decompose this “in-sample imputation” estimator into its component 2 × $\\times $ times 2 DiDs to show two biases: an attenuation bias driven by redundant DiDs that are zero by construction and a contamination bias resulting from the use of “early adopters” as controls under staggered adoption. These distort both the magnitude and the apparent shape of the pre-treatment trends. We show that both biases are addressed by a simple correction computed from the in-sample imputations. To illustrate, we re-analyze a study of the political effects of the 2008 “shale shock” on Republican vote share in U.S. coal counties (Gazmararian [2025, The Journal of Politics 87, 601–615]). While the original analysis used in-sample imputation and concluded pre-trends were small, corrected placebo estimates of pre-trends are comparable in magnitude to the estimated treatment effects. The observed post-2008 Republican gains in coal counties are likely artifacts of longer-running regional trends.",
+          "abstract_source": "Crossref",
+          "ai_related": false,
+          "author_affiliations": {
+            "Anton Strezhnev": [
+              "University of Wisconsin-Madison"
+            ],
+            "Zikai Li": [
+              "University of Chicago Division of the Social Sciences"
+            ]
+          },
+          "authors": [
+            "Zikai Li",
+            "Anton Strezhnev"
+          ],
+          "constructs": [
+            "Difference-in-Differences",
+            "Parallel Trends"
+          ],
+          "doi": "10.1017/pan.2026.10074",
+          "is_editorial": false,
+          "journal": "Political Analysis",
+          "journal_short": "PolAnalysis",
+          "method": "준실험",
+          "method_detail": "이중차분",
+          "pa_related": false,
+          "publication_date": "2026-12-14",
+          "stable_id": "doi:10.1017/pan.2026.10074",
+          "summary_basis": "abstract",
+          "summary_ko": "회귀 귀속형 DiD에서 통제집단을 이용해 사전추세 위약효과를 추정하는 ‘in-sample imputation’의 편향을 2×2 DiD로 분해하고 보정식을 제시했다. 보정된 추정치를 적용한 2008년 미국 석탄 지역 분석에서는 사전추세가 처치효과와 비슷한 규모로 나타나, 이후 공화당 지지율 상승이 장기 지역 추세의 산물일 가능성이 제기됐다.",
+          "title": "Benchmarking Parallel Trends Violations in Regression Imputation Difference-in-Differences",
+          "topic_area": "정책과정",
+          "url": "https://doi.org/10.1017/pan.2026.10074"
+        }
+      ],
+      "status": "prepared"
     }
   },
   "pending": {},
