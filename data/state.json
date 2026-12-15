@@ -43302,9 +43302,330 @@
       ],
       "sent_at": "2026-12-14T12:05:03.505102+00:00",
       "status": "sent"
+    },
+    "2026-12-15-251b80b638486dbd": {
+      "created_at": "2026-12-15T12:00:40.011201+00:00",
+      "idempotency_key": "pa-journal-digest-2026-12-15-251b80b638486dbd",
+      "items": [
+        {
+          "abstract": "Organizations often use diversity ideologies to attract racial minority employees. Prior work finds that multiculturalism (celebrating racial differences) often benefits racial minorities more than colorblindness (downplaying racial differences) by reducing social identity threat. However, recent work finds that less identified racial minorities, for whom race is less central to their sense of self, show aversion to multiculturalism. Yet explanations for why remain unclear. Across six preregistered studies ( N = 4,940) with Asian, Black, and Hispanic/Latine Americans, we test categorization threat (i.e., the concern that one is viewed in terms of racial category membership rather than as a unique individual) as a more precise mechanism underlying this aversion, alongside established social identity processes. We found support for a dual-threat model in which multicultural (vs. colorblind) ideology induced more categorization threat for less (vs. more) identified racial minorities, while reducing social identity threat for more (vs. less) identified racial minorities. Both identity threats negatively predicted organizational interest. These dual threats informed a novel value-in-individual-difference multicultural ideology intervention that reduced both categorization and social identity threats across levels of racial identification, in turn predicting increased organizational interest.",
+          "abstract_source": "OpenAlex",
+          "ai_related": false,
+          "author_affiliations": {},
+          "authors": [
+            "Charles Chu",
+            "Hannah Birnbaum",
+            "Naomi M. Fa-Kaji"
+          ],
+          "constructs": [
+            "Categorization Threat",
+            "Social Identity Threat"
+          ],
+          "doi": "10.1037/apl0001460",
+          "is_editorial": false,
+          "journal": "Journal of Applied Psychology",
+          "journal_short": "JAP",
+          "method": "실험",
+          "method_detail": "사전등록 실험",
+          "pa_related": false,
+          "publication_date": "2026-12-14",
+          "stable_id": "doi:10.1037/apl0001460",
+          "summary_basis": "abstract",
+          "summary_ko": "6개의 사전등록 연구(N=4,940)에서 Asian, Black, Hispanic/Latine 미국인을 대상으로 multiculturalism과 colorblindness가 인종 정체성 위협과 조직 관심에 미치는 이질적 효과를 검증했다. Multiculturalism은 인종 동일시가 낮은 소수자에게 categorization threat를 높이고 인종 동일시가 높은 소수자에게 social identity threat를 낮췄으며, 두 위협은 모두 조직 관심을 낮췄다.",
+          "title": "Affirmation or categorization? Heterogeneous effects of multiculturalism on racial minorities’ experiences of identity threat and organizational interest.",
+          "topic_area": "조직·인사",
+          "url": "https://doi.org/10.1037/apl0001460"
+        },
+        {
+          "abstract": "This research challenges the prevailing view that employees respond to customer mistreatment exclusively with destructive rumination. Drawing on cognitive theories of rumination and the action-state orientation framework of self-regulation, we propose that customer mistreatment elicits both destructive and constructive forms of rumination: state-oriented rumination and action-oriented rumination , leading to maladaptive and adaptive performance outcomes, respectively. We further identify employees’ temporal focus (past and future focus) as critical boundary conditions. Using experience-sampling surveys across two independent studies, we found that (a) daily customer mistreatment induced both nighttime state-oriented and action-oriented rumination; (b) unexpectedly, it did not influence next-day job performance via state-oriented rumination; (c) as expected, it positively influenced next-day job performance via action-oriented rumination; and (d) future focus strengthened this positive indirect effect of customer mistreatment on job performance via action-oriented rumination, whereas past focus showed no significant moderating effect on the state-oriented rumination pathway. These findings offer new insights into how employees cognitively adapt to interpersonal adversity and suggest that action-oriented rumination can serve a functional, performance-enhancing role.",
+          "abstract_source": "OpenAlex",
+          "ai_related": false,
+          "author_affiliations": {},
+          "authors": [
+            "Chang-Jun Li",
+            "Erica Xu",
+            "Xu Huang",
+            "Liangcheng Ma",
+            "Ye Zhou"
+          ],
+          "constructs": [
+            "Rumination",
+            "Action-State Orientation"
+          ],
+          "doi": "10.1037/apl0001431",
+          "is_editorial": false,
+          "journal": "Journal of Applied Psychology",
+          "journal_short": "JAP",
+          "method": "서베이",
+          "method_detail": "경험표집 설문",
+          "pa_related": false,
+          "publication_date": "2026-12-14",
+          "stable_id": "doi:10.1037/apl0001431",
+          "summary_basis": "abstract",
+          "summary_ko": "고객의 부당한 대우가 직원의 파괴적 반추와 건설적 반추를 거쳐 다음 날 직무수행에 미치는 경로와 시간 초점의 조절효과를 두 개의 독립적인 경험표집 설문으로 검토했다. 일일 고객 부당대우는 야간의 상태지향 반추와 행동지향 반추를 모두 유발했으며, 행동지향 반추를 통한 다음 날 직무수행 향상 효과가 나타났고 미래 초점이 이 간접효과를 강화했지만 상태지향 반추 경로와 과거 초점의 조절효과는 유의하지 않았다.",
+          "title": "Beyond destructive rumination: Unpacking the role of constructive rumination in shaping employee performance following customer mistreatment.",
+          "topic_area": "조직·인사",
+          "url": "https://doi.org/10.1037/apl0001431"
+        },
+        {
+          "abstract": "Organizations use relationship-oriented human resource practices such as collective rituals to cultivate cohesion. Such practices are often associated with shared positive affect, collective engagement, and lower turnover rates. Yet little is known about how these practices may impact retention outcomes under dynamic staffing conditions. Drawing on cohesion, turnover, and socialization literatures, we develop the concept of brittle cohesion to explain why relationship-oriented practices and the cohesion-related states they foster can buffer hiring disruptions but amplify vulnerability under exit disruptions. Using 14 months of administrative and survey data from 1,620 retail stores, we find that collective ritual engagement is positively associated with shared positive affect and collective engagement, which are negatively associated with unit-level voluntary turnover. During hiring surges, higher ritual engagement and stronger cohesion-related states are associated with weaker increases in voluntary turnover among both newcomers and incumbents. However, voluntary turnover surges are associated with declines in cohesion-related states, which are associated with subsequent turnover, particularly in highly ritual-engaged units. Together, these findings illustrate brittle cohesion : Relationship-oriented human resource practices and the cohesion they foster can strengthen retention during hiring disruptions, while their retention benefits become fragile during exit disruptions, revealing an important vulnerability associated with cohesion-based retention practices.",
+          "abstract_source": "OpenAlex",
+          "ai_related": false,
+          "author_affiliations": {
+            "Alan Benson": [
+              "University of Minnesota"
+            ],
+            "John Kammeyer-Mueller": [
+              "University of Minnesota"
+            ],
+            "Sima Sajjadiani": [
+              "University of Minnesota"
+            ]
+          },
+          "authors": [
+            "Sima Sajjadiani",
+            "John Kammeyer-Mueller",
+            "Alan Benson",
+            "Cheyenne Atwood"
+          ],
+          "constructs": [
+            "Cohesion",
+            "Turnover"
+          ],
+          "doi": "10.1037/apl0001450",
+          "is_editorial": false,
+          "journal": "Journal of Applied Psychology",
+          "journal_short": "JAP",
+          "method": "혼합방법론",
+          "method_detail": "행정자료·설문 패널",
+          "pa_related": false,
+          "publication_date": "2026-12-14",
+          "stable_id": "doi:10.1037/apl0001450",
+          "summary_basis": "abstract",
+          "summary_ko": "1,620개 소매점의 14개월 행정자료와 설문자료를 사용해, 관계지향적 인사관행인 collective ritual engagement가 동적 인력 변동 상황에서 이직에 미치는 영향을 분석했다. 집단 의례 참여와 응집 관련 상태는 채용 급증 시 자발적 이직 증가를 완화했지만, 자발적 이직 급증 뒤에는 응집 관련 상태가 약화되고 특히 의례 참여가 높은 조직에서 후속 이직이 증가해 ‘brittle cohesion’이 나타났다.",
+          "title": "Brittle cohesion: When the retention benefits of relationship-oriented human resource practices become fragile under compositional disruption.",
+          "topic_area": "조직·인사",
+          "url": "https://doi.org/10.1037/apl0001450"
+        },
+        {
+          "abstract": "As organizations integrate generative artificial intelligence (Gen-AI) to improve efficiency, emerging research suggests that it may paradoxically undermine employees’ work motivation. Integrating self-regulation and self-determination theories, we examine the dual mechanisms through which Gen-AI adoption promotes or discourages quiet quitting—the practice of deliberatively limiting effort to the minimum job requirements. Through a field experiment, we found that internal work locus of control shapes how employees resolve the attributional ambiguity embedded in human–AI collaboration. Specifically, as Gen-AI adoption increases, highly internal employees experience competence need satisfaction, which enhances their perceived growth opportunities and reduces self-doubt. Conversely, those with lower internal work locus of control experience stronger competence need frustration, diminishing their perceived growth opportunities and increasing self-doubt. A follow-up four-wave field survey validated these mechanisms and extended the model to behavioral outcomes, demonstrating that these diverging psychological paths ultimately lead to either decreased or increased quiet quitting, respectively. These findings offer theoretical and practical insights for organizations seeking to effectively integrate Gen-AI while fostering employee work effort.",
+          "abstract_source": "OpenAlex",
+          "ai_related": true,
+          "author_affiliations": {},
+          "authors": [
+            "Minya Xu",
+            "Shengming Liu",
+            "Ying Wang",
+            "Liping Chen"
+          ],
+          "constructs": [
+            "Self-Regulation Theory",
+            "Self-Determination Theory"
+          ],
+          "doi": "10.1037/apl0001451",
+          "is_editorial": false,
+          "journal": "Journal of Applied Psychology",
+          "journal_short": "JAP",
+          "method": "혼합방법론",
+          "method_detail": "설문 실험",
+          "pa_related": false,
+          "publication_date": "2026-12-14",
+          "stable_id": "doi:10.1037/apl0001451",
+          "summary_basis": "abstract",
+          "summary_ko": "직장에서 생성형 AI 도입이 직원의 quiet quitting을 촉진하거나 억제하는 이중 경로를, 자기조절이론과 자기결정이론에 바탕을 두고 검토했다. 현장실험과 4차례 후속 현장 설문에서 내적 직무통제소재가 높은 직원은 역량 욕구 충족을 거쳐 성장 기회를 인식하고 자기 의심이 줄어 quiet quitting이 감소했지만, 낮은 직원은 역량 욕구 좌절과 성장 기회 인식 저하, 자기 의심 증가를 거쳐 quiet quitting이 증가했다.",
+          "title": "How generative AI adoption at work shapes employee quiet quitting: A dual-mechanism model.",
+          "topic_area": "조직·인사",
+          "url": "https://doi.org/10.1037/apl0001451"
+        },
+        {
+          "abstract": "Forced-choice (FC) measurement offers promising solutions to key challenges associated with Likert rating scales, including various response biases and applicant faking. However, the adoption of FC measurement in organizational and psychological research remains limited, partly due to the lack of empirically supported guidelines for its optimal design. Using a holistic framework that simultaneously considers (a) psychometric properties, (b) respondent reactions, (c) testing efficiency, and (d) faking resistance, we presented the first systematic examination of how two fundamental design features—block size (three vs. five statements per block) and response format (selecting the MOst and LEast descriptive statements vs. ranking all statements)—affect the performance of FC measurement. Across four studies with approximately 6,000 participants, we found that larger block sizes improved reliability without substantially altering convergent, discriminant, or criterion-related validity, while response format had no substantial impact. In terms of respondent reactions, participants perceived ranking five statements as slightly more accurate and more useful but also more difficult and more exhausting than other formats. Regarding testing efficiency, selecting the MOst and LEast descriptive statements format from five statements was the most time-efficient, whereas ranking five statements required more time. Finally, neither block size nor response format had any substantial impact on the fakability of FC inventories. We offered practical guidance for researchers and practitioners seeking to optimize the design of FC inventories. Implications, limitations, and future directions were discussed.",
+          "abstract_source": "OpenAlex",
+          "ai_related": false,
+          "author_affiliations": {},
+          "authors": [
+            "Bo Zhang",
+            "Mengtong Li",
+            "Ze Zhu",
+            "Yibo Dong",
+            "Jian Li",
+            "James M. LeBreton"
+          ],
+          "constructs": [
+            "Forced-Choice Measurement",
+            "Applicant Faking"
+          ],
+          "doi": "10.1037/apl0001454",
+          "is_editorial": false,
+          "journal": "Journal of Applied Psychology",
+          "journal_short": "JAP",
+          "method": "실험",
+          "method_detail": "다중 연구 설계",
+          "pa_related": false,
+          "publication_date": "2026-12-14",
+          "stable_id": "doi:10.1037/apl0001454",
+          "summary_basis": "abstract",
+          "summary_ko": "약 6,000명을 대상으로 4개 연구를 실시해 forced-choice 측정에서 블록 크기와 응답 형식이 심리측정 특성, 응답자 반응, 검사 효율성, faking 저항성에 미치는 영향을 검토했다. 블록을 5개 문항으로 구성하면 신뢰도가 높아졌지만 타당도와 fakability에는 큰 변화가 없었고, 5개 문항의 MOst·LEast 선택 형식이 가장 시간 효율적이었다.",
+          "title": "Optimizing forced-choice measurement: An empirical study on the impact of block size and response format.",
+          "topic_area": "조직·인사",
+          "url": "https://doi.org/10.1037/apl0001454"
+        },
+        {
+          "abstract": "Narcissism has garnered significant interest among organizational scholars. Yet, much of this research has assumed there is only a single way to be narcissistic. Indeed, within the management literature, narcissism has generally been assessed as a stable and unidimensional construct, which lags behind recent advancements in the psychology literature that challenge both assumptions. Unfortunately, an overly simplistic view of narcissism may be contributing to a limited and sometimes inaccurate understanding of narcissistic employees. We integrate the trifurcated model of narcissism with whole trait theory to identify distinct narcissism subgroups based upon (a) the levels of three narcissism dimensions (agentic extraversion, narcissistic neuroticism, and interpersonal antagonism) and (b) the amount of variability in the three dimensions over time. Across three experience sampling studies (Study 1: N = 298; Study 2: N = 545; Study 3: N = 470), we identify five distinct configurations of narcissistic expression using latent profile analysis. These profiles show different relationships with key organizational outcomes that are theoretically linked to narcissism’s two fundamental motivational drives: assertive self-promotion (measured through motivation to lead) and antagonistic self-protection (measured through workplace deviance). Overall, our study contributes to a more nuanced understanding of employee narcissism by revealing how distinct narcissism profiles carry unique organizational implications.",
+          "abstract_source": "OpenAlex",
+          "ai_related": false,
+          "author_affiliations": {},
+          "authors": [
+            "Sara Hoseingholizade",
+            "Emily Grijalva",
+            "Min-Hsuan Tu",
+            "Yifan Song"
+          ],
+          "constructs": [
+            "Narcissism",
+            "Latent Profile Analysis"
+          ],
+          "doi": "10.1037/apl0001447",
+          "is_editorial": false,
+          "journal": "Journal of Applied Psychology",
+          "journal_short": "JAP",
+          "method": "혼합방법론",
+          "method_detail": "경험표집 잠재프로파일",
+          "pa_related": false,
+          "publication_date": "2026-12-14",
+          "stable_id": "doi:10.1037/apl0001447",
+          "summary_basis": "abstract",
+          "summary_ko": "직원 나르시시즘이 단일하고 안정적인 특성이라는 가정을 재검토하고, 세 차원의 수준과 시간에 따른 변동성을 바탕으로 나르시시즘 표현 양상을 분석했다. 세 차례 경험표집 자료(N=298, 545, 470)에 잠재프로파일분석을 적용해 다섯 프로파일을 확인했으며, 프로파일마다 리더십 동기와 직장 일탈행동의 관계가 다르게 나타났다.",
+          "title": "Uniquely self-absorbed: Examining the nature and consequences of profiles of employee narcissism.",
+          "topic_area": "조직·인사",
+          "url": "https://doi.org/10.1037/apl0001447"
+        },
+        {
+          "abstract": "Abstract Empirical work on policy diffusion has established that policymakers are more likely to learn from the experiences of neighboring jurisdictions. Yet, the underlying mechanism behind spatially clustered policy learning remains unclear. Proximity may signal contextual similarity, leading officials to expect a better policy fit from nearby constituencies. However, proximity may affect policy learning simply through information exposure. We adjudicate between these mechanisms by repurposing data from two field experiments that delivered new policy information to local politicians in Germany, the United Kingdom and the United States. The evidence consists of one randomized comparison in Germany, and observational analyses in all three countries. Across studies, issues, and countries, we find no reliable evidence that geographic proximity to early adopters predicts policy learning. The results are more consistent with information constraints driving proximity effects in studies of policy diffusion and contribute to our understanding of bounded rationality and elite behavior.",
+          "abstract_source": "Crossref",
+          "ai_related": false,
+          "author_affiliations": {},
+          "authors": [
+            "Daniel Cruz",
+            "Miguel M. Pereira"
+          ],
+          "constructs": [
+            "Policy Diffusion",
+            "Bounded Rationality"
+          ],
+          "doi": "10.1007/s11109-026-10231-x",
+          "is_editorial": false,
+          "journal": "Political Behavior",
+          "journal_short": "PolBeh",
+          "method": "실험",
+          "method_detail": "현장실험·관찰분석",
+          "pa_related": true,
+          "publication_date": "2026-12-15",
+          "stable_id": "doi:10.1007/s11109-026-10231-x",
+          "summary_basis": "abstract",
+          "summary_ko": "독일·영국·미국의 지방 정치인에게 새로운 정책 정보를 제공한 두 현장실험 자료로, 인접 정부의 정책 경험에서 학습하는 이유가 지역적 맥락의 유사성인지 정보 노출인지 검토했다. 독일의 무작위 비교와 세 국가의 관찰분석에서 초기 도입 지역과의 지리적 근접성이 정책 학습을 예측한다는 일관된 증거가 나타나지 않았으며, 결과는 정보 제약이 근접성 효과를 설명한다는 해석과 더 부합했다.",
+          "title": "Why Do Politicians Learn From Nearby Governments? Micro-Level Evidence From Three Advanced Democracies",
+          "topic_area": "정책과정",
+          "url": "https://doi.org/10.1007/s11109-026-10231-x"
+        },
+        {
+          "abstract": "Scholarship on interjurisdictional cooperation has long debated whether geographic proximity and socioeconomic similarity facilitate or impede cooperation, with inconclusive findings. This article advances this debate by incorporating the role of hierarchical intervention in cooperation formation. Drawing on an original dataset on inter-county cooperation in China (2009–2020) and fieldwork in 24 localities, we show that patterns of partner selection vary systematically with the degree of hierarchical intervention. Arranged cooperation, coordinated top-down, links socioeconomically dissimilar jurisdictions. Mandate-induced cooperation, driven by shared policy mandates, tends to emerge among geographically proximate and similar localities. Self-initiated cooperation also relies on socioeconomic similarity, while strategically avoiding nearby political competitors. We illustrate these dynamics through regression results and three case studies. Taken together, the findings offer a revised framework for understanding interjurisdictional cooperation under hierarchy.",
+          "abstract_source": "OpenAlex",
+          "ai_related": false,
+          "author_affiliations": {
+            "Jianzi He": [
+              "NYU Shanghai"
+            ],
+            "Xinhui Jiang": [
+              "Nanjing University"
+            ]
+          },
+          "authors": [
+            "Jianzi He",
+            "Xinhui Jiang"
+          ],
+          "constructs": [
+            "Interjurisdictional Cooperation",
+            "Hierarchical Intervention"
+          ],
+          "doi": "10.1080/15309576.2026.2775642",
+          "is_editorial": false,
+          "journal": "Public Performance & Management Review",
+          "journal_short": "PPMR",
+          "method": "혼합방법론",
+          "method_detail": "회귀분석·사례연구",
+          "pa_related": true,
+          "publication_date": "2026-12-14",
+          "stable_id": "doi:10.1080/15309576.2026.2775642",
+          "summary_basis": "abstract",
+          "summary_ko": "중국 24개 지방의 2009~2020년 현 단위 협력 자료와 현지조사를 활용해 위계적 개입 정도에 따라 협력 파트너 선택이 어떻게 달라지는지 분석했다. 배치형 협력은 사회경제적으로 상이한 지역을 연결했고, 정책 의무에 따른 협력은 지리적으로 가깝고 유사한 지역에서 나타났으며, 자발적 협력은 사회경제적 유사성을 따르면서 인근 정치적 경쟁자를 피했다.",
+          "title": "Who Partners with Whom Under Hierarchy? Rethinking Partner Selection in Interjurisdictional Cooperation",
+          "topic_area": "거버넌스·협력",
+          "url": "https://doi.org/10.1080/15309576.2026.2775642"
+        }
+      ],
+      "status": "prepared"
     }
   },
-  "pending": {},
+  "pending": {
+    "doi:10.1080/14719037.2026.2776584": {
+      "first_seen_at": "2026-12-15T12:00:40.011201+00:00",
+      "item": {
+        "author_affiliations": {
+          "Adam M. Wellstead": [
+            "Michigan Technological University"
+          ],
+          "Helen Dickinson": [
+            "University of New South Wales"
+          ],
+          "Samantha Borzick": [
+            "Michigan Technological University"
+          ]
+        },
+        "authors": [
+          "Adam M. Wellstead",
+          "Helen Dickinson",
+          "Samantha Borzick"
+        ],
+        "doi": "10.1080/14719037.2026.2776584",
+        "journal": "Public Management Review",
+        "journal_short": "PMR",
+        "publication_date": "2026-12-14",
+        "stable_id": "doi:10.1080/14719037.2026.2776584",
+        "title": "Public value, trust and the Fourth Industrial Revolution: new directions for public management research",
+        "url": "https://doi.org/10.1080/14719037.2026.2776584"
+      },
+      "last_checked_at": "2026-12-15T12:00:40.011201+00:00"
+    },
+    "doi:10.1080/15309576.2026.2775646": {
+      "first_seen_at": "2026-12-15T12:00:40.011201+00:00",
+      "item": {
+        "author_affiliations": {
+          "Francesco Vidè": [
+            "SDA Bocconi School of Management, Bocconi University"
+          ],
+          "Machiel van der Heijden": [
+            "Utrecht University"
+          ],
+          "Scott Douglas": [
+            "Utrecht University"
+          ]
+        },
+        "authors": [
+          "Francesco Vidè",
+          "Machiel van der Heijden",
+          "Scott Douglas"
+        ],
+        "doi": "10.1080/15309576.2026.2775646",
+        "journal": "Public Performance & Management Review",
+        "journal_short": "PPMR",
+        "publication_date": "2026-12-15",
+        "stable_id": "doi:10.1080/15309576.2026.2775646",
+        "title": "Making the Most of a Crowd: The Strict Conditions Under Which Collaborative Diversity Facilitates Learning Through Collaborative Performance Summits",
+        "url": "https://doi.org/10.1080/15309576.2026.2775646"
+      },
+      "last_checked_at": "2026-12-15T12:00:40.011201+00:00"
+    }
+  },
   "skipped": {
     "doi:10.1002/pam.70127": {
       "checked_at": "2026-12-04T12:00:36.013111+00:00",
@@ -43449,6 +43770,12 @@
       "journal": "Proceedings of the National Academy of Sciences",
       "reason": "not_ai",
       "title": "Systematic evaluation of nation-state propaganda in LLM outputs"
+    },
+    "doi:10.1073/pnas.2623763123": {
+      "checked_at": "2026-12-15T12:00:40.011201+00:00",
+      "journal": "Proceedings of the National Academy of Sciences",
+      "reason": "not_ai",
+      "title": "Federated attention for collective intelligence in large language models"
     },
     "doi:10.1073/pnas.2625583123": {
       "checked_at": "2026-11-17T15:57:19.481357+00:00",
