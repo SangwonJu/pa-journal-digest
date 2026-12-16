@@ -2928,6 +2928,14 @@
       "sent_at": "2026-11-14T21:19:08.147291+00:00",
       "title": "Exhaustion intensified? The confluence of coworker and citizen incivility in local government"
     },
+    "doi:10.1080/14719037.2026.2759173": {
+      "batch_id": "2026-12-16-5def5ccff7f6ea83",
+      "doi": "10.1080/14719037.2026.2759173",
+      "journal": "Public Management Review",
+      "publication_date": "2026-12-15",
+      "sent_at": "2026-12-16T12:06:13.188152+00:00",
+      "title": "The Emancipatory Governance Model: a Critical Interpretive Synthesis on emancipatory planning and budgeting"
+    },
     "doi:10.1080/14719037.2026.2759174": {
       "batch_id": "2026-11-06-83894f7c049c5911",
       "doi": "10.1080/14719037.2026.2759174",
@@ -3087,6 +3095,22 @@
       "publication_date": "2026-12-08",
       "sent_at": "2026-12-10T12:05:50.751367+00:00",
       "title": "Key performance indicators for municipal management: Israel as a case study"
+    },
+    "doi:10.1080/14719037.2026.2776584": {
+      "batch_id": "2026-12-16-5def5ccff7f6ea83",
+      "doi": "10.1080/14719037.2026.2776584",
+      "journal": "Public Management Review",
+      "publication_date": "2026-12-14",
+      "sent_at": "2026-12-16T12:06:13.188152+00:00",
+      "title": "Public value, trust and the Fourth Industrial Revolution: new directions for public management research"
+    },
+    "doi:10.1080/14719037.2026.2780069": {
+      "batch_id": "2026-12-16-5def5ccff7f6ea83",
+      "doi": "10.1080/14719037.2026.2780069",
+      "journal": "Public Management Review",
+      "publication_date": "2026-12-15",
+      "sent_at": "2026-12-16T12:06:13.188152+00:00",
+      "title": "Managerial coaching and innovative work behaviour in the Greek public sector"
     },
     "doi:10.1080/15309576.2026.2700771": {
       "batch_id": "2026-08-07-e44e788bbaf25d83-resend-20260807T091716Z-resend-20260807T092548Z",
@@ -3303,6 +3327,22 @@
       "publication_date": "2026-12-14",
       "sent_at": "2026-12-15T12:06:26.098474+00:00",
       "title": "Who Partners with Whom Under Hierarchy? Rethinking Partner Selection in Interjurisdictional Cooperation"
+    },
+    "doi:10.1080/15309576.2026.2775646": {
+      "batch_id": "2026-12-16-5def5ccff7f6ea83",
+      "doi": "10.1080/15309576.2026.2775646",
+      "journal": "Public Performance & Management Review",
+      "publication_date": "2026-12-15",
+      "sent_at": "2026-12-16T12:06:13.188152+00:00",
+      "title": "Making the Most of a Crowd: The Strict Conditions Under Which Collaborative Diversity Facilitates Learning Through Collaborative Performance Summits"
+    },
+    "doi:10.1080/15309576.2026.2777995": {
+      "batch_id": "2026-12-16-5def5ccff7f6ea83",
+      "doi": "10.1080/15309576.2026.2777995",
+      "journal": "Public Performance & Management Review",
+      "publication_date": "2026-12-15",
+      "sent_at": "2026-12-16T12:06:13.188152+00:00",
+      "title": "Shared but Stratified: Organizational Purpose in a Hybrid Public Organization"
     },
     "doi:10.1086/735504": {
       "batch_id": "2026-10-01-6dbca5bf4d57c8e5",
@@ -6312,6 +6352,14 @@
       "sent_at": "2026-11-11T03:27:06.737718+00:00",
       "title": "Generative Artificial Intelligence and Sales Productivity: Field Experiments in Online Retail"
     },
+    "doi:10.1287/orsc.2022.16547": {
+      "batch_id": "2026-12-16-5def5ccff7f6ea83",
+      "doi": "10.1287/orsc.2022.16547",
+      "journal": "Organization Science",
+      "publication_date": "2026-12-15",
+      "sent_at": "2026-12-16T12:06:13.188152+00:00",
+      "title": "Market Entry by Divisionalized Firms: Where Experience Resides and When It Is Used"
+    },
     "doi:10.1287/orsc.2022.17147": {
       "batch_id": "2026-11-14-0ee96efc673753b5-resend-recent-20261114T211039Z",
       "doi": "10.1287/orsc.2022.17147",
@@ -6655,6 +6703,14 @@
       "publication_date": "2026-11-18",
       "sent_at": "2026-11-19T15:53:19.638200+00:00",
       "title": "The Consequences of Pay Standing under Pay Range Transparency"
+    },
+    "doi:10.5465/amj.2024.1339": {
+      "batch_id": "2026-12-16-5def5ccff7f6ea83",
+      "doi": "10.5465/amj.2024.1339",
+      "journal": "Academy of Management Journal",
+      "publication_date": "2026-12-15",
+      "sent_at": "2026-12-16T12:06:13.188152+00:00",
+      "title": "How Organizations Manage Liminality to Facilitate Identity Transition Among Non-Elites: A Resourcing Perspective"
     },
     "doi:10.5465/amj.2024.1521": {
       "batch_id": "2026-12-03-6ec032c450327241-resend-recent-20261203T181629Z",
@@ -43904,7 +43960,8 @@
           "url": "https://doi.org/10.1080/15309576.2026.2777995"
         }
       ],
-      "status": "prepared"
+      "sent_at": "2026-12-16T12:06:13.188152+00:00",
+      "status": "sent"
     }
   },
   "pending": {},
