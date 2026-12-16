@@ -43629,68 +43629,285 @@
       ],
       "sent_at": "2026-12-15T12:06:26.098474+00:00",
       "status": "sent"
-    }
-  },
-  "pending": {
-    "doi:10.1080/14719037.2026.2776584": {
-      "first_seen_at": "2026-12-15T12:00:40.011201+00:00",
-      "item": {
-        "author_affiliations": {
-          "Adam M. Wellstead": [
-            "Michigan Technological University"
-          ],
-          "Helen Dickinson": [
-            "University of New South Wales"
-          ],
-          "Samantha Borzick": [
-            "Michigan Technological University"
-          ]
-        },
-        "authors": [
-          "Adam M. Wellstead",
-          "Helen Dickinson",
-          "Samantha Borzick"
-        ],
-        "doi": "10.1080/14719037.2026.2776584",
-        "journal": "Public Management Review",
-        "journal_short": "PMR",
-        "publication_date": "2026-12-14",
-        "stable_id": "doi:10.1080/14719037.2026.2776584",
-        "title": "Public value, trust and the Fourth Industrial Revolution: new directions for public management research",
-        "url": "https://doi.org/10.1080/14719037.2026.2776584"
-      },
-      "last_checked_at": "2026-12-15T12:00:40.011201+00:00"
     },
-    "doi:10.1080/15309576.2026.2775646": {
-      "first_seen_at": "2026-12-15T12:00:40.011201+00:00",
-      "item": {
-        "author_affiliations": {
-          "Francesco Vidè": [
-            "SDA Bocconi School of Management, Bocconi University"
+    "2026-12-16-5def5ccff7f6ea83": {
+      "created_at": "2026-12-16T12:00:41.158623+00:00",
+      "idempotency_key": "pa-journal-digest-2026-12-16-5def5ccff7f6ea83",
+      "items": [
+        {
+          "abstract": "Liminality research has largely centered on individuals’ subjective experiences, emphasizing how elite professionals playfully engage in identity transitions, while showing how non-elite individuals may struggle simply to sustain their existing identities. This suggests a paradox: those who stand to benefit most from the generative potential of liminality may also be those most at risk of becoming trapped within it. We adopt an organization-centered approach to examine how organizations can manage liminality to facilitate identity transitions among non-elites. We study a vocational school serving students experiencing difficulties and guiding them in exploring diverse trades. Using resourcing theory, we identify two ampliative cycles through which the organization manages students’ liminal and liminoid experiences and nurtures the development of resources that support their identity transitions. Our findings show that organizations can unlock the generative potential of liminality by enhancing liminars’ sense of safety and ability to navigate otherwise disorienting liminoid experiences. Specifically, they can (a) cultivate an empowering sense of agency, (b) construct a threshold identity that fosters a reassuring sense of belonging, (c) equip liminars with a tool kit for identity exploration that shapes how they navigate the workplace, and (d) create a more permissive space for identity exploration by co-opting stakeholders.",
+          "abstract_source": "OpenAlex",
+          "ai_related": false,
+          "author_affiliations": {
+            "Catherine Glée-Vermande": [
+              "Université Jean Moulin"
+            ],
+            "Johnny Boghossian": [
+              "Université Laval"
+            ],
+            "Luc Brès": [
+              "Université Laval"
+            ]
+          },
+          "authors": [
+            "Johnny Boghossian",
+            "Catherine Glée-Vermande",
+            "Luc Brès"
           ],
-          "Machiel van der Heijden": [
-            "Utrecht University"
+          "constructs": [
+            "Liminality",
+            "Resourcing Theory"
           ],
-          "Scott Douglas": [
-            "Utrecht University"
-          ]
+          "doi": "10.5465/amj.2024.1339",
+          "is_editorial": false,
+          "journal": "Academy of Management Journal",
+          "journal_short": "AMJ",
+          "method": "질적연구",
+          "method_detail": "사례 연구",
+          "pa_related": false,
+          "publication_date": "2026-12-15",
+          "stable_id": "doi:10.5465/amj.2024.1339",
+          "summary_basis": "abstract",
+          "summary_ko": "직업학교가 어려움을 겪는 학생들의 liminality와 liminoid 경험을 어떻게 관리해 정체성 전환을 촉진하는지 resourcing theory로 분석했다. 조직은 학생들의 안전감과 탐색 역량을 높이고, agency를 강화하는 정체성·소속감과 정체성 탐색 도구를 제공하며, 이해관계자를 포섭해 탐색을 허용하는 공간을 조성함으로써 정체성 전환을 뒷받침하는 자원을 형성했다.",
+          "title": "How Organizations Manage Liminality to Facilitate Identity Transition Among Non-Elites: A Resourcing Perspective",
+          "topic_area": "조직·인사",
+          "url": "https://doi.org/10.5465/amj.2024.1339"
         },
-        "authors": [
-          "Francesco Vidè",
-          "Machiel van der Heijden",
-          "Scott Douglas"
-        ],
-        "doi": "10.1080/15309576.2026.2775646",
-        "journal": "Public Performance & Management Review",
-        "journal_short": "PPMR",
-        "publication_date": "2026-12-15",
-        "stable_id": "doi:10.1080/15309576.2026.2775646",
-        "title": "Making the Most of a Crowd: The Strict Conditions Under Which Collaborative Diversity Facilitates Learning Through Collaborative Performance Summits",
-        "url": "https://doi.org/10.1080/15309576.2026.2775646"
-      },
-      "last_checked_at": "2026-12-15T12:00:40.011201+00:00"
+        {
+          "abstract": "Research on market entry shows that firms tend to grow by entering adjacent markets based on their prior experience. Much of this work treats knowledge embedded within the firm as uniformly available for strategic action. We argue instead that, in divisionalized firms, the effects of experience depend on where this experience resides across organizational units; and that this in turn shapes whether experience becomes behaviorally relevant to the firm when evaluating entry opportunities. We posit that divisionalization, defined as a structural configuration in which a firm partitions activities into multiple operating units under a corporate umbrella, is associated with broader exposure to opportunities but weaker use of accumulated experience. Consequently, at the firm-level, divisionalization is associated with higher entry rates but a weaker relationship between firm-wide experience and entry. At the unit level, entry is more strongly associated with experience located in the focal organizational unit than with experience residing in sister units. We further identify organizational conduits associated with the use of distributed experience, including recurring lateral interactions and integrative attention at the corporate center. We test our predictions in the context of U.S. defense procurement following the September 11, 2001, attacks. Our findings show that within-firm organizational boundaries shape whether firms act on what they already know, shifting the study of market entry from experience accumulation to experience use. Supplemental Material: The online appendix is available at https://doi.org/10.1287/orsc.2022.16547 .",
+          "abstract_source": "Crossref",
+          "ai_related": false,
+          "author_affiliations": {
+            "Brian Wu": [
+              "University of Michigan, Ann Arbor, Michigan 48109"
+            ],
+            "Mo Chen": [
+              "NYU Shanghai, Shanghai 200124, China"
+            ],
+            "Vikas A. Aggarwal": [
+              "INSEAD, 77305 Fontainebleau, France"
+            ]
+          },
+          "authors": [
+            "Vikas A. Aggarwal",
+            "Mo Chen",
+            "Brian Wu"
+          ],
+          "constructs": [
+            "Organizational Experience",
+            "Divisionalization"
+          ],
+          "doi": "10.1287/orsc.2022.16547",
+          "is_editorial": false,
+          "journal": "Organization Science",
+          "journal_short": "OrgSci",
+          "method": "준실험",
+          "method_detail": "사건 후 자료분석",
+          "pa_related": false,
+          "publication_date": "2026-12-15",
+          "stable_id": "doi:10.1287/orsc.2022.16547",
+          "summary_basis": "abstract",
+          "summary_ko": "사업부제 기업에서 경험이 어느 조직단위에 위치하는지와 시장진입 기회를 평가할 때 그 경험을 사용하는 조건을 미국의 9·11 테러 이후 국방조달 자료로 분석했다. 사업부제는 진입률을 높였지만 기업 전체 경험과 진입의 연관성은 약화시켰고, 진입은 자매 사업부 경험보다 해당 사업부 경험과 더 강하게 연관됐으며, 반복적 수평 상호작용과 본사 통합적 관심이 분산된 경험의 활용과 관련됐다.",
+          "title": "Market Entry by Divisionalized Firms: Where Experience Resides and When It Is Used",
+          "topic_area": "조직·인사",
+          "url": "https://doi.org/10.1287/orsc.2022.16547"
+        },
+        {
+          "abstract": "Public value is increasingly used to evaluate Fourth Industrial Revolution (4IR) technologies such as artificial intelligence, robotics, and the Internet of Things. Through a systematic review of 89 publications, we ask what public value research can learn from this field. 4IR scholarship uses public value to describe technological benefits, democratic expectations, service outcomes, and institutional legitimacy, but often engages little with public management theory. We argue that 4IR technologies expose two conceptual issues: the conflation of public value with public values, and the need to theorize trust more precisely as it shifts from human actors and institutions to digital systems.",
+          "abstract_source": "OpenAlex",
+          "ai_related": true,
+          "author_affiliations": {
+            "Adam M. Wellstead": [
+              "Michigan Technological University"
+            ],
+            "Helen Dickinson": [
+              "University of New South Wales"
+            ],
+            "Samantha Borzick": [
+              "Michigan Technological University"
+            ]
+          },
+          "authors": [
+            "Adam M. Wellstead",
+            "Helen Dickinson",
+            "Samantha Borzick"
+          ],
+          "constructs": [
+            "Public Value",
+            "Trust"
+          ],
+          "doi": "10.1080/14719037.2026.2776584",
+          "is_editorial": false,
+          "journal": "Public Management Review",
+          "journal_short": "PMR",
+          "method": "이론/개념",
+          "method_detail": "체계적 문헌검토",
+          "pa_related": true,
+          "publication_date": "2026-12-14",
+          "stable_id": "doi:10.1080/14719037.2026.2776584",
+          "summary_basis": "abstract",
+          "summary_ko": "89편의 문헌을 체계적으로 검토해 4차 산업혁명 기술 연구에서 public value가 기술 편익, 민주적 기대, 서비스 성과, 제도적 정당성을 나타내지만 공공관리 이론과의 연계는 약하다는 점을 밝혔다. 이 문헌은 public value와 public values를 혼동하며, 신뢰가 인간 행위자와 제도에서 디지털 시스템으로 이동하는 과정을 더 정교하게 이론화해야 한다고 제안했다.",
+          "title": "Public value, trust and the Fourth Industrial Revolution: new directions for public management research",
+          "topic_area": "행정이론·윤리",
+          "url": "https://doi.org/10.1080/14719037.2026.2776584"
+        },
+        {
+          "abstract": "Innovation in public organizations increasingly depends on the discretionary efforts of public servants. Still, bureaucratic structures and limited autonomy often constrain innovative work behaviour (IWB). The present study focuses on the association between managerial coaching and IWB in a highly formalized public-sector setting. Specifically, it examines managerial coaching as a developmental leadership practice, job and career satisfaction as attitudinal pathways, and role clarity as a contextual condition, while adopting the Capability Approach as a complementary interpretive lens. Data from 195 public servants in Greece indicate a positive association between managerial coaching and IWB. Parallel analyses of indirect associations showed that career satisfaction retained a statistically significant unique indirect association, whereas job satisfaction did not when both were examined simultaneously. Role clarity was positively associated with IWB, and the coaching-IWB association was stronger at higher levels of role clarity. The theoretical and practical implications of these findings are discussed.",
+          "abstract_source": "OpenAlex",
+          "ai_related": false,
+          "author_affiliations": {
+            "Lougkou Styliani": [
+              "University of Thessaly"
+            ],
+            "Victoria Bellou": [
+              "University of Thessaly"
+            ]
+          },
+          "authors": [
+            "Victoria Bellou",
+            "Lougkou Styliani"
+          ],
+          "constructs": [
+            "Managerial Coaching",
+            "Capability Approach"
+          ],
+          "doi": "10.1080/14719037.2026.2780069",
+          "is_editorial": false,
+          "journal": "Public Management Review",
+          "journal_short": "PMR",
+          "method": "서베이",
+          "method_detail": "횡단면 설문",
+          "pa_related": true,
+          "publication_date": "2026-12-15",
+          "stable_id": "doi:10.1080/14719037.2026.2780069",
+          "summary_basis": "abstract",
+          "summary_ko": "그리스 공공부문 공무원 195명의 자료로 managerial coaching과 innovative work behaviour(IWB)의 관계를 분석하고, job satisfaction과 career satisfaction의 간접경로 및 role clarity의 조건부 효과를 검토했다. managerial coaching은 IWB와 긍정적으로 연관됐으며, 두 만족도를 함께 고려할 때 career satisfaction의 고유한 간접 연관성만 통계적으로 유의했고 role clarity가 높을수록 coaching과 IWB의 연관성이 강했다.",
+          "title": "Managerial coaching and innovative work behaviour in the Greek public sector",
+          "topic_area": "조직·인사",
+          "url": "https://doi.org/10.1080/14719037.2026.2780069"
+        },
+        {
+          "abstract": "This article explores the advances and challenges of planning and budgeting with emancipatory potential, highlighting the inadequacy of traditional technocratic models in addressing contemporary social inequalities. Through a Critical Interpretive Synthesis of the Scopus and Web of Science databases, the study examines 44 articles to construct an integrated analytical framework called the Emancipatory Governance Model (EGM). Positioned against foundational participation models, this framework introduces a dedicated decision-making power axis focused on budget scope and binding authority. The model maps the dialectical tension between institutionalized state reforms and extra-institutional insurgent practices, providing a diagnostic tool for co-optation risks and transformative potential. Connecting critiques of top-down planning with co-production, post-democracy, and Participatory Budgeting, the analysis roots the discussion in social emancipation and anti-subordination justice. The article concludes that moving towards an emancipatory model is a complex political process of reconfiguring power through co-creation to achieve socially equitable outcomes extending beyond consultative participation.",
+          "abstract_source": "OpenAlex",
+          "ai_related": false,
+          "author_affiliations": {
+            "Fábio Jacinto Barreto de Souza": [
+              "Attorney General of the Union"
+            ],
+            "Ricardo Correa Gomes": [
+              "FGV EAESP"
+            ],
+            "Welles Matias de Abreu": [
+              "Federal Budget Secretariat"
+            ]
+          },
+          "authors": [
+            "Welles Matias de Abreu",
+            "Ricardo Correa Gomes",
+            "Fábio Jacinto Barreto de Souza"
+          ],
+          "constructs": [
+            "Emancipatory Governance",
+            "Participatory Budgeting"
+          ],
+          "doi": "10.1080/14719037.2026.2759173",
+          "is_editorial": false,
+          "journal": "Public Management Review",
+          "journal_short": "PMR",
+          "method": "이론/개념",
+          "method_detail": "비판적 해석 종합",
+          "pa_related": true,
+          "publication_date": "2026-12-15",
+          "stable_id": "doi:10.1080/14719037.2026.2759173",
+          "summary_basis": "abstract",
+          "summary_ko": "해방적 계획과 예산편성의 발전과 한계를 검토하고, Scopus와 Web of Science에서 찾은 44편을 Critical Interpretive Synthesis로 분석해 Emancipatory Governance Model(EGM)을 제시했다. EGM은 예산 범위와 구속적 권한에 관한 의사결정 권력 축을 추가해 제도화된 국가 개혁과 제도 밖 저항적 실천의 긴장을 분석하며, 협창조를 통한 권력 재구성이 자문을 넘어 사회적으로 공정한 결과를 추구해야 한다고 제시했다.",
+          "title": "The Emancipatory Governance Model: a Critical Interpretive Synthesis on emancipatory planning and budgeting",
+          "topic_area": "거버넌스·협력",
+          "url": "https://doi.org/10.1080/14719037.2026.2759173"
+        },
+        {
+          "abstract": "While collaborative performance routines can foster collective learning, the specific conditions under which they do so remain unclear. Diverse collaborations broaden the perspectives available for collective learning but also increase coordination challenges and complicate focused deliberation. Moreover, collaborations differ in terms of their leadership and preexisting consensus levels. Utilizing fuzzy-set Qualitative Comparative Analysis (fsQCA), this study examines which configurations of collaborative diversity, facilitative leadership and preexisting levels of strategic and operational consensus drive collective learning in collaborative performance summits. Empirical data were gathered across 22 summits addressing adult illiteracy in Dutch municipalities. The findings reveal that summits facilitate strategic learning in highly diverse collaborations only under strict conditions, requiring high levels of facilitative leadership and initial consensus. Conversely, low collaborative diversity emerges as a recurrent condition associated with operational learning alongside consensus dynamics. This paper provides a nuanced, configurational model of collective learning in public management, showing how characteristics of the underlying collaboration condition the capacity of collaborative performance summits to generate different forms of learning.",
+          "abstract_source": "OpenAlex",
+          "ai_related": false,
+          "author_affiliations": {
+            "Francesco Vidè": [
+              "SDA Bocconi School of Management, Bocconi University"
+            ],
+            "Machiel van der Heijden": [
+              "Utrecht University"
+            ],
+            "Scott Douglas": [
+              "Utrecht University"
+            ]
+          },
+          "authors": [
+            "Francesco Vidè",
+            "Machiel van der Heijden",
+            "Scott Douglas"
+          ],
+          "constructs": [
+            "Collaborative Diversity",
+            "Collective Learning"
+          ],
+          "doi": "10.1080/15309576.2026.2775646",
+          "is_editorial": false,
+          "journal": "Public Performance & Management Review",
+          "journal_short": "PPMR",
+          "method": "질적연구",
+          "method_detail": "fsQCA 구성분석",
+          "pa_related": true,
+          "publication_date": "2026-12-15",
+          "stable_id": "doi:10.1080/15309576.2026.2775646",
+          "summary_basis": "abstract",
+          "summary_ko": "네덜란드 지방자치단체의 성인 문해력 문제를 다룬 22개 collaborative performance summit에서 collaborative diversity, facilitative leadership, 기존 strategic·operational consensus가 집단학습을 촉진하는 조건을 fsQCA로 분석했다. 높은 collaborative diversity가 strategic learning으로 이어지려면 높은 facilitative leadership과 초기 consensus가 함께 필요했고, 낮은 collaborative diversity는 consensus의 양상과 함께 operational learning의 반복 조건으로 나타났다.",
+          "title": "Making the Most of a Crowd: The Strict Conditions Under Which Collaborative Diversity Facilitates Learning Through Collaborative Performance Summits",
+          "topic_area": "공공관리·성과",
+          "url": "https://doi.org/10.1080/15309576.2026.2775646"
+        },
+        {
+          "abstract": "This study examines how organizational purpose is constructed across hierarchical positions in a hybrid public organization. Drawing on sensemaking theory, publicness, and institutional hybridity, it analyzes open-ended responses from managers and non-managerial employees at CECOSAM, a municipally owned cemetery and funeral services organization in Spain. This deathcare setting involves emotional labor, relational demands, and features associated with dirty work. Qualitative coding is organized around four analytical perspectives—stated organizational identity, purpose enactment, legitimacy narratives, and aspirational projection—and complemented by exploratory Fisher’s exact tests comparing thematic prevalence. Findings reveal partial purpose alignment: both groups share meanings concerning public service, respect, dignity, and humane care, while differing in the prevalence and narrative elaboration of themes involving efficiency, sustainability, employment, institutional relationships, competition, political uncertainty, and recognition. These differences do not imply incompatible understandings of organizational purpose. Instead, they suggest that shared institutional and normative foundations coexist with differentiated narrative emphases across organizational positions. The study conceptualizes this pattern as shared but stratified organizational purpose, showing how a distinctive public-service context provides common interpretive reference points without ensuring uniform meaning. It contributes to public management research by distinguishing shared purpose from interpretive uniformity.",
+          "abstract_source": "OpenAlex",
+          "ai_related": false,
+          "author_affiliations": {
+            "Belén Gutiérrez-Villar": [
+              "University Loyola Andalucía"
+            ],
+            "Horacio Molina-Sánchez": [
+              "University Loyola Andalucía"
+            ],
+            "Rosa Melero-Bolaños": [
+              "University Loyola Andalucía"
+            ]
+          },
+          "authors": [
+            "Belén Gutiérrez-Villar",
+            "Rosa Melero-Bolaños",
+            "Horacio Molina-Sánchez"
+          ],
+          "constructs": [
+            "Sensemaking",
+            "Institutional Hybridity"
+          ],
+          "doi": "10.1080/15309576.2026.2777995",
+          "is_editorial": false,
+          "journal": "Public Performance & Management Review",
+          "journal_short": "PPMR",
+          "method": "질적연구",
+          "method_detail": "개방형 응답 코딩",
+          "pa_related": true,
+          "publication_date": "2026-12-15",
+          "stable_id": "doi:10.1080/15309576.2026.2777995",
+          "summary_basis": "abstract",
+          "summary_ko": "스페인의 지방자치단체 소유 장례·묘지 서비스 조직 CECOSAM에서 관리자와 비관리직 직원이 조직 목적을 어떻게 구성하는지, 개방형 응답에 대한 질적 코딩과 탐색적 Fisher의 정확검정으로 분석했다. 두 집단은 공공서비스, 존중, 존엄, 인간적 돌봄의 의미를 공유했지만 효율성, 지속가능성, 고용, 기관 관계, 경쟁, 정치적 불확실성, 인정에 대한 서사적 강조는 달랐으며, 이를 ‘공유되지만 층화된 조직 목적’으로 개념화했다.",
+          "title": "Shared but Stratified: Organizational Purpose in a Hybrid Public Organization",
+          "topic_area": "공공관리·성과",
+          "url": "https://doi.org/10.1080/15309576.2026.2777995"
+        }
+      ],
+      "status": "prepared"
     }
   },
+  "pending": {},
   "skipped": {
     "doi:10.1002/pam.70127": {
       "checked_at": "2026-12-04T12:00:36.013111+00:00",
