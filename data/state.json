@@ -43962,9 +43962,453 @@
       ],
       "sent_at": "2026-12-16T12:06:13.188152+00:00",
       "status": "sent"
+    },
+    "2026-12-17-16e6ba48346687bf": {
+      "created_at": "2026-12-17T12:00:34.398086+00:00",
+      "idempotency_key": "pa-journal-digest-2026-12-17-16e6ba48346687bf",
+      "items": [
+        {
+          "abstract": "Certifications confer recognition and facilitate access to resources critical for innovation. The behavioral theory of the firm suggests that these resources create slack that encourages exploration beyond firms’ established knowledge bases. Yet, retaining certification often requires periodic demonstrations of compliance. Drawing on institutional theory, we argue that these recurring obligations create conformity pressure that reorients technological search away from uncertain exploration and toward projects that yield timely, verifiable evidence of compliance. Difference-in-differences evidence from China’s High and New-Technology Enterprise program, complemented by interviews, shows that obtaining certification reduces exploratory search. The reduction is weaker among technologically prominent firms, whose cumulative record of contributions provides an alternative basis for recognized competence and weakens the pressure to conform. The reduction is stronger where certification is more prevalent, consistent with its role as a normative baseline. As certification diffuses, firms have less to gain from holding it but more to lose from failing to maintain it. More broadly, we identify maintenance obligations as a boundary condition on slack-search expectations. The direction of technological search depends not only on the resources firms obtain but also on the obligations governing continued access to them.",
+          "abstract_source": "OpenAlex",
+          "ai_related": false,
+          "author_affiliations": {
+            "Daxin Sun": [
+              "Nanjing University"
+            ],
+            "Shaker A. Zahra": [
+              "University of Minnesota"
+            ],
+            "Thiago J. Soares": [
+              "Insper"
+            ]
+          },
+          "authors": [
+            "Thiago J. Soares",
+            "Daxin Sun",
+            "Shaker A. Zahra"
+          ],
+          "constructs": [
+            "Institutional Theory",
+            "Slack Search"
+          ],
+          "doi": "10.5465/amj.2024.0600",
+          "is_editorial": false,
+          "journal": "Academy of Management Journal",
+          "journal_short": "AMJ",
+          "method": "준실험",
+          "method_detail": "이중차분",
+          "pa_related": false,
+          "publication_date": "2026-12-16",
+          "stable_id": "doi:10.5465/amj.2024.0600",
+          "summary_basis": "abstract",
+          "summary_ko": "중국 High and New-Technology Enterprise 인증이 기업의 기술 탐색 방향에 미치는 영향을 이중차분 분석과 인터뷰로 검토했다. 인증 획득은 탐색적 기술 탐색을 줄였고, 기술적으로 두드러진 기업에서는 감소폭이 작았으며 인증 보유가 널리 확산된 환경에서는 감소폭이 컸다.",
+          "title": "Innovation under Scrutiny: How Certifications Reorient Technological Search",
+          "topic_area": "거버넌스·협력",
+          "url": "https://doi.org/10.5465/amj.2024.0600"
+        },
+        {
+          "abstract": "Does the built environment shape voter participation in the democratic process? We use computer vision to learn how architecture and urban planning enter the “calculus of voting” in Mexico, where citizens are assigned to polling places with diverse characteristics. Applying a convolutional neural network to street-level and overhead imagery of polling places country-wide ( N ≈ 80 , 000 $ N\\approx 80,\\hskip-2pt 000 $ upper N almost equals 80,000 ), we show that building imagery is highly predictive of polling place-level voter turnout. We use explainable artificial intelligence approaches to unpack what visual features relate to turnout, identifying physical attributes that plausibly lowered context-specific civic barriers (including heat, insecurity, and an ongoing pandemic). Finally, we leverage the quasi-random assignment of prospective voters to polling places within precincts to test for an effect of the built environment on turnout in a causal discovery framework. The findings suggest that the built environment shapes inequalities in civic participation and demonstrate a promising approach to inductive inference from image data.",
+          "abstract_source": "Crossref",
+          "ai_related": false,
+          "author_affiliations": {
+            "ADITYA DASGUPTA": [
+              "University of California, Merced"
+            ],
+            "TESALIA RIZZO": [
+              "University of California, Merced"
+            ]
+          },
+          "authors": [
+            "TESALIA RIZZO",
+            "ADITYA DASGUPTA"
+          ],
+          "constructs": [
+            "Voter Turnout",
+            "Civic Participation"
+          ],
+          "doi": "10.1017/s0003055426102251",
+          "is_editorial": false,
+          "journal": "American Political Science Review",
+          "journal_short": "APSR",
+          "method": "준실험",
+          "method_detail": "준무작위 배정",
+          "pa_related": false,
+          "publication_date": "2026-12-17",
+          "stable_id": "doi:10.1017/s0003055426102251",
+          "summary_basis": "abstract",
+          "summary_ko": "멕시코 전역 약 8만 개 투표소의 거리 및 항공 이미지를 convolutional neural network로 분석해 건축·도시계획 특성이 투표소별 투표율과 어떻게 관련되는지 검토했다. 이미지가 투표율을 잘 예측했고, 설명가능한 인공지능 분석과 선거구 내 유권자의 준무작위 투표소 배정을 활용한 인과적 발견 분석에서 건축 환경이 폭염·불안·팬데믹 같은 맥락적 시민참여 장벽을 낮춰 투표율과 참여 불평등에 영향을 줄 가능성이 나타났다.",
+          "title": "Does the Built Environment Shape Voter Participation? Learning from Polling Place Imagery in Mexico",
+          "topic_area": "시민·민주성",
+          "url": "https://doi.org/10.1017/s0003055426102251"
+        },
+        {
+          "abstract": "Consumers tend to lack the ability to correctly estimate the quality of security software. In addition, they often exhibit risk compensation behavior, where, based on the perceived level of protection, they participate in value-adding activities which may be risky. This study analyzes the welfare implications of risk perceptions and risk compensation behavior in the information security market using a game-theoretic model. Our model features two types of consumers: optimistic consumers who perceive the quality of security software to be higher than the true quality, and pessimistic consumers who perceive software quality to be lower than the true quality. We find that an increase in bias (i.e., the disparity between the true quality and perceived quality of security software) is not necessarily harmful to society. Furthermore, there exist circumstances where society and consumers could be better off if the security software did not exist. Moreover, policy instruments such as the facilitation of consumer precautions against attacks may not necessarily benefit the consumers. These results contrast with the conventional wisdom and are crucially important in developing appropriate policies in this context.",
+          "abstract_source": "Crossref",
+          "ai_related": false,
+          "author_affiliations": {
+            "Hajime Shimao": [
+              "Santa Fe Institute, Other, Santa Fe, New Mexico, United States"
+            ],
+            "Hooman Hidaji": [
+              "Haskayne School of Business University of Calgary, Business Technology Management, Calgary, Canada"
+            ],
+            "Karthik Kannan": [
+              "University of Arizona Department of Management and Policy, MIS, Tucson, Arizona, United States"
+            ],
+            "Warut Khern-am-nuai": [
+              "McGill University, Desautels Faculty of Management, Montreal, Canada"
+            ]
+          },
+          "authors": [
+            "Hajime Shimao",
+            "Warut Khern-am-nuai",
+            "Hooman Hidaji",
+            "Karthik Kannan"
+          ],
+          "constructs": [
+            "Risk Compensation",
+            "Quality Uncertainty"
+          ],
+          "doi": "10.1287/isre.2024.1524",
+          "is_editorial": false,
+          "journal": "Information Systems Research",
+          "journal_short": "ISR",
+          "method": "이론/개념",
+          "method_detail": "게임이론 모형",
+          "pa_related": false,
+          "publication_date": "2026-12-17",
+          "stable_id": "doi:10.1287/isre.2024.1524",
+          "summary_basis": "abstract",
+          "summary_ko": "정보보안 시장에서 소비자의 보안 소프트웨어 품질 인식 편향과 위험보상 행동이 사회적 후생에 미치는 영향을 게임이론 모형으로 분석했다. 품질 인식의 편향이 커져도 사회에 반드시 해롭지는 않았고, 보안 소프트웨어가 없을 때 사회와 소비자의 후생이 더 높아지는 경우 तथा 소비자의 공격 대비를 촉진하는 정책이 소비자에게 반드시 이롭지 않은 경우가 나타났다.",
+          "title": "So You Think You are Safe? Implications of Quality Uncertainty in Security Software",
+          "topic_area": "거버넌스·협력",
+          "url": "https://doi.org/10.1287/isre.2024.1524"
+        },
+        {
+          "abstract": "ABSTRACT The Narrative Policy Framework (NPF) has advanced the empirical analysis of policy narratives and their relative effects, yet critiques persist regarding its limited attention to context and its inconsistent findings across studies. This study addresses these concerns by integrating the argument of bounded stories with a Bayesian approach to model how narrative elements function across differing issue‐setting frames. Using Ghana's energy crisis as a case study, we apply sentiment analysis to media coverage, assessing how narrative elements—character archetypes, policy solutions, and causal mechanisms—generate different affective cues across political, economic, and infrastructure frames. This Bayesian approach allows probabilistic estimation of narrative effects across contexts, offering a theoretically compatible and methodologically flexible tool for NPF research. Findings are consistent with the expectation that framing context conditions the relationship between narrative elements and sentiment, indicating that the same narrative elements produce measurably different affective tones depending on the frame in which they are embedded. These findings extend NPF's explanatory reach by specifying the theoretical role of context and advance its methodological toolkit by demonstrating context as a source of variation in policy narrative effects.",
+          "abstract_source": "Crossref",
+          "ai_related": false,
+          "author_affiliations": {
+            "Alex Osei‐Kojo": [
+              "Department of Political Science University of Tennessee, Knoxville Knoxville Tennessee USA"
+            ],
+            "Crystal Soderman": [
+              "University of Colorado, Denver, School of Public Affairs Denver Colorado USA"
+            ],
+            "Michael D. Jones": [
+              "Department of Political Science Clemson University Clemson South Carolina USA"
+            ],
+            "Rachel McGovern": [
+              "Department of Political Science Clemson University Clemson South Carolina USA"
+            ],
+            "Rebecca E. Bergee": [
+              "Office of Innovative Technologies University of Tennessee, Knoxville Knoxville Tennessee USA"
+            ]
+          },
+          "authors": [
+            "Rachel McGovern",
+            "Rebecca E. Bergee",
+            "Crystal Soderman",
+            "Michael D. Jones",
+            "Alex Osei‐Kojo"
+          ],
+          "constructs": [
+            "Narrative Policy Framework",
+            "Bounded Stories"
+          ],
+          "doi": "10.1111/psj.70187",
+          "is_editorial": false,
+          "journal": "Policy Studies Journal",
+          "journal_short": "PSJ",
+          "method": "혼합방법론",
+          "method_detail": "감성분석·베이지안",
+          "pa_related": false,
+          "publication_date": "2026-12-16",
+          "stable_id": "doi:10.1111/psj.70187",
+          "summary_basis": "abstract",
+          "summary_ko": "가나의 에너지 위기 보도를 대상으로, 정치·경제·인프라 프레임에 따라 서사 요소인 인물 원형, 정책 해법, 인과 메커니즘이 감정 신호에 미치는 효과가 달라지는지 베이지안 접근과 감성분석으로 추정했다. 같은 서사 요소도 내재된 프레임에 따라 서로 다른 정서적 톤을 산출해, 프레임 맥락이 서사 요소와 감정의 관계를 조건화하는 것으로 나타났다.",
+          "title": "Bayesian Inference of Bounded Stories: Analyzing the Effects of Narratives Across Media Frames",
+          "topic_area": "정책과정",
+          "url": "https://doi.org/10.1111/psj.70187"
+        },
+        {
+          "abstract": "ABSTRACT Low consumption of vegetables is a pressing public health concern, but is often not a pressing food policy issue. This two‐country comparative case‐study uses the Multiple Streams Framework to analyze documentary, network, and interview data to understand the readiness of Benin and Mali for food system policy change. Both countries already have a significant amount of relevant policy split across multiple sectors, but in both countries there is a lack of explicit consideration of supporting domestic vegetable consumption. In the problem stream, a multiplicity of issues exists, but none compelling alone; a variety of problem framings fracture feedback to government; and a range of events focuses attention on other food policy problems. In the policy stream, the policy network is dominated by agriculture ministries without clear links to health issues; and a wide range of policy solutions is proposed but with little coherence and a lack of resources. In the politics stream, there is a lack of public salience, but a range of interest groups; and though food security is a high priority, vegetable‐rich diets do not feature strongly. These findings have implications for supporting healthy diet policy, and for understanding food policy through theory.",
+          "abstract_source": "Crossref",
+          "ai_related": false,
+          "author_affiliations": {
+            "Benoit Govoeyi": [
+              "World Vegetable Centre Bamako Mali"
+            ],
+            "Jody Harris": [
+              "World Vegetable Centre Bangkok Thailand",
+              "Food Equity Centre Institute of Development Studies Brighton UK"
+            ],
+            "Nestor Alokpai": [
+              "School of Rural Sociology and Agricultural Extension National University of Agriculture Sakété Benin"
+            ]
+          },
+          "authors": [
+            "Jody Harris",
+            "Nestor Alokpai",
+            "Benoit Govoeyi"
+          ],
+          "constructs": [
+            "Multiple Streams Framework",
+            "Policy Streams"
+          ],
+          "doi": "10.1111/psj.70185",
+          "is_editorial": false,
+          "journal": "Policy Studies Journal",
+          "journal_short": "PSJ",
+          "method": "질적연구",
+          "method_detail": "비교 사례연구",
+          "pa_related": false,
+          "publication_date": "2026-12-16",
+          "stable_id": "doi:10.1111/psj.70185",
+          "summary_basis": "abstract",
+          "summary_ko": "Benin과 Mali가 채소의 국내 소비를 지원하는 식품체계 정책 변화에 얼마나 준비되어 있는지 Multiple Streams Framework로 분석했다. 문서, 정책 네트워크, 인터뷰 자료를 비교한 결과, 관련 정책은 여러 부문에 분산되어 있었지만 국내 채소 소비를 명시적으로 다루지 않았고, 문제 인식의 분절, 농업부처 중심의 정책 네트워크, 자원 부족, 낮은 대중적 주목도 때문에 정책 변화의 준비도가 제한적으로 나타났다.",
+          "title": "Problems, Policies and Politics: How Ready Are Benin and Mali for Policy Change in Support of Vegetables for Healthy Diets?",
+          "topic_area": "정책과정",
+          "url": "https://doi.org/10.1111/psj.70185"
+        },
+        {
+          "abstract": "ABSTRACT Environmental justice has become a central topic in environmental governance and policy. Specifically, efforts to increase procedural environmental justice have led policymakers to increase the diversity of participation in decision‐making processes. In California, the Sustainable Groundwater Management Act explicitly requires local decision makers to consider the interests of disadvantaged communities (DACs). This research evaluates the extent of DAC participation by extracting policy networks from the text of basin‐level sustainability plans. We use natural language processing tools to measure the policy networks in 117 local groundwater management plans. Drawing on participatory governance theory, we analyze the extent to which communities are positioned in the networks under three measures of participation: participant selection, communication intensity, and influence. We find no evidence of differences on DAC or income status alone; however, unincorporated communities are less likely to be included in plans, have fewer connections, and are farther from governing agencies than incorporated communities. These results motivate an understanding of disadvantage in collaborative governance that is related to a lack of institutional capacity, not just socio‐economic status.",
+          "abstract_source": "Crossref",
+          "ai_related": false,
+          "author_affiliations": {
+            "Aaron Guerra": [
+              "Department of Environmental Science and Policy University of California, Davis Davis California USA"
+            ],
+            "Elise Zufall": [
+              "Department of Environmental Science and Policy University of California, Davis Davis California USA"
+            ],
+            "Mark Lubell": [
+              "Department of Environmental Science and Policy University of California, Davis Davis California USA"
+            ],
+            "Tyler A. Scott": [
+              "Department of Environmental Science and Policy University of California, Davis Davis California USA"
+            ]
+          },
+          "authors": [
+            "Aaron Guerra",
+            "Elise Zufall",
+            "Mark Lubell",
+            "Tyler A. Scott"
+          ],
+          "constructs": [
+            "Participatory Governance",
+            "Environmental Justice"
+          ],
+          "doi": "10.1111/psj.70184",
+          "is_editorial": false,
+          "journal": "Policy Studies Journal",
+          "journal_short": "PSJ",
+          "method": "혼합방법론",
+          "method_detail": "텍스트 네트워크 분석",
+          "pa_related": true,
+          "publication_date": "2026-12-16",
+          "stable_id": "doi:10.1111/psj.70184",
+          "summary_basis": "abstract",
+          "summary_ko": "캘리포니아 117개 지역 지하수 관리계획의 텍스트에서 정책 네트워크를 추출하고, 참여자 선정·소통 강도·영향력 기준으로 불리한 공동체(DAC)의 참여를 분석했다. DAC 여부나 소득 수준만으로는 차이가 나타나지 않았지만, 비편입 공동체는 편입 공동체보다 계획에 포함될 가능성이 낮고 연결이 적으며 관리기관에서 더 멀리 위치한 것으로 나타났다.",
+          "title": "The Participation of Disadvantaged Communities in Groundwater Governance Networks",
+          "topic_area": "거버넌스·협력",
+          "url": "https://doi.org/10.1111/psj.70184"
+        },
+        {
+          "abstract": "ABSTRACT This paper examines how network position attributes affect heterogeneous urban environmental innovation, and how local government competition moderates these relationships. Relying on a panel dataset of environmental innovation collaboration among 201 Chinese cities, the results reveal that cities in more favorable network positions achieve significantly greater exploitative environmental innovation, whereas the effects on exploratory environmental innovation are insignificant. Moreover, local government competition negatively moderates these relationships. The competition slows exploitative environmental innovation in cities that occupy dominant network positions with higher degree and betweenness centralities. We recommend that cities with positional advantages take the lead in high‐investment, high‐risk collaborative initiatives for urban exploratory environmental innovation, thereby fostering healthy intergovernmental competition to advance more resilient green development and environmental governance.",
+          "abstract_source": "Crossref",
+          "ai_related": false,
+          "author_affiliations": {
+            "Guimin Zheng": [
+              "Department of Political Science Iowa State University Ames Iowa USA"
+            ],
+            "Hongtao Yi": [
+              "Askew School of Public Administration and Policy Florida State University Tallahassee Florida USA"
+            ],
+            "Lei Li": [
+              "College of Management and Economics Tianjin University Tianjin China"
+            ],
+            "Shaojun Ma": [
+              "School of International Education Tianjin University Tianjin China"
+            ],
+            "Xiaoyu Ma": [
+              "College of Management and Economics Tianjin University Tianjin China"
+            ]
+          },
+          "authors": [
+            "Shaojun Ma",
+            "Xiaoyu Ma",
+            "Lei Li",
+            "Guimin Zheng",
+            "Hongtao Yi"
+          ],
+          "constructs": [
+            "Network Position",
+            "Local Government Competition"
+          ],
+          "doi": "10.1111/padm.70104",
+          "is_editorial": false,
+          "journal": "Public Administration",
+          "journal_short": "PA",
+          "method": "준실험",
+          "method_detail": "도시 패널분석",
+          "pa_related": true,
+          "publication_date": "2026-12-16",
+          "stable_id": "doi:10.1111/padm.70104",
+          "summary_basis": "abstract",
+          "summary_ko": "201개 중국 도시의 환경혁신 협력 패널 자료로 네트워크 위치가 활용적·탐색적 환경혁신에 미치는 영향과 지방정부 경쟁의 조절효과를 분석했다. 유리한 네트워크 위치는 활용적 환경혁신을 높였지만 탐색적 환경혁신에는 유의한 영향이 없었고, 지방정부 경쟁은 높은 연결중심성과 매개중심성을 가진 도시의 활용적 환경혁신을 둔화시켰다.",
+          "title": "Network Position and Urban Environmental Innovation: The Moderating Role of Local Government Competition",
+          "topic_area": "지방·도시",
+          "url": "https://doi.org/10.1111/padm.70104"
+        },
+        {
+          "abstract": "Over the last thirty years, Participatory Budgeting has gained global prominence as a method for enhancing citizen participation in public decision-making and resource allocation. However, facilitating this participation and ensuring public value creation outcomes present significant challenges. In this research, we conducted a qualitative study of the OmaStadi participatory budgeting process in the city of Helsinki, Finland, specifically focusing on public servants’ perspectives. Our findings show that while participatory budgeting aligns conceptually with the outcomes championed by public value creation theory, in practice, value creation barriers impede its capacity to create public value. These barriers typically arise in the transition from sourcing of citizen initiatives to actual implementation. The results offer scholars and practitioners insights for reimagining and assessing participatory budgeting, and they also explain why public management practices from the Global South do not always translate smoothly to the Global North.",
+          "abstract_source": "OpenAlex",
+          "ai_related": false,
+          "author_affiliations": {
+            "Lobna Hassan": [
+              "LUT University"
+            ],
+            "Mikko Vesa": [
+              "Hanken School of Economics"
+            ],
+            "Rakshya Bhattarai": [
+              "Hanken School of Economics"
+            ]
+          },
+          "authors": [
+            "Rakshya Bhattarai",
+            "Mikko Vesa",
+            "Lobna Hassan"
+          ],
+          "constructs": [
+            "Participatory Budgeting",
+            "Public Value"
+          ],
+          "doi": "10.1080/14719037.2026.2779299",
+          "is_editorial": false,
+          "journal": "Public Management Review",
+          "journal_short": "PMR",
+          "method": "질적연구",
+          "method_detail": "사례연구",
+          "pa_related": true,
+          "publication_date": "2026-12-16",
+          "stable_id": "doi:10.1080/14719037.2026.2779299",
+          "summary_basis": "abstract",
+          "summary_ko": "핀란드 헬싱키시 OmaStadi 참여예산 과정에서 공무원이 인식한 공공가치 창출의 장벽을 질적 연구로 분석했다. 시민 제안을 수렴한 뒤 실제 집행으로 전환하는 과정에서 장벽이 발생해 참여예산의 공공가치 창출을 제한하는 것으로 나타났으며, 글로벌 사우스의 공공관리 관행이 글로벌 노스에 원활히 적용되지 않는 이유도 설명했다.",
+          "title": "Through the public servants’ eyes: perceptions of value creation barriers in participatory budgeting",
+          "topic_area": "거버넌스·협력",
+          "url": "https://doi.org/10.1080/14719037.2026.2779299"
+        },
+        {
+          "abstract": "Evidence-based policymaking (EBPM) scholarship remains predominantly Western-centric, with limited insight into how evidence shapes decisions in non-western contexts. This study examines China’s Social Stability Risk Assessment (SSRA) system to ask why decision-makers adopt evidence in some instances but disregard it in others. We propose a typology crossing evidence quality, with utilization, yielding four modes: Symbolic, Procedural, Authoritative and Collaborative. Using document analysis and semi-structured interviews across four cases, we identify three institutional conditions, alongside evidence narrative techniques, collectively determining which mode prevails. The framework contributes a diagnostic tool for analysing evidence–policy dynamics beyond the Western democratic paradigm.",
+          "abstract_source": "OpenAlex",
+          "ai_related": false,
+          "author_affiliations": {
+            "Boya Gao": [
+              "The Chinese University of Hong Kong"
+            ],
+            "Qiangbin Li": [
+              "Sichuan University"
+            ],
+            "Yanwei Li": [
+              "Shandong University"
+            ]
+          },
+          "authors": [
+            "Boya Gao",
+            "Yanwei Li",
+            "Qiangbin Li"
+          ],
+          "constructs": [
+            "Evidence Quality",
+            "Evidence Utilization"
+          ],
+          "doi": "10.1080/14719037.2026.2770851",
+          "is_editorial": false,
+          "journal": "Public Management Review",
+          "journal_short": "PMR",
+          "method": "질적연구",
+          "method_detail": "문서분석·인터뷰",
+          "pa_related": true,
+          "publication_date": "2026-12-16",
+          "stable_id": "doi:10.1080/14719037.2026.2770851",
+          "summary_basis": "abstract",
+          "summary_ko": "중국의 Social Stability Risk Assessment(SSRA) 시스템에서 정책결정자가 어떤 경우에 증거를 채택하고 어떤 경우에 무시하는지 문서분석과 네 사례의 반구조화 인터뷰로 살폈다. 증거의 질과 활용을 교차한 네 가지 방식(Symbolic, Procedural, Authoritative, Collaborative)을 제시하고, 세 가지 제도적 조건과 증거 서사 기법이 어느 방식이 나타나는지를 함께 결정한다고 밝혔다.",
+          "title": "What makes evidence valued by policymakers? The case of SSRA system influence on decision-making process in China",
+          "topic_area": "정책과정",
+          "url": "https://doi.org/10.1080/14719037.2026.2770851"
+        },
+        {
+          "abstract": "Abstract Research Summary Abductive mixed‐methods research is expanding rapidly, yet practical guidance remains limited. We address this gap. Through a review of mixed‐methods abductive studies, we reveal alternative pathways that abductive researchers follow when using mixed methods. We then suggest guiding principles to help researchers make deliberate choices across different stages of abduction. We contribute by outlining several viable approaches to abductive research in strategic management, and by providing researchers with a set of practical tools and guidelines when engaging in such research. Managerial Summary More researchers are combining different research methods with abductive reasoning, but there is not much practical advice on how to do this well. We help fill this gap. By reviewing studies that use this approach, we identified different ways researchers can combine methods during abductive research. We then offer guiding principles to help researchers make intentional decisions at each stage of their work. Our main contribution is mapping out several practical approaches to abductive research.",
+          "abstract_source": "Crossref",
+          "ai_related": false,
+          "author_affiliations": {
+            "Christopher B. Bingham": [
+              "Kenan‐Flagler Business School University of North Carolina at Chapel Hill Chapel Hill North Carolina USA"
+            ],
+            "Travis Howell": [
+              "W.P. Carey School of Business Arizona State University Tempe Arizona USA"
+            ]
+          },
+          "authors": [
+            "Christopher B. Bingham",
+            "Travis Howell"
+          ],
+          "constructs": [
+            "Abductive Research",
+            "Mixed Methods"
+          ],
+          "doi": "10.1002/smj.70148",
+          "is_editorial": false,
+          "journal": "Strategic Management Journal",
+          "journal_short": "SMJ",
+          "method": "이론/개념",
+          "method_detail": "문헌 검토",
+          "pa_related": false,
+          "publication_date": "2026-12-16",
+          "stable_id": "doi:10.1002/smj.70148",
+          "summary_basis": "abstract",
+          "summary_ko": "혼합방법을 활용한 귀납적 연구가 어떤 경로를 따르는지 관련 연구들을 검토해 유형화하고, 귀납의 각 단계에서 방법을 선택할 때 적용할 지침을 제안했다. 검토 결과 전략경영에서 활용 가능한 여러 접근과 실천 도구를 제시했다.",
+          "title": "Using mixed methods in abductive research",
+          "topic_area": "행정이론·윤리",
+          "url": "https://doi.org/10.1002/smj.70148"
+        }
+      ],
+      "status": "prepared"
     }
   },
-  "pending": {},
+  "pending": {
+    "doi:10.1080/15309576.2026.2776262": {
+      "first_seen_at": "2026-12-17T12:00:34.398086+00:00",
+      "item": {
+        "author_affiliations": {
+          "Don S. Lee": [
+            "Korea University"
+          ],
+          "Eunji Oh": [
+            "Korea University"
+          ],
+          "Soonae Park": [
+            "Seoul National University"
+          ]
+        },
+        "authors": [
+          "Eunji Oh",
+          "Don S. Lee",
+          "Soonae Park"
+        ],
+        "doi": "10.1080/15309576.2026.2776262",
+        "journal": "Public Performance & Management Review",
+        "journal_short": "PPMR",
+        "publication_date": "2026-12-17",
+        "stable_id": "doi:10.1080/15309576.2026.2776262",
+        "title": "Leadership Capacity and Civil Servants’ Entrepreneurial Attitudes in Local Governments",
+        "url": "https://doi.org/10.1080/15309576.2026.2776262"
+      },
+      "last_checked_at": "2026-12-17T12:00:34.398086+00:00"
+    }
+  },
   "skipped": {
     "doi:10.1002/pam.70127": {
       "checked_at": "2026-12-04T12:00:36.013111+00:00",
