@@ -3360,6 +3360,14 @@
       "sent_at": "2026-12-15T12:06:26.098474+00:00",
       "title": "Who Partners with Whom Under Hierarchy? Rethinking Partner Selection in Interjurisdictional Cooperation"
     },
+    "doi:10.1080/15309576.2026.2775644": {
+      "batch_id": "2026-12-18-ed8a593d359e2c6b",
+      "doi": "10.1080/15309576.2026.2775644",
+      "journal": "Public Performance & Management Review",
+      "publication_date": "2026-12-17",
+      "sent_at": "2026-12-18T12:05:57.504576+00:00",
+      "title": "Privacy over convenience: The limited impact of administrative burdens on public attitudes toward government use of personal data"
+    },
     "doi:10.1080/15309576.2026.2775646": {
       "batch_id": "2026-12-16-5def5ccff7f6ea83",
       "doi": "10.1080/15309576.2026.2775646",
@@ -3368,6 +3376,14 @@
       "sent_at": "2026-12-16T12:06:13.188152+00:00",
       "title": "Making the Most of a Crowd: The Strict Conditions Under Which Collaborative Diversity Facilitates Learning Through Collaborative Performance Summits"
     },
+    "doi:10.1080/15309576.2026.2776262": {
+      "batch_id": "2026-12-18-ed8a593d359e2c6b",
+      "doi": "10.1080/15309576.2026.2776262",
+      "journal": "Public Performance & Management Review",
+      "publication_date": "2026-12-17",
+      "sent_at": "2026-12-18T12:05:57.504576+00:00",
+      "title": "Leadership Capacity and Civil Servants’ Entrepreneurial Attitudes in Local Governments"
+    },
     "doi:10.1080/15309576.2026.2777995": {
       "batch_id": "2026-12-16-5def5ccff7f6ea83",
       "doi": "10.1080/15309576.2026.2777995",
@@ -3375,6 +3391,14 @@
       "publication_date": "2026-12-15",
       "sent_at": "2026-12-16T12:06:13.188152+00:00",
       "title": "Shared but Stratified: Organizational Purpose in a Hybrid Public Organization"
+    },
+    "doi:10.1080/15309576.2026.2779204": {
+      "batch_id": "2026-12-18-ed8a593d359e2c6b",
+      "doi": "10.1080/15309576.2026.2779204",
+      "journal": "Public Performance & Management Review",
+      "publication_date": "2026-12-17",
+      "sent_at": "2026-12-18T12:05:57.504576+00:00",
+      "title": "Embedded Innovation: A Configurational Analysis of Contextually Grounded Anti-Corruption Strategies"
     },
     "doi:10.1086/735504": {
       "batch_id": "2026-10-01-6dbca5bf4d57c8e5",
@@ -3871,6 +3895,14 @@
       "publication_date": "2026-10-29",
       "sent_at": "2026-10-30T12:57:46.401127+00:00",
       "title": "Every Mile Counts: Geographical Distance as Administrative Burden in Intellectual Property Services"
+    },
+    "doi:10.1093/jopart/muag039": {
+      "batch_id": "2026-12-18-ed8a593d359e2c6b",
+      "doi": "10.1093/jopart/muag039",
+      "journal": "Journal of Public Administration Research and Theory",
+      "publication_date": "2026-12-17",
+      "sent_at": "2026-12-18T12:05:57.504576+00:00",
+      "title": "Merit and the Tyranny of Friends: Experimental Evidence on Managerial Selection across Three Types of Bureaucracy"
     },
     "doi:10.1093/jopart/muag040": {
       "batch_id": "2026-11-02-7299e97b392d6b08",
@@ -6071,6 +6103,14 @@
       "publication_date": "2026-11-20",
       "sent_at": "2026-11-20T15:34:57.899643+00:00",
       "title": "The Urban Politics of Homelessness Management: Municipal Decision-Making and Spatial Displacement"
+    },
+    "doi:10.1177/02750740261518184": {
+      "batch_id": "2026-12-18-ed8a593d359e2c6b",
+      "doi": "10.1177/02750740261518184",
+      "journal": "The American Review of Public Administration",
+      "publication_date": "2026-12-18",
+      "sent_at": "2026-12-18T12:05:57.504576+00:00",
+      "title": "A Theory of Contagion Effects in Representative Bureaucracy: Active Representation by the Unrepresentative"
     },
     "doi:10.1177/0734371x261478777": {
       "batch_id": "2026-08-31-16eaf574577d5f58",
@@ -44653,7 +44693,8 @@
           "url": "https://doi.org/10.1177/02750740261518184"
         }
       ],
-      "status": "prepared"
+      "sent_at": "2026-12-18T12:05:57.504576+00:00",
+      "status": "sent"
     }
   },
   "pending": {
