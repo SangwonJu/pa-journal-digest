@@ -44457,37 +44457,444 @@
       ],
       "sent_at": "2026-12-17T12:06:52.105596+00:00",
       "status": "sent"
+    },
+    "2026-12-18-ed8a593d359e2c6b": {
+      "created_at": "2026-12-18T12:00:38.113558+00:00",
+      "idempotency_key": "pa-journal-digest-2026-12-18-ed8a593d359e2c6b",
+      "items": [
+        {
+          "abstract": "Abstract What determines who gets selected for managerial positions in local government? Despite formal merit systems predominating across advanced democracies, micro-level experimental evidence on actual selection behavior at the local level remains scarce. We address this gap with a conjoint survey experiment with 9,381 local civil servants in Spain (Legalistic), Japan (Weberian), and Sweden (Liberal) — three countries representing distinct bureaucratic types in Dahlström and Lapuente's (2022) framework. Results indicate that merit criteria significantly matter for the selection of public managers across all three settings; yet non-merit factors also shape selection outcomes in varied and often counterintuitive ways: political connections increase selection probability in Spain and Japan but reduce it in Sweden; internal connections advantage insiders across all three settings, most strongly in Japan; female candidates show positive or neutral effects across three countries; ethnic minority candidates are disadvantaged in Spain but advantaged in Sweden. These findings make a theoretical contribution by providing the first cross-national experimental evidence on the relative importance of merit, connections, and demographic characteristics in bureaucratic advancement, and on the extent to which macro-level institutional classifications are associated with this local-level behavior.",
+          "abstract_source": "Crossref",
+          "ai_related": false,
+          "author_affiliations": {
+            "Kohei Suzuki": [
+              "Leiden University Institute of Public Administration, Faculty of Governance and Global Affairs, ,"
+            ],
+            "Sofia Axelsson": [
+              "University of Gothenburg Department of Political Science, ,"
+            ],
+            "Victor Lapuente Gine": [
+              "University of Gothenburg, Sweden and Banco de España, DG Economics Department of Political Science, ,"
+            ]
+          },
+          "authors": [
+            "Victor Lapuente Gine",
+            "Kohei Suzuki",
+            "Sofia Axelsson"
+          ],
+          "constructs": [
+            "Meritocracy",
+            "Bureaucracy"
+          ],
+          "doi": "10.1093/jopart/muag039",
+          "is_editorial": false,
+          "journal": "Journal of Public Administration Research and Theory",
+          "journal_short": "JPART",
+          "method": "실험",
+          "method_detail": "conjoint 설문 실험",
+          "pa_related": true,
+          "publication_date": "2026-12-17",
+          "stable_id": "doi:10.1093/jopart/muag039",
+          "summary_basis": "abstract",
+          "summary_ko": "스페인, 일본, 스웨덴의 지방공무원 9,381명을 대상으로 conjoint 설문 실험을 실시해 지방정부 관리직 선발에서 능력주의와 연줄 및 인구학적 특성이 작동하는 방식을 비교했다. 능력 기준은 세 나라 모두에서 유의했지만, 정치적 연줄은 스페인과 일본에서 선발 가능성을 높이고 스웨덴에서는 낮췄으며, 내부 연줄은 세 나라 모두에서 내부자에게 유리했고 성별·민족에 따른 효과는 국가별로 달랐다.",
+          "title": "Merit and the Tyranny of Friends: Experimental Evidence on Managerial Selection across Three Types of Bureaucracy",
+          "topic_area": "조직·인사",
+          "url": "https://doi.org/10.1093/jopart/muag039"
+        },
+        {
+          "abstract": "This study introduces the concept of “embedded innovation”, defined as public sector innovation that is closely aligned with local institutional and social contexts. Rather than pursuing change for its own sake, embedded innovation emphasizes contextual relevance of public sector reforms. Specifically, the study examines how different configurations of temporal and spatial conditions influence the intensity of anti-corruption innovation, defined as the extent to which an initiative changes or extends established practices. Drawing on 47 innovative anti-corruption measures taken by Hong Kong’s Independent Commission Against Corruption (ICAC) and employing qualitative comparative analysis (QCA), the study identifies six configurational pathways leading to high- or low-intensity innovation, each reflecting a distinct combination of contextual conditions. The findings reveal the mechanisms and contexts that make public sector innovation not only feasible but also appropriate. They indicate that the scope and strength of innovation are determined not by the novelty of the ideas and practices themselves, but by their fit with the institutional and social context in which they are implemented. By highlighting the importance of contextual alignment, the study advances the understanding of embedded innovation as a foundation for resilient public management and effective administrative performance in evolving social environments.",
+          "abstract_source": "OpenAlex",
+          "ai_related": false,
+          "author_affiliations": {
+            "Hanyu Xiao": [
+              "The Education University of Hong Kong"
+            ],
+            "Sunny L. Yang": [
+              "Sun Yat-sen University"
+            ],
+            "Ting Gong": [
+              "Fudan University",
+              "City University of Hong Kong"
+            ]
+          },
+          "authors": [
+            "Sunny L. Yang",
+            "Hanyu Xiao",
+            "Ting Gong"
+          ],
+          "constructs": [
+            "Embedded Innovation",
+            "Anti-Corruption Innovation"
+          ],
+          "doi": "10.1080/15309576.2026.2779204",
+          "is_editorial": false,
+          "journal": "Public Performance & Management Review",
+          "journal_short": "PPMR",
+          "method": "혼합방법론",
+          "method_detail": "질적비교분석",
+          "pa_related": true,
+          "publication_date": "2026-12-17",
+          "stable_id": "doi:10.1080/15309576.2026.2779204",
+          "summary_basis": "abstract",
+          "summary_ko": "홍콩 염정공서(ICAC)가 시행한 47개 반부패 혁신 조치를 대상으로, 시간적·공간적 조건의 결합이 혁신 강도에 미치는 경로를 질적비교분석(QCA)으로 검토했다. 여섯 가지 조합 경로가 고강도 또는 저강도 혁신으로 이어졌으며, 혁신의 범위와 강도는 아이디어의 새로움보다 실행되는 제도·사회적 맥락과의 적합성에 따라 달라졌다.",
+          "title": "Embedded Innovation: A Configurational Analysis of Contextually Grounded Anti-Corruption Strategies",
+          "topic_area": "거버넌스·협력",
+          "url": "https://doi.org/10.1080/15309576.2026.2779204"
+        },
+        {
+          "abstract": "A growing number of studies of policy entrepreneurship focus on how local bureaucrats are motivated to have entrepreneurial attitudes beyond being mere policy implementers. However, systematic research on how leadership characteristics of local government leaders shape these attitudes is still limited. To fill this gap, we identify various factors, both objective and subjective, that measure leadership capacity and examine their impact on local government employees’ entrepreneurial attitudes. We leverage a novel survey experiment, based on indirect questioning methods, with a representative sample of more than 2,000 bureaucrats from all local governments in South Korea. The results of our analysis show that, while both objective and subjective measures of local government heads’ leadership capacity are effective, there are clear discrepancies in their substantive effects on local bureaucrats’ entrepreneurial attitudes. Our findings shed light not only on the importance of leadership roles but also on the necessity of measuring these characteristics from different perspectives to better understand to what extent leadership matters.",
+          "abstract_source": "OpenAlex",
+          "ai_related": false,
+          "author_affiliations": {
+            "Don S. Lee": [
+              "Korea University"
+            ],
+            "Eunji Oh": [
+              "Korea University"
+            ],
+            "Soonae Park": [
+              "Seoul National University"
+            ]
+          },
+          "authors": [
+            "Eunji Oh",
+            "Don S. Lee",
+            "Soonae Park"
+          ],
+          "constructs": [
+            "Leadership Capacity",
+            "Entrepreneurial Attitudes"
+          ],
+          "doi": "10.1080/15309576.2026.2776262",
+          "is_editorial": false,
+          "journal": "Public Performance & Management Review",
+          "journal_short": "PPMR",
+          "method": "실험",
+          "method_detail": "설문 실험",
+          "pa_related": true,
+          "publication_date": "2026-12-17",
+          "stable_id": "doi:10.1080/15309576.2026.2776262",
+          "summary_basis": "abstract",
+          "summary_ko": "한국 지방정부 전체에서 표집한 2,000명 이상의 관료를 대상으로 간접질문을 활용한 설문 실험을 실시해 지방정부 수장의 리더십 역량이 공무원의 기업가적 태도에 미치는 영향을 분석했다. 객관적·주관적 리더십 역량 측정치는 모두 기업가적 태도와 관련됐지만, 실질적 효과의 크기에는 뚜렷한 차이가 나타났다.",
+          "title": "Leadership Capacity and Civil Servants’ Entrepreneurial Attitudes in Local Governments",
+          "topic_area": "조직·인사",
+          "url": "https://doi.org/10.1080/15309576.2026.2776262"
+        },
+        {
+          "abstract": "New digital era models of government personal data use could reduce the administrative burdens on public service users by automatically identifying their eligibility for a benefit, fueling chatbot service agents, or reducing the number of times personal information is shared with government programs. Individuals may nonetheless reject these data uses given they rely on the state having new ways to access and use their personal data. This research tests how the experience or anticipation of burdens affects attitudes toward state collection and use of personal data through a population-based randomized survey set in Canada (n = 990). Respondents were either experimentally assigned or invited to select between completing a high- or low-burden fictional online housing benefits application. The high-burden task group was slightly less likely to exhibit confidence in the relevant program as a data steward. The majority of respondents actively chose a high burden design in order to retain control over their data, a phenomenon we label burden acceptance. We reveal a trust deficit that undermines the legitimacy of digital era public sector data reforms and which demonstrates that, counter to both burden tolerance and privacy paradox research, citizens will actively choose to accept burdens for themselves in a digital environment to protect their data privacy.",
+          "abstract_source": "OpenAlex",
+          "ai_related": false,
+          "author_affiliations": {
+            "Amanda Clarke": [
+              "Carleton University"
+            ],
+            "Faezeh Ataeizadeh": [
+              "Carleton University"
+            ],
+            "Étienne Charbonneau": [
+              "École nationale d’administration publique (ENAP)"
+            ]
+          },
+          "authors": [
+            "Amanda Clarke",
+            "Faezeh Ataeizadeh",
+            "Étienne Charbonneau"
+          ],
+          "constructs": [
+            "Administrative Burden",
+            "Data Privacy"
+          ],
+          "doi": "10.1080/15309576.2026.2775644",
+          "is_editorial": false,
+          "journal": "Public Performance & Management Review",
+          "journal_short": "PPMR",
+          "method": "서베이",
+          "method_detail": "설문 실험",
+          "pa_related": true,
+          "publication_date": "2026-12-17",
+          "stable_id": "doi:10.1080/15309576.2026.2775644",
+          "summary_basis": "abstract",
+          "summary_ko": "캐나다 성인 990명을 대상으로 고·저부담 주거급여 온라인 신청 과제를 무작위로 배정하거나 선택하게 해, 행정부담 경험·예상이 정부의 개인정보 수집·이용 태도에 미치는 영향을 설문 실험으로 분석했다. 고부담 집단은 관련 프로그램의 데이터 관리자로서 정부를 신뢰하는 정도가 약간 낮았고, 다수는 개인정보 통제를 위해 고부담 설계를 선택해 디지털 환경에서 부담 수용이 나타났다.",
+          "title": "Privacy over convenience: The limited impact of administrative burdens on public attitudes toward government use of personal data",
+          "topic_area": "디지털정부",
+          "url": "https://doi.org/10.1080/15309576.2026.2775644"
+        },
+        {
+          "abstract": "Contagion effects that occur in representative bureaucracy when passive representation changes the behavior of other bureaucrats who come into contact with their more diverse colleagues have only recently been examined at the individual level. Because contagion effects could be significantly larger than the direct effects of active representation, they merit additional study for two reasons. They provide a more complete estimate of the impact of representative bureaucracies, and they focus on the key normative question of how representative bureaucracies collectively generate responsiveness to the public. This paper presents a theory of when and where contagion effects might exist relying on a basic model of bureaucratic decision making. Specific hypotheses are presented linking contagion effects to micro-, meso-, and macro-level factors.",
+          "abstract_source": "Crossref",
+          "ai_related": false,
+          "author_affiliations": {
+            "Kenneth J. Meier": [
+              "Department of Public Administration and Policy, American University",
+              "Cardiff Business School, Cardiff University, Cardiff, UK",
+              "Institute of Public Administration, Leiden University, The Hague, The Netherlands"
+            ]
+          },
+          "authors": [
+            "Kenneth J. Meier"
+          ],
+          "constructs": [
+            "Representative Bureaucracy",
+            "Contagion Effects"
+          ],
+          "doi": "10.1177/02750740261518184",
+          "is_editorial": false,
+          "journal": "The American Review of Public Administration",
+          "journal_short": "ARPA",
+          "method": "이론/개념",
+          "method_detail": "개념적 모형",
+          "pa_related": true,
+          "publication_date": "2026-12-18",
+          "stable_id": "doi:10.1177/02750740261518184",
+          "summary_basis": "abstract",
+          "summary_ko": "대표관료제에서 소극적 대표성이 다양한 동료와 접촉한 다른 관료의 행동을 바꾸는 전염효과가 언제, 어디서 나타나는지 이론화했다. 관료 의사결정의 기본 모형을 바탕으로 전염효과를 미시·중범위·거시 수준 요인과 연결하는 가설을 제시했다.",
+          "title": "A Theory of Contagion Effects in Representative Bureaucracy: Active Representation by the Unrepresentative",
+          "topic_area": "조직·인사",
+          "url": "https://doi.org/10.1177/02750740261518184"
+        }
+      ],
+      "status": "prepared"
     }
   },
   "pending": {
-    "doi:10.1080/15309576.2026.2776262": {
-      "first_seen_at": "2026-12-17T12:00:34.398086+00:00",
+    "doi:10.1002/pam.70147": {
+      "first_seen_at": "2026-12-18T12:00:38.113558+00:00",
       "item": {
         "author_affiliations": {
-          "Don S. Lee": [
-            "Korea University"
-          ],
-          "Eunji Oh": [
-            "Korea University"
-          ],
-          "Soonae Park": [
-            "Seoul National University"
+          "Romina Boccia": [
+            "Cato Institute Washington District of Columbia USA"
           ]
         },
         "authors": [
-          "Eunji Oh",
-          "Don S. Lee",
-          "Soonae Park"
+          "Romina Boccia"
         ],
-        "doi": "10.1080/15309576.2026.2776262",
+        "doi": "10.1002/pam.70147",
+        "journal": "Journal of Policy Analysis and Management",
+        "journal_short": "JPAM",
+        "publication_date": "2026-12-17",
+        "stable_id": "doi:10.1002/pam.70147",
+        "title": "Greater Income Ownership, More Sustainable Retirement Security",
+        "url": "https://doi.org/10.1002/pam.70147"
+      },
+      "last_checked_at": "2026-12-18T12:00:38.113558+00:00"
+    },
+    "doi:10.1002/pam.70148": {
+      "first_seen_at": "2026-12-18T12:00:38.113558+00:00",
+      "item": {
+        "author_affiliations": {
+          "Kathryn Anne Edwards": [
+            "Senior Fellow National Academy of Social Insurance Washington District of Columbia USA"
+          ]
+        },
+        "authors": [
+          "Kathryn Anne Edwards"
+        ],
+        "doi": "10.1002/pam.70148",
+        "journal": "Journal of Policy Analysis and Management",
+        "journal_short": "JPAM",
+        "publication_date": "2026-12-17",
+        "stable_id": "doi:10.1002/pam.70148",
+        "title": "What Do Americans Need From Social Security?",
+        "url": "https://doi.org/10.1002/pam.70148"
+      },
+      "last_checked_at": "2026-12-18T12:00:38.113558+00:00"
+    },
+    "doi:10.1002/pam.70149": {
+      "first_seen_at": "2026-12-18T12:00:38.113558+00:00",
+      "item": {
+        "author_affiliations": {
+          "Romina Boccia": [
+            "Cato Institute Washington District of Columbia USA"
+          ]
+        },
+        "authors": [
+          "Romina Boccia"
+        ],
+        "doi": "10.1002/pam.70149",
+        "journal": "Journal of Policy Analysis and Management",
+        "journal_short": "JPAM",
+        "publication_date": "2026-12-17",
+        "stable_id": "doi:10.1002/pam.70149",
+        "title": "Affordable Retirement Protection, Greater Worker Freedom",
+        "url": "https://doi.org/10.1002/pam.70149"
+      },
+      "last_checked_at": "2026-12-18T12:00:38.113558+00:00"
+    },
+    "doi:10.1002/pam.70150": {
+      "first_seen_at": "2026-12-18T12:00:38.113558+00:00",
+      "item": {
+        "author_affiliations": {
+          "Kathryn Anne Edwards": [
+            "Senior Fellow National Academy of Social Insurance Washington District of Columbia USA"
+          ]
+        },
+        "authors": [
+          "Kathryn Anne Edwards"
+        ],
+        "doi": "10.1002/pam.70150",
+        "journal": "Journal of Policy Analysis and Management",
+        "journal_short": "JPAM",
+        "publication_date": "2026-12-17",
+        "stable_id": "doi:10.1002/pam.70150",
+        "title": "Counterpoint",
+        "url": "https://doi.org/10.1002/pam.70150"
+      },
+      "last_checked_at": "2026-12-18T12:00:38.113558+00:00"
+    },
+    "doi:10.1002/pam.70152": {
+      "first_seen_at": "2026-12-18T12:00:38.113558+00:00",
+      "item": {
+        "author_affiliations": {},
+        "authors": [],
+        "doi": "10.1002/pam.70152",
+        "journal": "Journal of Policy Analysis and Management",
+        "journal_short": "JPAM",
+        "publication_date": "2026-12-17",
+        "stable_id": "doi:10.1002/pam.70152",
+        "title": "The Future of Social Security: What Should It Provide, and Who Should Pay?",
+        "url": "https://doi.org/10.1002/pam.70152"
+      },
+      "last_checked_at": "2026-12-18T12:00:38.113558+00:00"
+    },
+    "doi:10.1080/14719037.2026.2773098": {
+      "first_seen_at": "2026-12-18T12:00:38.113558+00:00",
+      "item": {
+        "author_affiliations": {
+          "Peng Gao": [
+            "National University of Singapore, Singapore, Singapore"
+          ],
+          "Yinfeng Liang": [
+            "Shanghai University of Finance and Economics, Shanghai, China"
+          ]
+        },
+        "authors": [
+          "Peng Gao",
+          "Yinfeng Liang"
+        ],
+        "doi": "10.1080/14719037.2026.2773098",
+        "journal": "Public Management Review",
+        "journal_short": "PMR",
+        "publication_date": "2026-12-17",
+        "stable_id": "doi:10.1080/14719037.2026.2773098",
+        "title": "Administrative capacity, AI oversight, and administrative burden: experimental evidence from Indonesia",
+        "url": "https://doi.org/10.1080/14719037.2026.2773098"
+      },
+      "last_checked_at": "2026-12-18T12:00:38.113558+00:00"
+    },
+    "doi:10.1080/14719037.2026.2778620": {
+      "first_seen_at": "2026-12-18T12:00:38.113558+00:00",
+      "item": {
+        "author_affiliations": {
+          "Filipe Sobral": [
+            "FGV/EBAPE, Rio de Janeiro"
+          ],
+          "Gabriela Lotta": [
+            "FGV/EASP, Sao Paulo"
+          ],
+          "Liliane Furtado": [
+            "Federal University of Rio de Janeiro"
+          ],
+          "Urszula Lagowska": [
+            "People & Organisation Department, NEOMA Business School"
+          ]
+        },
+        "authors": [
+          "Urszula Lagowska",
+          "Liliane Furtado",
+          "Filipe Sobral",
+          "Gabriela Lotta"
+        ],
+        "doi": "10.1080/14719037.2026.2778620",
+        "journal": "Public Management Review",
+        "journal_short": "PMR",
+        "publication_date": "2026-12-17",
+        "stable_id": "doi:10.1080/14719037.2026.2778620",
+        "title": "Burden or resource? The effects of inclusive leadership training on public managers’ emotional and cognitive load",
+        "url": "https://doi.org/10.1080/14719037.2026.2778620"
+      },
+      "last_checked_at": "2026-12-18T12:00:38.113558+00:00"
+    },
+    "doi:10.1080/14719037.2026.2778621": {
+      "first_seen_at": "2026-12-18T12:00:38.113558+00:00",
+      "item": {
+        "author_affiliations": {
+          "Marc Schuilenburg": [
+            "Erasmus University Rotterdam"
+          ],
+          "Martijn Wessels": [
+            "Erasmus University Rotterdam",
+            "The Hague"
+          ],
+          "René van Swaaningen": [
+            "Erasmus University Rotterdam"
+          ]
+        },
+        "authors": [
+          "Martijn Wessels",
+          "Marc Schuilenburg",
+          "René van Swaaningen"
+        ],
+        "doi": "10.1080/14719037.2026.2778621",
+        "journal": "Public Management Review",
+        "journal_short": "PMR",
+        "publication_date": "2026-12-17",
+        "stable_id": "doi:10.1080/14719037.2026.2778621",
+        "title": "Algorithmic accountability in the development phase of an AI tool: case study of a computer vision policing application",
+        "url": "https://doi.org/10.1080/14719037.2026.2778621"
+      },
+      "last_checked_at": "2026-12-18T12:00:38.113558+00:00"
+    },
+    "doi:10.1080/14719037.2026.2780781": {
+      "first_seen_at": "2026-12-18T12:00:38.113558+00:00",
+      "item": {
+        "author_affiliations": {
+          "Hongxia Li": [
+            "Foshan Open University",
+            "Guangdong Open University",
+            "Nanjing University"
+          ],
+          "Rongrong Yao": [
+            "Hunan Institute of Engineering"
+          ],
+          "Sicheng Chen": [
+            "Nanjing University"
+          ]
+        },
+        "authors": [
+          "Hongxia Li",
+          "Rongrong Yao",
+          "Sicheng Chen"
+        ],
+        "doi": "10.1080/14719037.2026.2780781",
+        "journal": "Public Management Review",
+        "journal_short": "PMR",
+        "publication_date": "2026-12-18",
+        "stable_id": "doi:10.1080/14719037.2026.2780781",
+        "title": "Reputation repair under fire: response strategies, crisis history, and severity in Chinese local government",
+        "url": "https://doi.org/10.1080/14719037.2026.2780781"
+      },
+      "last_checked_at": "2026-12-18T12:00:38.113558+00:00"
+    },
+    "doi:10.1080/15309576.2026.2777999": {
+      "first_seen_at": "2026-12-18T12:00:38.113558+00:00",
+      "item": {
+        "author_affiliations": {
+          "Anne R. Williamson": [
+            "Miami University"
+          ]
+        },
+        "authors": [
+          "Anne R. Williamson"
+        ],
+        "doi": "10.1080/15309576.2026.2777999",
         "journal": "Public Performance & Management Review",
         "journal_short": "PPMR",
         "publication_date": "2026-12-17",
-        "stable_id": "doi:10.1080/15309576.2026.2776262",
-        "title": "Leadership Capacity and Civil Servants’ Entrepreneurial Attitudes in Local Governments",
-        "url": "https://doi.org/10.1080/15309576.2026.2776262"
+        "stable_id": "doi:10.1080/15309576.2026.2777999",
+        "title": "When Does Citizen Participation Matter? Participation Breadth, Elected Official Involvement, and Perceived Influence",
+        "url": "https://doi.org/10.1080/15309576.2026.2777999"
       },
-      "last_checked_at": "2026-12-17T12:00:34.398086+00:00"
+      "last_checked_at": "2026-12-18T12:00:38.113558+00:00"
     }
   },
   "skipped": {
