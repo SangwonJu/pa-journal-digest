@@ -144,6 +144,38 @@
       "sent_at": "2026-12-01T23:51:05.506654+00:00",
       "title": "Forever Chemicals, Finite Trust: PFAS Detection and the Shift in California's Drinking Water Choices"
     },
+    "doi:10.1002/pam.70147": {
+      "batch_id": "2026-12-20-f4b2a128cc370b36",
+      "doi": "10.1002/pam.70147",
+      "journal": "Journal of Policy Analysis and Management",
+      "publication_date": "2026-12-17",
+      "sent_at": "2026-12-20T12:07:23.145399+00:00",
+      "title": "Greater Income Ownership, More Sustainable Retirement Security"
+    },
+    "doi:10.1002/pam.70148": {
+      "batch_id": "2026-12-20-f4b2a128cc370b36",
+      "doi": "10.1002/pam.70148",
+      "journal": "Journal of Policy Analysis and Management",
+      "publication_date": "2026-12-17",
+      "sent_at": "2026-12-20T12:07:23.145399+00:00",
+      "title": "What Do Americans Need From Social Security?"
+    },
+    "doi:10.1002/pam.70149": {
+      "batch_id": "2026-12-20-f4b2a128cc370b36",
+      "doi": "10.1002/pam.70149",
+      "journal": "Journal of Policy Analysis and Management",
+      "publication_date": "2026-12-17",
+      "sent_at": "2026-12-20T12:07:23.145399+00:00",
+      "title": "Affordable Retirement Protection, Greater Worker Freedom"
+    },
+    "doi:10.1002/pam.70150": {
+      "batch_id": "2026-12-20-f4b2a128cc370b36",
+      "doi": "10.1002/pam.70150",
+      "journal": "Journal of Policy Analysis and Management",
+      "publication_date": "2026-12-17",
+      "sent_at": "2026-12-20T12:07:23.145399+00:00",
+      "title": "Counterpoint"
+    },
     "doi:10.1002/pam.70152": {
       "batch_id": "2026-12-19-bbe1ed03d83b9f08",
       "doi": "10.1002/pam.70152",
@@ -3112,6 +3144,14 @@
       "sent_at": "2026-12-04T16:36:29.864441+00:00",
       "title": "From private blueprint to hybrid governance: translating the holding company model in a municipality"
     },
+    "doi:10.1080/14719037.2026.2773098": {
+      "batch_id": "2026-12-20-f4b2a128cc370b36",
+      "doi": "10.1080/14719037.2026.2773098",
+      "journal": "Public Management Review",
+      "publication_date": "2026-12-17",
+      "sent_at": "2026-12-20T12:07:23.145399+00:00",
+      "title": "Administrative capacity, AI oversight, and administrative burden: experimental evidence from Indonesia"
+    },
     "doi:10.1080/14719037.2026.2774336": {
       "batch_id": "2026-12-12-e4c9c50aa96931e0",
       "doi": "10.1080/14719037.2026.2774336",
@@ -4311,6 +4351,14 @@
       "publication_date": "2026-12-11",
       "sent_at": "2026-12-12T12:05:25.354699+00:00",
       "title": "Stacking the charges: Prosecutorial discretion in criminal charging decisions"
+    },
+    "doi:10.1111/ajps.70098": {
+      "batch_id": "2026-12-20-f4b2a128cc370b36",
+      "doi": "10.1111/ajps.70098",
+      "journal": "American Journal of Political Science",
+      "publication_date": "2026-12-19",
+      "sent_at": "2026-12-20T12:07:23.145399+00:00",
+      "title": "The Lorax Problem: Guardianship of Nature"
     },
     "doi:10.1111/gove.70148": {
       "batch_id": "2026-08-07-e44e788bbaf25d83-resend-20260807T091716Z-resend-20260807T092548Z",
@@ -5879,6 +5927,14 @@
       "publication_date": "2026-12-18",
       "sent_at": "2026-12-19T12:08:52.833225+00:00",
       "title": "The Happiness Premium of Public Governance: Government-Created Public Value and Citizens’ Happiness"
+    },
+    "doi:10.1177/00953997261513305": {
+      "batch_id": "2026-12-20-f4b2a128cc370b36",
+      "doi": "10.1177/00953997261513305",
+      "journal": "Administration & Society",
+      "publication_date": "2026-12-19",
+      "sent_at": "2026-12-20T12:07:23.145399+00:00",
+      "title": "Trump Administration and Erosion of the Ethos of Neutrality"
     },
     "doi:10.1177/01461672261496955": {
       "batch_id": "2026-11-10-418e643876e0e943-resend-20261111T030859Z-resend-20261111T032511Z",
@@ -45499,7 +45555,8 @@
           "url": "https://doi.org/10.1080/14719037.2026.2773098"
         }
       ],
-      "status": "prepared"
+      "sent_at": "2026-12-20T12:07:23.145399+00:00",
+      "status": "sent"
     }
   },
   "pending": {},
