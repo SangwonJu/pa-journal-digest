@@ -45272,119 +45272,237 @@
       ],
       "sent_at": "2026-12-19T12:08:52.833225+00:00",
       "status": "sent"
-    }
-  },
-  "pending": {
-    "doi:10.1002/pam.70147": {
-      "first_seen_at": "2026-12-18T12:00:38.113558+00:00",
-      "item": {
-        "author_affiliations": {
-          "Romina Boccia": [
-            "Cato Institute Washington District of Columbia USA"
-          ]
-        },
-        "authors": [
-          "Romina Boccia"
-        ],
-        "doi": "10.1002/pam.70147",
-        "journal": "Journal of Policy Analysis and Management",
-        "journal_short": "JPAM",
-        "publication_date": "2026-12-17",
-        "stable_id": "doi:10.1002/pam.70147",
-        "title": "Greater Income Ownership, More Sustainable Retirement Security",
-        "url": "https://doi.org/10.1002/pam.70147"
-      },
-      "last_checked_at": "2026-12-19T12:00:39.864673+00:00"
     },
-    "doi:10.1002/pam.70148": {
-      "first_seen_at": "2026-12-18T12:00:38.113558+00:00",
-      "item": {
-        "author_affiliations": {
-          "Kathryn Anne Edwards": [
-            "Senior Fellow National Academy of Social Insurance Washington District of Columbia USA"
-          ]
-        },
-        "authors": [
-          "Kathryn Anne Edwards"
-        ],
-        "doi": "10.1002/pam.70148",
-        "journal": "Journal of Policy Analysis and Management",
-        "journal_short": "JPAM",
-        "publication_date": "2026-12-17",
-        "stable_id": "doi:10.1002/pam.70148",
-        "title": "What Do Americans Need From Social Security?",
-        "url": "https://doi.org/10.1002/pam.70148"
-      },
-      "last_checked_at": "2026-12-19T12:00:39.864673+00:00"
-    },
-    "doi:10.1002/pam.70149": {
-      "first_seen_at": "2026-12-18T12:00:38.113558+00:00",
-      "item": {
-        "author_affiliations": {
-          "Romina Boccia": [
-            "Cato Institute Washington District of Columbia USA"
-          ]
-        },
-        "authors": [
-          "Romina Boccia"
-        ],
-        "doi": "10.1002/pam.70149",
-        "journal": "Journal of Policy Analysis and Management",
-        "journal_short": "JPAM",
-        "publication_date": "2026-12-17",
-        "stable_id": "doi:10.1002/pam.70149",
-        "title": "Affordable Retirement Protection, Greater Worker Freedom",
-        "url": "https://doi.org/10.1002/pam.70149"
-      },
-      "last_checked_at": "2026-12-19T12:00:39.864673+00:00"
-    },
-    "doi:10.1002/pam.70150": {
-      "first_seen_at": "2026-12-18T12:00:38.113558+00:00",
-      "item": {
-        "author_affiliations": {
-          "Kathryn Anne Edwards": [
-            "Senior Fellow National Academy of Social Insurance Washington District of Columbia USA"
-          ]
-        },
-        "authors": [
-          "Kathryn Anne Edwards"
-        ],
-        "doi": "10.1002/pam.70150",
-        "journal": "Journal of Policy Analysis and Management",
-        "journal_short": "JPAM",
-        "publication_date": "2026-12-17",
-        "stable_id": "doi:10.1002/pam.70150",
-        "title": "Counterpoint",
-        "url": "https://doi.org/10.1002/pam.70150"
-      },
-      "last_checked_at": "2026-12-19T12:00:39.864673+00:00"
-    },
-    "doi:10.1080/14719037.2026.2773098": {
-      "first_seen_at": "2026-12-18T12:00:38.113558+00:00",
-      "item": {
-        "author_affiliations": {
-          "Peng Gao": [
-            "National University of Singapore, Singapore, Singapore"
+    "2026-12-20-f4b2a128cc370b36": {
+      "created_at": "2026-12-20T12:00:37.390735+00:00",
+      "idempotency_key": "pa-journal-digest-2026-12-20-f4b2a128cc370b36",
+      "items": [
+        {
+          "abstract": "Neutral competence stands as a cornerstone of public administration, representing the shift from a system of partisanship to a system based on merit and professional qualifications. The ethos of neutral competence is rooted in the ideal of impartial government service. It has waxed and waned over time, with some federal administrations attacking the bureaucracy with greater vigor than others. The tension between attacking and presereving an ethos of neutrality is ongoing. Recent efforts by the Trump administration to eviscerate the federal bureaucracy and prosecute political opponents should be viewed with alarm by members of the public administration community.",
+          "abstract_source": "Crossref",
+          "ai_related": false,
+          "author_affiliations": {
+            "Steven G. Koven": [
+              "University of Louisville, KY, USA"
+            ]
+          },
+          "authors": [
+            "Steven G. Koven"
           ],
-          "Yinfeng Liang": [
-            "Shanghai University of Finance and Economics, Shanghai, China"
-          ]
+          "constructs": [
+            "Neutral Competence",
+            "Bureaucracy"
+          ],
+          "doi": "10.1177/00953997261513305",
+          "is_editorial": false,
+          "journal": "Administration & Society",
+          "journal_short": "A&S",
+          "method": "이론/개념",
+          "method_detail": "개념적 검토",
+          "pa_related": true,
+          "publication_date": "2026-12-19",
+          "stable_id": "doi:10.1177/00953997261513305",
+          "summary_basis": "abstract",
+          "summary_ko": "중립적 역량과 공직 수행의 공정성을 토대로 형성된 중립성의 ethos가 미국 연방 행정부에서 어떻게 약화되고 보존되어 왔는지 개념적으로 검토했다. Trump 행정부가 연방 관료제를 무력화하고 정치적 반대자를 기소하려 한 시도는 행정학계가 우려해야 할 중립성 침식으로 평가했다.",
+          "title": "Trump Administration and Erosion of the Ethos of Neutrality",
+          "topic_area": "행정이론·윤리",
+          "url": "https://doi.org/10.1177/00953997261513305"
         },
-        "authors": [
-          "Peng Gao",
-          "Yinfeng Liang"
-        ],
-        "doi": "10.1080/14719037.2026.2773098",
-        "journal": "Public Management Review",
-        "journal_short": "PMR",
-        "publication_date": "2026-12-17",
-        "stable_id": "doi:10.1080/14719037.2026.2773098",
-        "title": "Administrative capacity, AI oversight, and administrative burden: experimental evidence from Indonesia",
-        "url": "https://doi.org/10.1080/14719037.2026.2773098"
-      },
-      "last_checked_at": "2026-12-19T12:00:39.864673+00:00"
+        {
+          "abstract": "Abstract The global rights of nature movement has generated a burgeoning body of scholarship. A central puzzle in this literature concerns the guardianship of nature. Given that nature cannot communicate in human language, who should guard the rights of nature, and how do we know when they have been violated? I call this puzzle the Lorax Problem (the LP). This article outlines an answer to that puzzle by arguing that guardianship claims for nature are legitimate when they satisfy two conditions: (i) an affected interests condition and (ii) an expertise condition. On my account, vulnerable agents satisfy these conditions and therefore qualify as legitimate guardians of nature. Addressing the LP clarifies what it means to speak for nature, who the relevant actors should be, and why they matter.",
+          "abstract_source": "Crossref",
+          "ai_related": false,
+          "author_affiliations": {
+            "Joseph Rodriguez": [
+              "Department of Political Science Duke University Durham North Carolina USA"
+            ]
+          },
+          "authors": [
+            "Joseph Rodriguez"
+          ],
+          "constructs": [
+            "Rights of Nature",
+            "Guardianship"
+          ],
+          "doi": "10.1111/ajps.70098",
+          "is_editorial": false,
+          "journal": "American Journal of Political Science",
+          "journal_short": "AJPS",
+          "method": "이론/개념",
+          "method_detail": "개념적 모형",
+          "pa_related": false,
+          "publication_date": "2026-12-19",
+          "stable_id": "doi:10.1111/ajps.70098",
+          "summary_basis": "abstract",
+          "summary_ko": "자연이 인간의 언어로 소통할 수 없을 때 누가 자연의 권리를 수호해야 하며 침해를 어떻게 판단할 수 있는지라는 ‘Lorax Problem’을 개념적으로 검토했다. 자연에 대한 수호 주장은 영향을 받은 이해관계 조건과 전문성 조건을 충족할 때 정당하며, 취약한 행위자가 정당한 자연의 수호자가 될 수 있다고 주장했다.",
+          "title": "The Lorax Problem: Guardianship of Nature",
+          "topic_area": "거버넌스·협력",
+          "url": "https://doi.org/10.1111/ajps.70098"
+        },
+        {
+          "abstract": null,
+          "abstract_source": null,
+          "ai_related": false,
+          "author_affiliations": {
+            "Romina Boccia": [
+              "Cato Institute Washington District of Columbia USA"
+            ]
+          },
+          "authors": [
+            "Romina Boccia"
+          ],
+          "constructs": [
+            "은퇴 보장",
+            "노동자 선택권"
+          ],
+          "doi": "10.1002/pam.70149",
+          "is_editorial": false,
+          "journal": "Journal of Policy Analysis and Management",
+          "journal_short": "JPAM",
+          "method": "방법 미상",
+          "method_detail": null,
+          "pa_related": false,
+          "publication_date": "2026-12-17",
+          "stable_id": "doi:10.1002/pam.70149",
+          "summary_basis": "title",
+          "summary_ko": "제목 기준: 저렴한 은퇴 보장과 노동자 선택권의 관계를 다룬 것으로 보인다.",
+          "title": "Affordable Retirement Protection, Greater Worker Freedom",
+          "topic_area": "재무·예산",
+          "url": "https://doi.org/10.1002/pam.70149"
+        },
+        {
+          "abstract": null,
+          "abstract_source": null,
+          "ai_related": false,
+          "author_affiliations": {
+            "Kathryn Anne Edwards": [
+              "Senior Fellow National Academy of Social Insurance Washington District of Columbia USA"
+            ]
+          },
+          "authors": [
+            "Kathryn Anne Edwards"
+          ],
+          "constructs": [
+            "정책 분석",
+            "정책 관리"
+          ],
+          "doi": "10.1002/pam.70150",
+          "is_editorial": false,
+          "journal": "Journal of Policy Analysis and Management",
+          "journal_short": "JPAM",
+          "method": "방법 미상",
+          "method_detail": null,
+          "pa_related": true,
+          "publication_date": "2026-12-17",
+          "stable_id": "doi:10.1002/pam.70150",
+          "summary_basis": "title",
+          "summary_ko": "제목 기준: 이 글은 정책 분석과 관리 분야의 논점을 제시하는 반론 또는 대조 관점을 다뤘다.",
+          "title": "Counterpoint",
+          "topic_area": "정책과정",
+          "url": "https://doi.org/10.1002/pam.70150"
+        },
+        {
+          "abstract": null,
+          "abstract_source": null,
+          "ai_related": false,
+          "author_affiliations": {
+            "Romina Boccia": [
+              "Cato Institute Washington District of Columbia USA"
+            ]
+          },
+          "authors": [
+            "Romina Boccia"
+          ],
+          "constructs": [
+            "소득 소유감",
+            "지속 가능한 노후 보장"
+          ],
+          "doi": "10.1002/pam.70147",
+          "is_editorial": false,
+          "journal": "Journal of Policy Analysis and Management",
+          "journal_short": "JPAM",
+          "method": "방법 미상",
+          "method_detail": null,
+          "pa_related": false,
+          "publication_date": "2026-12-17",
+          "stable_id": "doi:10.1002/pam.70147",
+          "summary_basis": "title",
+          "summary_ko": "제목 기준: 소득에 대한 소유감과 지속 가능한 노후 보장의 관계를 다뤘다.",
+          "title": "Greater Income Ownership, More Sustainable Retirement Security",
+          "topic_area": "재무·예산",
+          "url": "https://doi.org/10.1002/pam.70147"
+        },
+        {
+          "abstract": null,
+          "abstract_source": null,
+          "ai_related": false,
+          "author_affiliations": {
+            "Kathryn Anne Edwards": [
+              "Senior Fellow National Academy of Social Insurance Washington District of Columbia USA"
+            ]
+          },
+          "authors": [
+            "Kathryn Anne Edwards"
+          ],
+          "constructs": [
+            "미국인의 사회보장 필요",
+            "사회보장에 대한 시민의 요구"
+          ],
+          "doi": "10.1002/pam.70148",
+          "is_editorial": false,
+          "journal": "Journal of Policy Analysis and Management",
+          "journal_short": "JPAM",
+          "method": "방법 미상",
+          "method_detail": null,
+          "pa_related": false,
+          "publication_date": "2026-12-17",
+          "stable_id": "doi:10.1002/pam.70148",
+          "summary_basis": "title",
+          "summary_ko": "제목 기준: 미국인이 사회보장제도에서 필요로 하는 것과 사회보장에 대한 시민의 요구를 다룬 주제로 보인다.",
+          "title": "What Do Americans Need From Social Security?",
+          "topic_area": "정책과정",
+          "url": "https://doi.org/10.1002/pam.70148"
+        },
+        {
+          "abstract": null,
+          "abstract_source": null,
+          "ai_related": true,
+          "author_affiliations": {
+            "Peng Gao": [
+              "National University of Singapore, Singapore, Singapore"
+            ],
+            "Yinfeng Liang": [
+              "Shanghai University of Finance and Economics, Shanghai, China"
+            ]
+          },
+          "authors": [
+            "Peng Gao",
+            "Yinfeng Liang"
+          ],
+          "constructs": [
+            "행정역량",
+            "AI 감독"
+          ],
+          "doi": "10.1080/14719037.2026.2773098",
+          "is_editorial": false,
+          "journal": "Public Management Review",
+          "journal_short": "PMR",
+          "method": "방법 미상",
+          "method_detail": null,
+          "pa_related": true,
+          "publication_date": "2026-12-17",
+          "stable_id": "doi:10.1080/14719037.2026.2773098",
+          "summary_basis": "title",
+          "summary_ko": "제목 기준: 인도네시아에서 행정역량과 AI 감독이 행정부담과 어떤 관련을 갖는지 다룬 주제다.",
+          "title": "Administrative capacity, AI oversight, and administrative burden: experimental evidence from Indonesia",
+          "topic_area": "디지털정부",
+          "url": "https://doi.org/10.1080/14719037.2026.2773098"
+        }
+      ],
+      "status": "prepared"
     }
   },
+  "pending": {},
   "skipped": {
     "doi:10.1002/pam.70127": {
       "checked_at": "2026-12-04T12:00:36.013111+00:00",
