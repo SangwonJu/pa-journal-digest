@@ -1312,6 +1312,14 @@
       "sent_at": "2026-12-09T12:12:26.148176+00:00",
       "title": "How the Reconstruction Amendments Balance and Check Racial Justice"
     },
+    "doi:10.1017/s0003055426102329": {
+      "batch_id": "2026-12-21-e5311df458f317d2",
+      "doi": "10.1017/s0003055426102329",
+      "journal": "American Political Science Review",
+      "publication_date": "2026-12-21",
+      "sent_at": "2026-12-21T12:09:41.370568+00:00",
+      "title": "Subsuming Humanity: Race and the Logic of Capital"
+    },
     "doi:10.1037/apl0001376": {
       "batch_id": "2026-12-01-dcb2b374c8c0b92e",
       "doi": "10.1037/apl0001376",
@@ -1783,6 +1791,14 @@
       "publication_date": "2026-11-23",
       "sent_at": "2026-11-28T16:54:49.165224+00:00",
       "title": "Reducing belief in conspiracy theories as they unfold using large language models"
+    },
+    "doi:10.1073/pnas.2633062123": {
+      "batch_id": "2026-12-21-e5311df458f317d2",
+      "doi": "10.1073/pnas.2633062123",
+      "journal": "Proceedings of the National Academy of Sciences",
+      "publication_date": "2026-12-16",
+      "sent_at": "2026-12-21T12:09:41.370568+00:00",
+      "title": "AI makes persuasion easier. Researchers must acknowledge and confront the risks"
     },
     "doi:10.1080/01900692.2026.2683248": {
       "batch_id": "2026-08-08-2d7215eaa0cc04f8-resend-20260808T072605Z",
@@ -3232,6 +3248,14 @@
       "sent_at": "2026-12-19T12:08:52.833225+00:00",
       "title": "Reproducing bureaucratic formalism: a Q-methodological investigation of bureaucratic subjectivity in China"
     },
+    "doi:10.1080/14719037.2026.2781448": {
+      "batch_id": "2026-12-21-e5311df458f317d2",
+      "doi": "10.1080/14719037.2026.2781448",
+      "journal": "Public Management Review",
+      "publication_date": "2026-12-20",
+      "sent_at": "2026-12-21T12:09:41.370568+00:00",
+      "title": "Balancing coercion and flexibility in multi-level policy implementation: assessing evidence clearinghouses as policy tools"
+    },
     "doi:10.1080/15309576.2026.2700771": {
       "batch_id": "2026-08-07-e44e788bbaf25d83-resend-20260807T091716Z-resend-20260807T092548Z",
       "doi": "10.1080/15309576.2026.2700771",
@@ -3487,6 +3511,14 @@
       "publication_date": "2026-12-17",
       "sent_at": "2026-12-19T12:08:52.833225+00:00",
       "title": "When Does Citizen Participation Matter? Participation Breadth, Elected Official Involvement, and Perceived Influence"
+    },
+    "doi:10.1080/15309576.2026.2779203": {
+      "batch_id": "2026-12-21-e5311df458f317d2",
+      "doi": "10.1080/15309576.2026.2779203",
+      "journal": "Public Performance & Management Review",
+      "publication_date": "2026-12-20",
+      "sent_at": "2026-12-21T12:09:41.370568+00:00",
+      "title": "Climate for Gender Inclusion and Proactive Career Behavior Among Female Public Servants: A Multilevel Moderated Mediation Model of Psychological Capital and Public Service Motivation"
     },
     "doi:10.1080/15309576.2026.2779204": {
       "batch_id": "2026-12-18-ed8a593d359e2c6b",
@@ -45732,7 +45764,8 @@
           "url": "https://doi.org/10.1080/15309576.2026.2779203"
         }
       ],
-      "status": "prepared"
+      "sent_at": "2026-12-21T12:09:41.370568+00:00",
+      "status": "sent"
     }
   },
   "pending": {
