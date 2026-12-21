@@ -45557,9 +45557,207 @@
       ],
       "sent_at": "2026-12-20T12:07:23.145399+00:00",
       "status": "sent"
+    },
+    "2026-12-21-e5311df458f317d2": {
+      "created_at": "2026-12-21T12:00:49.764486+00:00",
+      "idempotency_key": "pa-journal-digest-2026-12-21-e5311df458f317d2",
+      "items": [
+        {
+          "abstract": "Abstract This article stages a critical intervention in the rapidly growing literature on racial capitalism. Drawing on Marxian theory, I develop a conceptual distinction between the “formal” and “real” subsumption of social difference under capital to specify how practices of racial differentiation relate to processes of capital accumulation in particular contexts. To illustrate, I turn to the case of North American slavery. In that context, the “formal” subsumption of social difference involved constructing race as a political mechanism for reproducing the social relations of plantation production. But race also operated as an economic mechanism for securing and expanding slaveholder’s investments in human property. The intergenerational heritability of racial status via hypodescent facilitated plantation capital’s self-expansion. As such, the rules that determined racial group membership bore a distinctly capitalist economic logic. This is the “real” subsumption of social difference: a form of racism that is not just for capital but of it.",
+          "abstract_source": "Crossref",
+          "ai_related": false,
+          "author_affiliations": {
+            "MICHAEL GORUP": [
+              "Ithaca College"
+            ]
+          },
+          "authors": [
+            "MICHAEL GORUP"
+          ],
+          "constructs": [
+            "Racial Capitalism",
+            "Real Subsumption"
+          ],
+          "doi": "10.1017/s0003055426102329",
+          "is_editorial": false,
+          "journal": "American Political Science Review",
+          "journal_short": "APSR",
+          "method": "이론/개념",
+          "method_detail": "개념적 구분과 사례 분석",
+          "pa_related": false,
+          "publication_date": "2026-12-21",
+          "stable_id": "doi:10.1017/s0003055426102329",
+          "summary_basis": "abstract",
+          "summary_ko": "인종적 차이가 자본 축적에 편입되는 방식을 마르크스주의 이론에 바탕을 둔 ‘형식적 포섭’과 ‘실질적 포섭’의 구분으로 개념화하고, 북미 노예제를 사례로 분석했다. 농장 생산의 사회관계를 재생산한 정치적 인종 구분은 노예 소유자의 인간 재산 투자를 확보하고 확대하는 경제적 장치로도 작동했으며, hypodescent에 따른 인종 지위의 세대 간 상속이 농장 자본의 자기 확장을 촉진했다.",
+          "title": "Subsuming Humanity: Race and the Logic of Capital",
+          "topic_area": "분야 미상",
+          "url": "https://doi.org/10.1017/s0003055426102329"
+        },
+        {
+          "abstract": "Persuasion is a fundamental human capability that is increasingly becoming an engineered and engineerable machine capability. We argue that behavioral AI research—research on how AI exposure and interactions shape individuals’ perceptions, beliefs, and attitudes, with potential behavioral consequences—is beginning to generate dual-use knowledge: scientific knowledge with substantial potential for both beneficial and harmful applications. What changes with AI is not the dual-use nature of persuasion research itself, but the effectiveness, efficiency, and reach with which such knowledge can be operationalized and used to persuade. Such knowledge can be repurposed and misused to cause persuasive harm at individual, organizational, and societal levels. We therefore call for responsible behavioral AI research through early-stage dual-use screening and risk assessment, interdisciplinary review, misuse-scenario analysis, staged or restricted release where warranted, and pairing demonstrations of persuasion capabilities with defensive counterparts and safeguards",
+          "abstract_source": "OpenAlex",
+          "ai_related": true,
+          "author_affiliations": {
+            "Angela L. Duckworth": [
+              "Department of Psychology, University of Pennsylvania",
+              "Department of Operations, Information and Decisions, The Wharton School, University of Pennsylvania"
+            ],
+            "Erik Hermann": [
+              "European University Viadrina"
+            ],
+            "Robert Cialdini": [
+              "Department of Psychology, Arizona State University"
+            ],
+            "Stefano Puntoni": [
+              "Department of Marketing, The Wharton School, University of Pennsylvania"
+            ]
+          },
+          "authors": [
+            "Erik Hermann",
+            "Stefano Puntoni",
+            "Angela L. Duckworth",
+            "Robert Cialdini"
+          ],
+          "constructs": [
+            "Behavioral AI",
+            "Dual-Use Knowledge"
+          ],
+          "doi": "10.1073/pnas.2633062123",
+          "is_editorial": false,
+          "journal": "Proceedings of the National Academy of Sciences",
+          "journal_short": "PNAS",
+          "method": "이론/개념",
+          "method_detail": "개념적 논증",
+          "pa_related": false,
+          "publication_date": "2026-12-16",
+          "stable_id": "doi:10.1073/pnas.2633062123",
+          "summary_basis": "abstract",
+          "summary_ko": "행동 AI 연구가 사람의 인식·신념·태도와 행동에 미치는 영향을 다루면서 설득 지식의 이중용도 위험을 낳는다고 개념적으로 논증했다. AI는 설득 지식의 이중용도 성격을 바꾸기보다 이를 실행하는 효과성·효율성·도달 범위를 높이므로, 초기 이중용도 심사와 위험평가, 오용 시나리오 분석, 필요할 때 단계적·제한적 공개, 방어 수단과 안전장치의 병행이 필요하다고 제안했다.",
+          "title": "AI makes persuasion easier. Researchers must acknowledge and confront the risks",
+          "topic_area": "행정이론·윤리",
+          "url": "https://doi.org/10.1073/pnas.2633062123"
+        },
+        {
+          "abstract": "For decades, studies have documented a gap between policy intent and policy results. One theorized reason for this gap is the challenge of balancing coercion and flexibility in multi-level implementation contexts. In this paper we identify and conceptualize a novel policy tool intended to address this longstanding tension in public management scholarship: the evidence clearinghouse. Our empirical case is the Title IV-E Clearinghouse, the first evidence clearinghouse used as a policy tool in United States federal policy. Findings from a two-year qualitative study of one state’s implementation process demonstrate that, while the Clearinghouse supported some administrative flexibility by offering a selection of approved practices, state and county administrators believed that, as a policy tool, the Clearinghouse process was too restrictive to improve equitable service delivery and identified significant manageability concerns. These assessments limited the degree to which federal policy priorities were taken up locally, curbing the policy’s initial promise.",
+          "abstract_source": "OpenAlex",
+          "ai_related": false,
+          "author_affiliations": {
+            "Ariel Maschke": [
+              "University of Chicago"
+            ],
+            "Jennifer E. Mosley": [
+              "University of Chicago"
+            ],
+            "Lehn Benjamin": [
+              "Indiana University"
+            ],
+            "Mary Kay Gugerty": [
+              "University of Washington"
+            ],
+            "Nicole P. Marwell": [
+              "University of Chicago"
+            ]
+          },
+          "authors": [
+            "Ariel Maschke",
+            "Lehn Benjamin",
+            "Nicole P. Marwell",
+            "Jennifer E. Mosley",
+            "Mary Kay Gugerty"
+          ],
+          "constructs": [
+            "Policy Implementation",
+            "Administrative Flexibility"
+          ],
+          "doi": "10.1080/14719037.2026.2781448",
+          "is_editorial": false,
+          "journal": "Public Management Review",
+          "journal_short": "PMR",
+          "method": "질적연구",
+          "method_detail": "사례 연구",
+          "pa_related": true,
+          "publication_date": "2026-12-20",
+          "stable_id": "doi:10.1080/14719037.2026.2781448",
+          "summary_basis": "abstract",
+          "summary_ko": "다층적 정책 집행에서 강제성과 유연성의 균형을 조정하는 정책 도구로서 증거정보 clearinghouse를 개념화하고, 미국 연방정책에서 처음 사용된 Title IV-E Clearinghouse를 한 주의 2년간 질적 집행 과정으로 분석했다. Clearinghouse는 승인된 실천의 선택지를 제공해 일부 행정적 유연성을 지원했지만, 주·카운티 행정가들은 이를 제한적이고 관리하기 어려운 도구로 평가했으며, 형평성 있는 서비스 제공을 개선하지 못한다고 보아 연방 정책 우선순위의 지역적 수용을 제한했다.",
+          "title": "Balancing coercion and flexibility in multi-level policy implementation: assessing evidence clearinghouses as policy tools",
+          "topic_area": "정책과정",
+          "url": "https://doi.org/10.1080/14719037.2026.2781448"
+        },
+        {
+          "abstract": "Female public servants’ successful career development is crucial for enhancing public management capacity and public service performance through more responsive representation and service delivery. However, current research on career outcomes (e.g., proactive career behavior, PCB) has paid less attention to this specific group. Grounded in self-determination theory, this study examines a multilevel moderated mediation model linking the climate for gender inclusion to female public servants’ PCB through psychological capital and public service motivation. Through a three-wave survey, a sample of 467 female public servants nested within 71 sub-district offices and township governments in Beijing, China was collected. The statistical results indicate that a climate for gender inclusion positively predicts subsequent PCB among female public servants. A significant indirect effect was observed through psychological capital and public service motivation in the theoretically proposed order, with this indirect effect being stronger at higher levels of attitudes toward women. These findings advance the literature on PCB and gender inclusion by identifying a public-sector motivational pathway linking a gender-inclusive organizational context to female public servants’ PCB, while showing that the strength of this pathway varies with individual attitudes toward women.",
+          "abstract_source": "OpenAlex",
+          "ai_related": false,
+          "author_affiliations": {
+            "Jianglin Ke": [
+              "Beijing Normal University"
+            ],
+            "Lidan Liu": [
+              "Beijing Normal University"
+            ],
+            "Qiongwei Wang": [
+              "Beijing Normal University"
+            ],
+            "Xuan Zhou": [
+              "Beijing Normal University"
+            ],
+            "Yufei Zhang": [
+              "Beijing Normal University"
+            ]
+          },
+          "authors": [
+            "Jianglin Ke",
+            "Yufei Zhang",
+            "Xuan Zhou",
+            "Qiongwei Wang",
+            "Lidan Liu"
+          ],
+          "constructs": [
+            "Psychological Capital",
+            "Public Service Motivation"
+          ],
+          "doi": "10.1080/15309576.2026.2779203",
+          "is_editorial": false,
+          "journal": "Public Performance & Management Review",
+          "journal_short": "PPMR",
+          "method": "서베이",
+          "method_detail": "3시점 다층설문",
+          "pa_related": true,
+          "publication_date": "2026-12-20",
+          "stable_id": "doi:10.1080/15309576.2026.2779203",
+          "summary_basis": "abstract",
+          "summary_ko": "베이징의 71개 가도사무소·향진정부에 소속된 여성 공무원 467명을 대상으로 3시점 설문을 실시해 성별 포용 분위기, 심리적 자본, 공공봉사동기, 선제적 경력행동의 관계를 다층 조절된 매개모형으로 분석했다. 성별 포용 분위기는 이후 선제적 경력행동을 높였고, 심리적 자본과 공공봉사동기가 제시된 순서로 매개했으며, 여성에 대한 태도가 긍정적일수록 간접효과가 강하게 나타났다.",
+          "title": "Climate for Gender Inclusion and Proactive Career Behavior Among Female Public Servants: A Multilevel Moderated Mediation Model of Psychological Capital and Public Service Motivation",
+          "topic_area": "조직·인사",
+          "url": "https://doi.org/10.1080/15309576.2026.2779203"
+        }
+      ],
+      "status": "prepared"
     }
   },
-  "pending": {},
+  "pending": {
+    "doi:10.1073/pnas.2638367123": {
+      "first_seen_at": "2026-12-21T12:00:49.764486+00:00",
+      "item": {
+        "author_affiliations": {
+          "Carlos Acuña": [
+            "Emeritus Professor of Neuroscience, Universidade de Santiago de Compostela"
+          ]
+        },
+        "authors": [
+          "Carlos Acuña"
+        ],
+        "doi": "10.1073/pnas.2638367123",
+        "journal": "Proceedings of the National Academy of Sciences",
+        "journal_short": "PNAS",
+        "publication_date": "2026-12-18",
+        "stable_id": "doi:10.1073/pnas.2638367123",
+        "title": "Whose self-schema? Distinguishing self-models from learned models of human self-report in AI",
+        "url": "https://doi.org/10.1073/pnas.2638367123"
+      },
+      "last_checked_at": "2026-12-21T12:00:49.764486+00:00"
+    }
+  },
   "skipped": {
     "doi:10.1002/pam.70127": {
       "checked_at": "2026-12-04T12:00:36.013111+00:00",
