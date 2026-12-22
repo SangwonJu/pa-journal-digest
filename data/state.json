@@ -45766,6 +45766,203 @@
       ],
       "sent_at": "2026-12-21T12:09:41.370568+00:00",
       "status": "sent"
+    },
+    "2026-12-22-e7b7d4307da3d35b": {
+      "created_at": "2026-12-22T12:00:38.586697+00:00",
+      "idempotency_key": "pa-journal-digest-2026-12-22-e7b7d4307da3d35b",
+      "items": [
+        {
+          "abstract": "Abstract This paper conceptualizes a historically significant but under‐theorized political tactic: direct action. On our account, an agent takes direct action if and only if they seek to attain their purposes through actions that deploy their own powers, without depending on uncontrolled intermediaries. We maintain that this account better captures salient features of important social movements than the broadened conceptions of (un)civil disobedience found in the recent literature. This is especially true if we focus, like most scholars, on disruptive tactics: The direct action lens reveals the relative importance of disruption over disobedience and communicative intent. Bringing together distant empirical findings, we argue that disruptive tactics typically work by imposing costs—and therefore perceived risks—on elites. This yields a new analysis of what makes these tactics effective for both local and systemic change. We outline the consequences of this result for how direct action can be studied.",
+          "abstract_source": "Crossref",
+          "ai_related": false,
+          "author_affiliations": {
+            "Enzo Rossi": [
+              "ALTR: Amsterdam Lab for Transformative Research, Department of Political Science University of Amsterdam Amsterdam The Netherlands"
+            ],
+            "Paul Raekstad": [
+              "ALTR: Amsterdam Lab for Transformative Research, Department of Political Science University of Amsterdam Amsterdam The Netherlands"
+            ]
+          },
+          "authors": [
+            "Paul Raekstad",
+            "Enzo Rossi"
+          ],
+          "constructs": [
+            "Direct Action",
+            "Civil Disobedience"
+          ],
+          "doi": "10.1111/ajps.70100",
+          "is_editorial": false,
+          "journal": "American Journal of Political Science",
+          "journal_short": "AJPS",
+          "method": "이론/개념",
+          "method_detail": "개념적 모형",
+          "pa_related": false,
+          "publication_date": "2026-12-21",
+          "stable_id": "doi:10.1111/ajps.70100",
+          "summary_basis": "abstract",
+          "summary_ko": "직접행동을 통제되지 않은 중개자에 의존하지 않고 자신의 역량을 동원해 목적을 이루려는 행위로 개념화하고, 최근의 (비)시민불복종 개념보다 사회운동의 중요한 전술을 잘 설명하는지 검토했다. 특히 파괴적 전술은 불복종이나 의사소통 의도보다 엘리트에게 비용과 인식된 위험을 부과하는 방식으로 효과를 내며, 이를 통해 지역적·체계적 변화를 이끈다고 분석했다.",
+          "title": "The logic of direct action",
+          "topic_area": "시민·민주성",
+          "url": "https://doi.org/10.1111/ajps.70100"
+        },
+        {
+          "abstract": "Abstract Many empirical models of political behavior use survey answers with respondents placing competing parties or candidates on spatially defined scales, such as the LibCon scale in ANES studies. These placements can have biases. With differential item functioning, survey respondents have diverse understandings of the spatial scale. With object-specific bias, respondents might locate parties or candidates they support closer to their own positions and place parties or candidates they dislike further away. This article builds on the research of Bolstad (2020, Political Analysis 28, 340–355) and Bolstad (2024, Political Analysis 32, 50–64), but proposes a new method to correct for both biases in an integrated approach. We use micro-level election data from the 2020 and 2024 U.S. and 2019 Polish elections to compare Bolstad’s and our approaches. We correct for both kinds of bias, and the less-biased placements are used to estimate models of voting and of partisanship. Our integrated approach outperforms previous models.",
+          "abstract_source": "Crossref",
+          "ai_related": false,
+          "author_affiliations": {
+            "John Jackson": [
+              "University of Michigan"
+            ],
+            "Ken Kollman": [
+              "University of Notre Dame"
+            ]
+          },
+          "authors": [
+            "John Jackson",
+            "Ken Kollman"
+          ],
+          "constructs": [
+            "Differential Item Functioning",
+            "Object-Specific Bias"
+          ],
+          "doi": "10.1017/pan.2026.10067",
+          "is_editorial": false,
+          "journal": "Political Analysis",
+          "journal_short": "PolAnalysis",
+          "method": "준실험",
+          "method_detail": "선거자료 비교",
+          "pa_related": false,
+          "publication_date": "2026-12-22",
+          "stable_id": "doi:10.1017/pan.2026.10067",
+          "summary_basis": "abstract",
+          "summary_ko": "정당·후보자에 대한 공간적 위치 부여 응답에서 차등적 문항 기능과 대상별 편향을 함께 보정하는 방법을 검토했다. 2020년·2024년 미국 선거와 2019년 폴란드 선거의 미시적 선거자료를 활용해 기존 Bolstad 모형과 비교한 결과, 통합 보정 방식이 편향을 줄인 위치 부여를 산출했고 투표 및 당파성 모형에서도 이전 방식보다 우수했다.",
+          "title": "Estimating Party Placements: A New Bias Adjustment Model",
+          "topic_area": "시민·민주성",
+          "url": "https://doi.org/10.1017/pan.2026.10067"
+        },
+        {
+          "abstract": "Abstract Recent work emphasizes the importance of statistical power in the social sciences and shows that power tends to be very low. In this article, I offer simple rules to compute power for balanced, between-subjects designs. For balanced, between-subjects designs (e.g., common for survey experiments), these rules are sufficient for a complete, compact and compelling power analysis for treatment effects and interactions. Most importantly, these rules help researchers develop a sharp intuition about statistical power, lower the barrier to entry for researchers new to thinking carefully about statistical power, and help researchers design powerful, informative experiments.",
+          "abstract_source": "Crossref",
+          "ai_related": false,
+          "author_affiliations": {
+            "Carlisle Rainey": [
+              "Florida State University"
+            ]
+          },
+          "authors": [
+            "Carlisle Rainey"
+          ],
+          "constructs": [
+            "Statistical Power",
+            "Treatment Effects"
+          ],
+          "doi": "10.1017/pan.2026.10073",
+          "is_editorial": false,
+          "journal": "Political Analysis",
+          "journal_short": "PolAnalysis",
+          "method": "이론/개념",
+          "method_detail": "검정력 계산 규칙",
+          "pa_related": false,
+          "publication_date": "2026-12-22",
+          "stable_id": "doi:10.1017/pan.2026.10073",
+          "summary_basis": "abstract",
+          "summary_ko": "균형 잡힌 피험자 간 설계에서 treatment effects와 interactions의 통계적 검정력을 계산하는 간단한 규칙을 제시했다. 이 규칙이 통계적 검정력에 대한 직관을 형성하고, 연구자들이 더 강력하고 정보성 높은 실험을 설계하도록 돕는다고 설명했다.",
+          "title": "Power Rules: Practical Advice for Computing Statistical Power",
+          "topic_area": "분야 미상",
+          "url": "https://doi.org/10.1017/pan.2026.10073"
+        },
+        {
+          "abstract": "Large language models (LLMs) exhibit unprecedented natural language generation and many text-based problem-solving capabilities. Indeed, in many language-based tasks, for example routine coding, these artificial intelligence models have reduced, or even eliminated, the need for human input. But rather than replacing human cognitive effort, LLMs may instead serve as cognitive tools to extend human abilities, particularly when they are engaged in a task requiring open-ended conceptual exploration and creative ideation. However, we are yet to understand how these models may enhance such generative human cognitive abilities in human–AI interactions. In this study, we explore and evaluate the ability of LLMs to follow and enhance human mental trajectories during semantic memory search. To test this, we use the semantic fluency task, a classic cognitive paradigm requiring generative semantic memory retrieval that has long served to characterize convergent and divergent thinking in humans. We demonstrate that an LLM’s abilities to track and predict human memory trajectories in this task exceed those of other humans. Building on these results, we provide evidence regarding how collaborative LLM memory partners may improve human semantic memory processing, beyond what is achieved in human–human collaborations. This contributes a step toward designing collaborative human–AI engagements that amplify generative human cognitive abilities and bridge between diverse intelligences.",
+          "abstract_source": "Crossref",
+          "ai_related": true,
+          "author_affiliations": {
+            "Daniel C. McNamee": [
+              "Champalimaud Research, Centre for the Unknown",
+              "Champalimaud Centre for Restorative Neurotechnology"
+            ],
+            "Eric Lacosse": [
+              "Champalimaud Research, Centre for the Unknown",
+              "Champalimaud Centre for Restorative Neurotechnology"
+            ],
+            "Graham Todd": [
+              "Computer Science and Engineering, New York University Tandon"
+            ],
+            "Mariana Duarte": [
+              "Champalimaud Research, Centre for the Unknown",
+              "Champalimaud Centre for Restorative Neurotechnology"
+            ],
+            "Peter M. Todd": [
+              "Cognitive Science, Indiana University"
+            ]
+          },
+          "authors": [
+            "Eric Lacosse",
+            "Mariana Duarte",
+            "Graham Todd",
+            "Peter M. Todd",
+            "Daniel C. McNamee"
+          ],
+          "constructs": [
+            "Semantic Memory",
+            "Human-AI Collaboration"
+          ],
+          "doi": "10.1073/pnas.2521811123",
+          "is_editorial": false,
+          "journal": "Proceedings of the National Academy of Sciences",
+          "journal_short": "PNAS",
+          "method": "실험",
+          "method_detail": "의미 유창성 과제",
+          "pa_related": false,
+          "publication_date": "2026-12-21",
+          "stable_id": "doi:10.1073/pnas.2521811123",
+          "summary_basis": "abstract",
+          "summary_ko": "Semantic fluency 과제에서 LLM이 인간의 의미기억 탐색 궤적을 추적·예측하고 이를 인간과 협력해 향상시킬 수 있는지 평가했다. LLM은 다른 인간보다 인간의 기억 궤적을 더 정확히 추적·예측했으며, LLM을 기억 파트너로 활용한 협업이 인간 간 협업보다 의미기억 처리를 개선했다.",
+          "title": "AI models can predict and collaboratively modulate human memory search",
+          "topic_area": "분야 미상",
+          "url": "https://doi.org/10.1073/pnas.2521811123"
+        },
+        {
+          "abstract": "This study examines associations between private and work-related artificial intelligence (AI) use and public employees’ stated willingness to attend free or institution-funded generative AI (GenAI) training. We analyzed cross-sectional survey data from 1,461 employees of public organizations in Poland using logistic regression and sensitivity analyses. Both forms of AI use were positively associated with willingness, with a numerically larger estimate for private use. In the binary model, positive willingness showed an inverted-U relationship with self-rated GenAI skills, peaking at moderate levels. Among employees not using AI at work, private use remained associated with willingness after adjustment for control variables and general training orientation. These findings highlight differences in willingness before participation and suggest that experience acquired outside work may be relevant to interest in formal development. Because enrollment and competence gains were not observed, developmental self-selection remains a possible implication rather than an established process.",
+          "abstract_source": "Crossref",
+          "ai_related": true,
+          "author_affiliations": {
+            "Kacper Sieciński": [
+              "University of Warmia and Mazury in Olsztyn, Poland"
+            ],
+            "Marian Oliński": [
+              "University of Warmia and Mazury in Olsztyn, Poland"
+            ],
+            "Łukasz Popławski": [
+              "University of Warmia and Mazury in Olsztyn, Poland"
+            ]
+          },
+          "authors": [
+            "Kacper Sieciński",
+            "Łukasz Popławski",
+            "Marian Oliński"
+          ],
+          "constructs": [
+            "Training Willingness",
+            "Self-Rated Skills"
+          ],
+          "doi": "10.1177/0734371x261515503",
+          "is_editorial": false,
+          "journal": "Review of Public Personnel Administration",
+          "journal_short": "ROPPA",
+          "method": "서베이",
+          "method_detail": "횡단면 설문",
+          "pa_related": true,
+          "publication_date": "2026-12-21",
+          "stable_id": "doi:10.1177/0734371x261515503",
+          "summary_basis": "abstract",
+          "summary_ko": "폴란드 공공조직 종사자 1,461명의 횡단면 설문자료를 로지스틱 회귀와 민감도 분석으로 분석해, 개인적·업무 관련 AI 사용과 무료 또는 기관 지원 GenAI 교육 참여 의향의 연관성을 검토했다. 두 유형의 AI 사용은 참여 의향과 정적 연관을 보였고 개인적 사용의 추정치가 수치상 더 컸으며, 자기평가 GenAI 역량과 의향은 중간 수준에서 정점에 이르는 역U자 관계를 나타냈다.",
+          "title": "GenAI Training Willingness in Public Organizations: The Role of Private and Work-Related AI Use",
+          "topic_area": "조직·인사",
+          "url": "https://doi.org/10.1177/0734371x261515503"
+        }
+      ],
+      "status": "prepared"
     }
   },
   "pending": {
@@ -45788,7 +45985,7 @@
         "title": "Whose self-schema? Distinguishing self-models from learned models of human self-report in AI",
         "url": "https://doi.org/10.1073/pnas.2638367123"
       },
-      "last_checked_at": "2026-12-21T12:00:49.764486+00:00"
+      "last_checked_at": "2026-12-22T12:00:38.586697+00:00"
     }
   },
   "skipped": {
@@ -45929,6 +46126,12 @@
       "journal": "Nature Human Behaviour",
       "reason": "editorial",
       "title": "Deepfakes pollute digital space and need upstream safeguards"
+    },
+    "doi:10.1073/pnas.2521807123": {
+      "checked_at": "2026-12-22T12:00:38.586697+00:00",
+      "journal": "Proceedings of the National Academy of Sciences",
+      "reason": "not_ai",
+      "title": "The challenge of human-like abstraction in contemporary AI"
     },
     "doi:10.1073/pnas.2617315123": {
       "checked_at": "2026-12-08T12:00:34.671387+00:00",
