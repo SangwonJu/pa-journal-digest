@@ -1232,6 +1232,14 @@
       "sent_at": "2026-12-01T23:51:05.506654+00:00",
       "title": "From Ballot Box to Cabinet Table: Electoral Trajectories and Government Participation in Multiparty Democracies"
     },
+    "doi:10.1017/s0003055426102068": {
+      "batch_id": "2026-12-23-d508c9651ba055e8",
+      "doi": "10.1017/s0003055426102068",
+      "journal": "American Political Science Review",
+      "publication_date": "2026-12-23",
+      "sent_at": "2026-12-23T12:12:34.108125+00:00",
+      "title": "When Do Voters Stop Caring? Estimating the Shape of Voters’ Utility Functions"
+    },
     "doi:10.1017/s000305542610207x": {
       "batch_id": "2026-10-28-76e232541b4242da",
       "doi": "10.1017/s000305542610207x",
@@ -5712,6 +5720,14 @@
       "sent_at": "2026-12-05T12:10:19.099603+00:00",
       "title": "Comparing Citizens' Outcome Perceptions of Co‐Produced and Regular Public Services: Findings From a Large‐n Vignette Experiment"
     },
+    "doi:10.1111/puar.70239": {
+      "batch_id": "2026-12-23-d508c9651ba055e8",
+      "doi": "10.1111/puar.70239",
+      "journal": "Public Administration Review",
+      "publication_date": "2026-12-22",
+      "sent_at": "2026-12-23T12:12:34.108125+00:00",
+      "title": "Algorithmic Opacity Meets Organizational Capacity: The Institutional Landscape of Artificial Intelligence Adoption in Local Governments"
+    },
     "doi:10.1111/puar.70240": {
       "batch_id": "2026-12-02-6883358b01375424",
       "doi": "10.1111/puar.70240",
@@ -6408,6 +6424,14 @@
       "sent_at": "2026-11-11T03:27:06.737718+00:00",
       "title": "Framing Service-Learning Experiences: Evidence From a Survey Experiment Engaging Prosocial and Pre-Professional Identities"
     },
+    "doi:10.1177/09567976261511008": {
+      "batch_id": "2026-12-23-d508c9651ba055e8",
+      "doi": "10.1177/09567976261511008",
+      "journal": "Psychological Science",
+      "publication_date": "2026-12-22",
+      "sent_at": "2026-12-23T12:12:34.108125+00:00",
+      "title": "Exploring Human and AI Emotional Support Through Reframing of Negative Situations"
+    },
     "doi:10.1287/isre.2022.0466": {
       "batch_id": "2026-11-18-12c26b81d4f04d0d",
       "doi": "10.1287/isre.2022.0466",
@@ -6999,6 +7023,14 @@
       "publication_date": "2026-11-05",
       "sent_at": "2026-11-11T03:27:06.737718+00:00",
       "title": "Who Gets to Coproduce? Frontline Discretion and the Interpretation of Client Performance Information"
+    },
+    "doi:10.30636/jbpa.91.433": {
+      "batch_id": "2026-12-23-d508c9651ba055e8",
+      "doi": "10.30636/jbpa.91.433",
+      "journal": "Journal of Behavioral Public Administration",
+      "publication_date": "2026-12-23",
+      "sent_at": "2026-12-23T12:12:34.108125+00:00",
+      "title": "No Evidence of Ethnic Discrimination in Danish Caseworkers’ Sanctioning Intentions: A High-Powered Survey Experiment"
     },
     "doi:10.30636/jbpa.91.435": {
       "batch_id": "2026-12-01-dcb2b374c8c0b92e",
@@ -46164,7 +46196,8 @@
           "url": "https://doi.org/10.1111/puar.70239"
         }
       ],
-      "status": "prepared"
+      "sent_at": "2026-12-23T12:12:34.108125+00:00",
+      "status": "sent"
     }
   },
   "pending": {
