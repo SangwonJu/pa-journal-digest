@@ -46004,6 +46004,167 @@
       ],
       "sent_at": "2026-12-22T12:13:33.586664+00:00",
       "status": "sent"
+    },
+    "2026-12-23-d508c9651ba055e8": {
+      "created_at": "2026-12-23T12:00:40.537325+00:00",
+      "idempotency_key": "pa-journal-digest-2026-12-23-d508c9651ba055e8",
+      "items": [
+        {
+          "abstract": "In this article, we address a long-standing puzzle over the functional form that better approximates voter utility from political choices. Though it has become the norm in the literature to represent voter utility with concave loss functions, for decades scholars have underscored this assumption’s potential shortcomings. Yet there exists little to no evidence to support one functional form assumption over another. We fill this gap by first identifying electoral settings where the different functional forms generate divergent predictions over voters’ ballot choices. We then assess which functional form better matches observed voter behavior using Cast Vote Record (CVR) data that capture the anonymized ballots of millions of voters in the 2020 US general elections. Contrary to the generally assumed concave loss functions, our findings indicate that voters’ utility functions exhibit convexity at the tails, suggesting that the convex and especially the reverse S-shaped functions better predict observed voter behavior.",
+          "abstract_source": "Crossref",
+          "ai_related": false,
+          "author_affiliations": {
+            "ALEKSANDRA CONEVSKA": [
+              "Harvard University"
+            ],
+            "CAN MUTLU": [
+              "Harvard University"
+            ]
+          },
+          "authors": [
+            "ALEKSANDRA CONEVSKA",
+            "CAN MUTLU"
+          ],
+          "constructs": [
+            "Voter Utility",
+            "Loss Functions"
+          ],
+          "doi": "10.1017/s0003055426102068",
+          "is_editorial": false,
+          "journal": "American Political Science Review",
+          "journal_short": "APSR",
+          "method": "준실험",
+          "method_detail": "투표기록 비교",
+          "pa_related": false,
+          "publication_date": "2026-12-23",
+          "stable_id": "doi:10.1017/s0003055426102068",
+          "summary_basis": "abstract",
+          "summary_ko": "정치적 선택에서 유권자 효용함수의 형태를 비교하고, 2020년 미국 총선에서 수백만 명의 익명 투표용지를 담은 Cast Vote Record(CVR) 자료로 실제 투표행태와의 부합도를 평가했다. 일반적으로 가정한 오목한 손실함수와 달리 유권자 효용함수는 양 끝 구간에서 볼록성을 보였으며, 볼록함수와 특히 역S자 함수가 관찰된 투표행태를 더 잘 예측했다.",
+          "title": "When Do Voters Stop Caring? Estimating the Shape of Voters’ Utility Functions",
+          "topic_area": "시민·민주성",
+          "url": "https://doi.org/10.1017/s0003055426102068"
+        },
+        {
+          "abstract": "Do frontline workers discriminate against clients based on ethnicity in consequential public decisions? Public administration research often expects ethnic discrimination to occur when frontline workers make discretionary judgments under uncertainty. Yet empirical evidence on discrimination in frontline workers’ decision-making remains mixed. This article provides a preregistered, high-powered test of ethnic discrimination in the Danish unemployment sector. In a survey experiment among 1,158 caseworkers, we randomly assigned an unemployed client either an ethnic majority or ethnic minority name and examined how caseworkers assessed the seriousness of the client’s health problems and their intentions to impose a sanction for non-compliance. Contrary to theoretical expectations, we find no evidence of ethnic discrimination for either outcome. Equivalence tests further show that substantively meaningful effects can be ruled out. The study contributes a credible, well-identified null to an often-underpowered literature on ethnic discrimination in frontline decision-making.",
+          "abstract_source": "Crossref",
+          "ai_related": false,
+          "author_affiliations": {},
+          "authors": [
+            "Aske Halling",
+            "Julian Christensen",
+            "Frederik Godt",
+            "Niels Bjørn Grund Petersen"
+          ],
+          "constructs": [
+            "Street-Level Bureaucracy",
+            "Ethnic Discrimination"
+          ],
+          "doi": "10.30636/jbpa.91.433",
+          "is_editorial": false,
+          "journal": "Journal of Behavioral Public Administration",
+          "journal_short": "JBPA",
+          "method": "실험",
+          "method_detail": "설문 실험",
+          "pa_related": true,
+          "publication_date": "2026-12-23",
+          "stable_id": "doi:10.30636/jbpa.91.433",
+          "summary_basis": "abstract",
+          "summary_ko": "덴마크 실업 부문 사례관리자 1,158명을 대상으로 다수 인종 또는 소수 인종 이름을 무작위로 제시한 설문 실험을 실시해 건강 문제의 심각성 평가와 불이행 제재 의향에서 민족 차별이 나타나는지 검토했다. 두 결과 모두 민족 차별의 증거가 나타나지 않았고, 등가성 검정은 실질적으로 의미 있는 효과를 배제했다.",
+          "title": "No Evidence of Ethnic Discrimination in Danish Caseworkers’ Sanctioning Intentions: A High-Powered Survey Experiment",
+          "topic_area": "조직·인사",
+          "url": "https://doi.org/10.30636/jbpa.91.433"
+        },
+        {
+          "abstract": "People increasingly turn to large-language models (LLMs) for emotional support. Understanding how AI support differs from human support is crucial for evaluating its practical consequences. We focused on a highly researched emotion-regulation strategy, cognitive reappraisal , which alleviates negative emotions through reinterpretation. We compared trained humans (adult Prolific users from the United Kingdom or the United States) and GPT-4 in their reappraisal ability with vignettes (Study 1, N = 868) and in real-time interactions (Study 2, N = 386). GPT-4 was consistently rated as more effective, empathic, and novel by objective raters and recipients of the reappraisals. Incentivizing humans increased time spent on the reappraisals but did not close the gap (Study 3, N = 1,477). Labeling reappraisals as AI reduced participants’ evaluation of their effectiveness, though GPT-4 was still considered more effective (Study 4, N = 496). Language analysis revealed differences in vocabulary associated with quality, suggesting that specific language use is what drives AI superiority.",
+          "abstract_source": "Crossref",
+          "ai_related": true,
+          "author_affiliations": {
+            "Alina Herderich": [
+              "Harvard Business School, Harvard University",
+              "Harvard Business School AI Institute, Harvard University",
+              "Institute of Human Centered Computing, Graz University of Technology",
+              "IDea_Lab, University of Graz"
+            ],
+            "Amit Goldenberg": [
+              "Harvard Business School, Harvard University",
+              "Harvard Business School AI Institute, Harvard University",
+              "Department of Psychology, Harvard University"
+            ],
+            "Anat Perry": [
+              "Department of Psychology, Hebrew University of Jerusalem"
+            ],
+            "Joanna Z. Li": [
+              "Harvard Business School, Harvard University",
+              "Harvard Business School AI Institute, Harvard University"
+            ],
+            "Praveen Nair": [
+              "Harvard Business School, Harvard University",
+              "Harvard Business School AI Institute, Harvard University"
+            ]
+          },
+          "authors": [
+            "Alina Herderich",
+            "Joanna Z. Li",
+            "Praveen Nair",
+            "Anat Perry",
+            "Amit Goldenberg"
+          ],
+          "constructs": [
+            "Cognitive Reappraisal",
+            "Emotional Support"
+          ],
+          "doi": "10.1177/09567976261511008",
+          "is_editorial": false,
+          "journal": "Psychological Science",
+          "journal_short": "PsychSci",
+          "method": "실험",
+          "method_detail": "사례 제시 실험",
+          "pa_related": false,
+          "publication_date": "2026-12-22",
+          "stable_id": "doi:10.1177/09567976261511008",
+          "summary_basis": "abstract",
+          "summary_ko": "인지적 재평가를 통한 부정적 상황의 재해석에서 훈련받은 인간과 GPT-4의 정서적 지원 능력을 사례 제시와 실시간 상호작용으로 비교했다(Study 1, N=868; Study 2, N=386). GPT-4의 재평가는 객관적 평가자와 수혜자에게 인간보다 효과적이고 공감적이며 새롭게 평가됐고, 인간에게 보상을 제공해도 격차가 줄지 않았으며, AI라는 표지가 붙으면 효과성 평가는 낮아졌지만 GPT-4가 더 효과적이라는 평가는 유지됐다.",
+          "title": "Exploring Human and AI Emotional Support Through Reframing of Negative Situations",
+          "topic_area": "분야 미상",
+          "url": "https://doi.org/10.1177/09567976261511008"
+        },
+        {
+          "abstract": "ABSTRACT Artificial intelligence (AI) presents a tempting means for overcoming capacity limitations in local governments. To date, the public administration literature has not addressed how capacity‐related disparities between governments in metropolitan regions are shaping this transition. This study conceptualizes AI adoption as a form of reinforcement learning, highlighting the nexus between functional and political fragmentation, explore–exploit tradeoffs, and AI expansion in local governments. We find that fragmentation in metropolitan regions dampens both current and prospective AI utilization and creates conditions wherein disparate, suboptimal outcomes across metropolitan regions could arise. Current adoption of AI tools is driven by larger, “high capability” cities developing technical skills and mechanisms for functional collective action across bureaucratic silos. This advantage strengthens in metropolitan regions with greater governmental fragmentation. Meanwhile, administrative concerns over security, citizen trust, and AI‐related knowledge gaps are more predictive of potential AI uses than similar concerns over equity, collaboration, or workforce displacement.",
+          "abstract_source": "Crossref",
+          "ai_related": true,
+          "author_affiliations": {
+            "Aaron Deslatte": [
+              "Indiana University Bloomington Bloomington Indiana USA"
+            ],
+            "Eric Stokan": [
+              "University of Maryland Baltimore County Baltimore Maryland USA"
+            ]
+          },
+          "authors": [
+            "Aaron Deslatte",
+            "Eric Stokan"
+          ],
+          "constructs": [
+            "Reinforcement Learning",
+            "Functional Fragmentation"
+          ],
+          "doi": "10.1111/puar.70239",
+          "is_editorial": false,
+          "journal": "Public Administration Review",
+          "journal_short": "PAR",
+          "method": "이론/개념",
+          "method_detail": "개념적 모형",
+          "pa_related": true,
+          "publication_date": "2026-12-22",
+          "stable_id": "doi:10.1111/puar.70239",
+          "summary_basis": "abstract",
+          "summary_ko": "대도시권의 기능적·정치적 분절과 지방정부의 역량 격차가 AI 도입에 미치는 영향을 탐색·활용의 상충관계와 reinforcement learning 관점에서 분석했다. 분절은 현재와 예상 AI 활용을 모두 낮췄고, 대규모 고역량 도시의 기술 역량과 관료적 칸막이 간 집합행동 기제가 현재 도입을 이끌었으며, 보안·시민 신뢰·AI 지식 부족에 대한 우려가 형평성·협력·인력 대체 우려보다 잠재적 활용을 더 잘 예측했다.",
+          "title": "Algorithmic Opacity Meets Organizational Capacity: The Institutional Landscape of Artificial Intelligence Adoption in Local Governments",
+          "topic_area": "디지털정부",
+          "url": "https://doi.org/10.1111/puar.70239"
+        }
+      ],
+      "status": "prepared"
     }
   },
   "pending": {
@@ -46026,7 +46187,7 @@
         "title": "Whose self-schema? Distinguishing self-models from learned models of human self-report in AI",
         "url": "https://doi.org/10.1073/pnas.2638367123"
       },
-      "last_checked_at": "2026-12-22T12:00:38.586697+00:00"
+      "last_checked_at": "2026-12-23T12:00:40.537325+00:00"
     }
   },
   "skipped": {
