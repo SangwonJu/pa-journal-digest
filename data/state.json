@@ -264,6 +264,14 @@
       "sent_at": "2026-12-10T12:05:50.751367+00:00",
       "title": "Abduction in strategic management research: A framework for disciplined inquiry in the AI era"
     },
+    "doi:10.1002/smj.70166": {
+      "batch_id": "2026-12-24-aaf55326ee4fe23a",
+      "doi": "10.1002/smj.70166",
+      "journal": "Strategic Management Journal",
+      "publication_date": "2026-12-23",
+      "sent_at": "2026-12-24T12:10:46.393460+00:00",
+      "title": "Stakeholder orientation and the odds of being acquired"
+    },
     "doi:10.1007/s11109-026-10185-0": {
       "batch_id": "2026-10-06-5276ba1beeee03e4",
       "doi": "10.1007/s11109-026-10185-0",
@@ -3280,6 +3288,14 @@
       "sent_at": "2026-12-19T12:08:52.833225+00:00",
       "title": "Reproducing bureaucratic formalism: a Q-methodological investigation of bureaucratic subjectivity in China"
     },
+    "doi:10.1080/14719037.2026.2781443": {
+      "batch_id": "2026-12-24-aaf55326ee4fe23a",
+      "doi": "10.1080/14719037.2026.2781443",
+      "journal": "Public Management Review",
+      "publication_date": "2026-12-23",
+      "sent_at": "2026-12-24T12:10:46.393460+00:00",
+      "title": "Governing public sector digitalization: the enabling and constraining dynamics of hybrid governance"
+    },
     "doi:10.1080/14719037.2026.2781448": {
       "batch_id": "2026-12-21-e5311df458f317d2",
       "doi": "10.1080/14719037.2026.2781448",
@@ -5784,6 +5800,22 @@
       "sent_at": "2026-12-12T12:05:25.354699+00:00",
       "title": "The American Idea of Self‐Government v. the Gerrymander: Nested Legislative and Administrative Districts and Representational Integrity"
     },
+    "doi:10.1111/puar.70247": {
+      "batch_id": "2026-12-24-aaf55326ee4fe23a",
+      "doi": "10.1111/puar.70247",
+      "journal": "Public Administration Review",
+      "publication_date": "2026-12-23",
+      "sent_at": "2026-12-24T12:10:46.393460+00:00",
+      "title": "Structured Diversity: The Reconstruction of Public Administration Education in Postcommunist Romania"
+    },
+    "doi:10.1111/puar.70249": {
+      "batch_id": "2026-12-24-aaf55326ee4fe23a",
+      "doi": "10.1111/puar.70249",
+      "journal": "Public Administration Review",
+      "publication_date": "2026-12-23",
+      "sent_at": "2026-12-24T12:10:46.393460+00:00",
+      "title": "To Defer or to Defy? Judicial Specialization Versus Administrative Expertise"
+    },
     "doi:10.1126/science.aem6487": {
       "batch_id": "2026-11-11-3cc6351fe52c7937",
       "doi": "10.1126/science.aem6487",
@@ -6735,6 +6767,14 @@
       "publication_date": "2026-11-18",
       "sent_at": "2026-11-18T15:45:48.433716+00:00",
       "title": "Influence Without Authority: Bottom-Up Normalization of Organizational Corruption"
+    },
+    "doi:10.1287/orsc.2023.18371": {
+      "batch_id": "2026-12-24-aaf55326ee4fe23a",
+      "doi": "10.1287/orsc.2023.18371",
+      "journal": "Organization Science",
+      "publication_date": "2026-12-23",
+      "sent_at": "2026-12-24T12:10:46.393460+00:00",
+      "title": "Early Environmental Shocks and Organizational Reconfiguration in High-Growth Ventures"
     },
     "doi:10.1287/orsc.2024.18580": {
       "batch_id": "2026-11-28-f48b7c13b5c2835e-resend-recent-20261128T164450Z",
@@ -46399,7 +46439,8 @@
           "url": "https://doi.org/10.1002/smj.70166"
         }
       ],
-      "status": "prepared"
+      "sent_at": "2026-12-24T12:10:46.393460+00:00",
+      "status": "sent"
     }
   },
   "pending": {
