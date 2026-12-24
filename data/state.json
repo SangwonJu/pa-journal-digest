@@ -46198,6 +46198,208 @@
       ],
       "sent_at": "2026-12-23T12:12:34.108125+00:00",
       "status": "sent"
+    },
+    "2026-12-24-aaf55326ee4fe23a": {
+      "created_at": "2026-12-24T12:01:11.800201+00:00",
+      "idempotency_key": "pa-journal-digest-2026-12-24-aaf55326ee4fe23a",
+      "items": [
+        {
+          "abstract": "We study whether shocks from local natural disasters can leave durable organizational traces in young high-growth ventures. In principle, such firms may be relatively resilient to localized disruption because they are designed to scale beyond local markets and rely heavily on knowledge-based assets. We examine this possibility using a panel of 19,984 U.S. startups founded between 1985 and 2010 that subsequently received venture financing. We identify ventures whose founding counties experience natural disasters within 12 months of founding using Federal Emergency Management Agency Major Disaster Declarations. Ventures exposed to disasters at an early stage exhibit higher subsequent failure hazards and no general advantage in follow-on financing, yet show higher initial public offering hazards in favorable market windows, a pattern consistent with greater responsiveness to opportunities requiring substantial organizational reconfiguration. Descriptive employee-level evidence further documents differences in organizational structure and composition consistent with greater retained fluidity among exposed ventures. Drawing on organization design and imprinting theory, we interpret these patterns as consistent with the possibility that disasters function as forcing environments that entrench early stage coordination features such as flatness, role fluidity, and broader expertise that would otherwise attenuate as ventures mature. These durable organizational traces may, in turn, shape ventures’ subsequent capacity for reconfiguration. We discuss implications for organizational adaptation, imprinting, entrepreneurial geography, and organizational responses to crises. Supplemental Material: The online appendix is available at https://doi.org/10.1287/orsc.2023.18371 .",
+          "abstract_source": "Crossref",
+          "ai_related": false,
+          "author_affiliations": {
+            "Luis Adrian Rios": [
+              "Daniels School of Business, Purdue University, West Lafayette, Indiana 47907"
+            ],
+            "Pyung (Joe) Nahm": [
+              "Trulaske College of Business, University of Missouri, Columbia, Missouri 65203"
+            ],
+            "Sunasir Dutta": [
+              "Strategic Management and Entrepreneurship, University of Minnesota Carlson School of Management, Minneapolis, Minnesota 55455"
+            ]
+          },
+          "authors": [
+            "Sunasir Dutta",
+            "Pyung (Joe) Nahm",
+            "Luis Adrian Rios"
+          ],
+          "constructs": [
+            "Organizational Imprinting",
+            "Organizational Reconfiguration"
+          ],
+          "doi": "10.1287/orsc.2023.18371",
+          "is_editorial": false,
+          "journal": "Organization Science",
+          "journal_short": "OrgSci",
+          "method": "준실험",
+          "method_detail": "패널 분석",
+          "pa_related": false,
+          "publication_date": "2026-12-23",
+          "stable_id": "doi:10.1287/orsc.2023.18371",
+          "summary_basis": "abstract",
+          "summary_ko": "1985~2010년에 설립되어 벤처자금을 받은 미국 스타트업 19,984곳을 대상으로, 설립 후 12개월 안에 설립 카운티에서 FEMA 재난 선포가 발생했는지 패널 자료로 분석했다. 초기 재난에 노출된 벤처는 이후 실패 위험이 높고 후속 자금조달의 일반적 이점은 없었지만, 우호적 시장 국면에서는 IPO 위험이 높았으며 조직의 유동성이 더 오래 유지되는 양상이 나타났다.",
+          "title": "Early Environmental Shocks and Organizational Reconfiguration in High-Growth Ventures",
+          "topic_area": "조직·인사",
+          "url": "https://doi.org/10.1287/orsc.2023.18371"
+        },
+        {
+          "abstract": "ABSTRACT The article examines how public administration (PA) became an academic field in post‐1989 Romania and why it took this form. Using neo‐institutional field theory, we explain the field through two opposing forces: convergence pressures from regulators, funding rules, and transnational networks, and founding faculties' imprint. We combine administrative data, regulatory documents, literature, 19 expert conversations, and our three decades of participation. Four mechanisms distinguish Romania from its neighbors: dual imprinting at founding; regulatory accommodation of diversity by accreditation‐body scholars; credential‐driven demand without a consolidated state training school; and international brokerage by a small core of programs. Together they produced structured diversity: rapid, decentralized expansion (72 bachelor's programs, 32 universities), a shared normative core, and persistent heterogeneity in orientation and quality. The case suggests postcommunist PA pathways (marginalization, state centralization, decentralized expansion) depend on how credential demand, state training capacity, and scholars' regulatory access combine. We offer propositions for comparative research.",
+          "abstract_source": "Crossref",
+          "ai_related": false,
+          "author_affiliations": {
+            "Bogdana Neamțu": [
+              "Public Administration and Management Department, Faculty of Political, Administrative, and Communication Sciences Babeș‐Bolyai University Cluj‐Napoca Romania"
+            ],
+            "Călin E. Hințea": [
+              "Public Administration and Management Department, Faculty of Political, Administrative, and Communication Sciences Babeș‐Bolyai University Cluj‐Napoca Romania"
+            ],
+            "Marius C. Profiroiu": [
+              "Public Administration and Management Department, Faculty of Public Administration and Management Bucharest University of Economic Studies Bucharest Romania"
+            ],
+            "Tudor C. Țiclău": [
+              "Public Administration and Management Department, Faculty of Political, Administrative, and Communication Sciences Babeș‐Bolyai University Cluj‐Napoca Romania"
+            ]
+          },
+          "authors": [
+            "Călin E. Hințea",
+            "Bogdana Neamțu",
+            "Tudor C. Țiclău",
+            "Marius C. Profiroiu"
+          ],
+          "constructs": [
+            "Neo-Institutional Field Theory",
+            "Institutional Imprinting"
+          ],
+          "doi": "10.1111/puar.70247",
+          "is_editorial": false,
+          "journal": "Public Administration Review",
+          "journal_short": "PAR",
+          "method": "질적연구",
+          "method_detail": "사례연구",
+          "pa_related": true,
+          "publication_date": "2026-12-23",
+          "stable_id": "doi:10.1111/puar.70247",
+          "summary_basis": "abstract",
+          "summary_ko": "1989년 이후 루마니아에서 공공행정(PA)이 학문 분야로 형성된 경로와 그 형태를 행정자료, 규제 문서, 문헌, 전문가 대화 19건, 연구자들의 30년 참여 경험으로 분석했다. 신제도주의 장이론에 따라 규제·재정 규칙·초국적 네트워크의 수렴 압력과 창립 학부의 각인을 설명한 결과, 이중 각인과 규제적 다양성 수용 등이 32개 대학의 학사과정 72개로 빠르게 분산 확장되면서 공유된 규범적 핵심과 방향·질의 지속적 이질성을 함께 낳은 구조화된 다양성을 형성한 것으로 나타났다.",
+          "title": "Structured Diversity: The Reconstruction of Public Administration Education in Postcommunist Romania",
+          "topic_area": "조직·인사",
+          "url": "https://doi.org/10.1111/puar.70247"
+        },
+        {
+          "abstract": "ABSTRACT Courts traditionally defer to the administrative expertise. However, a global trend of judicial specialization is disrupting this dynamic, creating a “battle of experts.” Yet, little is known about whether specialized judges are more inclined to challenge administrative authority and how administrative experts respond. Analyzing 2736 Chinese patent administrative judgments (2015–2020), we find that judges with technical backgrounds are more likely to overturn administrative decisions as their experience grows. In response, administrative experts are less likely to appeal reversals by dual‐expertise judges with technical backgrounds and substantial judicial experience. However, when these reversals rely more on technical than legal reasoning, administrative experts are more likely to appeal, consistent with efforts to reclaim their professional jurisdiction. In addition, high judicial workload and role conflict reduce judges' likelihood to challenge administrative experts. This study makes a twofold contribution to the rule of law of public administration and bureaucratic discretion literature.",
+          "abstract_source": "Crossref",
+          "ai_related": false,
+          "author_affiliations": {
+            "Tianhao Chen": [
+              "School of Public Policy &amp; Management, Tsinghua University Beijing China"
+            ],
+            "Yipo Su": [
+              "School of Public Policy &amp; Management, Tsinghua University Beijing China"
+            ]
+          },
+          "authors": [
+            "Tianhao Chen",
+            "Yipo Su"
+          ],
+          "constructs": [
+            "Judicial Expertise",
+            "Bureaucratic Discretion"
+          ],
+          "doi": "10.1111/puar.70249",
+          "is_editorial": false,
+          "journal": "Public Administration Review",
+          "journal_short": "PAR",
+          "method": "준실험",
+          "method_detail": "판결자료 분석",
+          "pa_related": true,
+          "publication_date": "2026-12-23",
+          "stable_id": "doi:10.1111/puar.70249",
+          "summary_basis": "abstract",
+          "summary_ko": "2015~2020년 중국 특허 행정판결 2,736건을 분석해 기술 배경을 가진 판사가 경험이 쌓일수록 행정결정을 뒤집을 가능성이 커지는지, 이에 행정 전문가가 어떻게 대응하는지 검토했다. 행정 전문가들은 기술 배경과 풍부한 재판 경험을 함께 가진 판사의 판단 번복에는 항소를 덜 했지만, 번복이 법적 논리보다 기술적 논리에 의존할수록 전문적 관할권을 되찾으려 항소할 가능성이 커졌고, 높은 업무량과 역할 갈등은 판사가 행정 전문가에게 이의를 제기할 가능성을 낮췄다.",
+          "title": "To Defer or to Defy? Judicial Specialization Versus Administrative Expertise",
+          "topic_area": "행정이론·윤리",
+          "url": "https://doi.org/10.1111/puar.70249"
+        },
+        {
+          "abstract": "Public organizations pursue digitalization seeking efficiency, inclusiveness, and modernization, yet frequent failures undermine this potential. Governance-related challenges are linked to these failures, but governance itself has rarely been the object of inquiry. We examine how governance modes are operationalized in 14 digitalization initiatives across seven Swiss public organizations identifying three governance capabilities supporting success: integration, responsiveness, and adaptability. While agile and networked governance can enact these capabilities, realizing this potential requires effective enablement by other modes. Success depends less on adopting a single mode than on whether governance arrangements enable one another, offering a relational account of hybrid governance.",
+          "abstract_source": "OpenAlex",
+          "ai_related": false,
+          "author_affiliations": {
+            "Adrian Ritz": [
+              "University of Bern"
+            ],
+            "Iuliia Spycher": [
+              "University of Bern"
+            ],
+            "Joyce Zoe Banks": [
+              "University of Lausanne"
+            ],
+            "Oliver Neumann": [
+              "University of Lausanne"
+            ]
+          },
+          "authors": [
+            "Joyce Zoe Banks",
+            "Iuliia Spycher",
+            "Oliver Neumann",
+            "Adrian Ritz"
+          ],
+          "constructs": [
+            "Hybrid Governance",
+            "Agile Governance"
+          ],
+          "doi": "10.1080/14719037.2026.2781443",
+          "is_editorial": false,
+          "journal": "Public Management Review",
+          "journal_short": "PMR",
+          "method": "질적연구",
+          "method_detail": "다중 사례분석",
+          "pa_related": true,
+          "publication_date": "2026-12-23",
+          "stable_id": "doi:10.1080/14719037.2026.2781443",
+          "summary_basis": "abstract",
+          "summary_ko": "스위스 공공조직 7곳의 디지털화 사업 14건에서 거버넌스 방식이 어떻게 운영되는지 분석해 통합, 대응성, 적응성을 성공을 뒷받침하는 역량으로 확인했다. 애자일 거버넌스와 네트워크 거버넌스가 이 역량을 실행할 수 있지만, 다른 거버넌스 방식이 이를 효과적으로 가능하게 해야 하며 단일 방식의 채택보다 거버넌스 배열 간 상호 활성화가 중요하게 나타났다.",
+          "title": "Governing public sector digitalization: the enabling and constraining dynamics of hybrid governance",
+          "topic_area": "디지털정부",
+          "url": "https://doi.org/10.1080/14719037.2026.2781443"
+        },
+        {
+          "abstract": "Abstract Research Summary This study examines how a firm's stakeholder orientation influences its likelihood of being targeted for an acquisition from the acquirer's perspective. We argue that this relationship is negative because intangible, socially complex stakeholder‐based resources pose difficulties for external evaluation (information mechanism) and transfer and integration post‐acquisition (combination mechanism). Using a longitudinal sample of 3669 U.S.‐listed firms, we find support for our theory, with additional analyses of several deal‐, acquirer‐, and target‐level boundary conditions providing evidence consistent with both the information and combination mechanisms. The study contributes to corporate strategy research by integrating stakeholder and resource‐based view literatures, showing that higher stakeholder orientation is associated with lower marketability to potential buyers and providing evidence consistent with information and combination difficulties as possible explanations for this relationship. Managerial Summary Firms with higher stakeholder orientation—such as Burt's Bees, Whole Foods, and Ben & Jerry's—are often celebrated as acquisition successes, yet it remains unclear whether they are actually more or less likely to become acquisition targets in the first place. Despite being attractive candidates in principle, in a large sample of U.S. public firms over a 20‐year period we find that on average, firms with higher stakeholder orientation are less likely to be targeted. Our analyses suggest two possible reasons: acquirers may find stakeholder‐based resources difficult to evaluate before acquisition and difficult to recombine afterward. These hurdles appear easier to overcome when targets receive analyst coverage, have more highly stakeholder‐oriented peers and common institutional investors, and when acquirers are themselves more stakeholder‐oriented or experienced.",
+          "abstract_source": "Crossref",
+          "ai_related": false,
+          "author_affiliations": {
+            "Emanuele L. M. Bettinazzi": [
+              "Institute of Management and Organization Università della Svizzera Italiana (USI) Lugano Switzerland"
+            ],
+            "Olga Hawn": [
+              "Kenan‐Flagler Business School University of North Carolina Chapel Hill Chapel Hill North Carolina USA"
+            ]
+          },
+          "authors": [
+            "Emanuele L. M. Bettinazzi",
+            "Olga Hawn"
+          ],
+          "constructs": [
+            "Stakeholder Orientation",
+            "Resource-Based View"
+          ],
+          "doi": "10.1002/smj.70166",
+          "is_editorial": false,
+          "journal": "Strategic Management Journal",
+          "journal_short": "SMJ",
+          "method": "준실험",
+          "method_detail": "종단 패널 분석",
+          "pa_related": false,
+          "publication_date": "2026-12-23",
+          "stable_id": "doi:10.1002/smj.70166",
+          "summary_basis": "abstract",
+          "summary_ko": "미국 상장기업 3,669곳의 20년 종단자료를 사용해 stakeholder orientation이 인수 대상이 될 가능성에 미치는 영향을 분석했다. stakeholder orientation이 높은 기업은 평균적으로 인수 대상이 될 가능성이 낮았으며, 인수자가 stakeholder 기반 자원을 사전에 평가하고 인수 후 재결합하기 어렵다는 정보·결합 메커니즘과 일치하는 결과가 나타났다.",
+          "title": "Stakeholder orientation and the odds of being acquired",
+          "topic_area": "거버넌스·협력",
+          "url": "https://doi.org/10.1002/smj.70166"
+        }
+      ],
+      "status": "prepared"
     }
   },
   "pending": {
@@ -46220,7 +46422,7 @@
         "title": "Whose self-schema? Distinguishing self-models from learned models of human self-report in AI",
         "url": "https://doi.org/10.1073/pnas.2638367123"
       },
-      "last_checked_at": "2026-12-23T12:00:40.537325+00:00"
+      "last_checked_at": "2026-12-24T12:01:11.800201+00:00"
     }
   },
   "skipped": {
