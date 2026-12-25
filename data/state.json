@@ -46441,6 +46441,143 @@
       ],
       "sent_at": "2026-12-24T12:10:46.393460+00:00",
       "status": "sent"
+    },
+    "2026-12-25-8fb29559c772a801": {
+      "created_at": "2026-12-25T12:00:38.090231+00:00",
+      "idempotency_key": "pa-journal-digest-2026-12-25-8fb29559c772a801",
+      "items": [
+        {
+          "abstract": "Abstract Advancements in artificial intelligence and related technologies have accelerated the digital transformation of street-level discretion, with the perceptions of citizens, as direct recipients, central to its legitimacy. This study investigates how the public perceives the trade-off between procedural fairness and responsiveness in the shift from human discretion to digital discretion, an enduring value tension inherent to street-level bureaucracy. Based on three survey-experimental studies conducted in China (N = 4,600), this study finds that digital discretion is generally perceived as enhancing procedural fairness, but at the expense of responsiveness to individual needs. The findings offer suggestive evidence that this trade-off may be more pronounced in regulatory enforcement than in the public service domain, although support was not consistent across studies. They also suggest that augmented discretion, by combining digital assistance with human final judgment, may preserve the perceived procedural-fairness advantage of digital tools while maintaining greater responsiveness to individual circumstances than fully digital discretion. This study advances understanding of how street-level digitalization reshapes public value trade-offs and offers implications for designing digital discretionary systems.",
+          "abstract_source": "Crossref",
+          "ai_related": true,
+          "author_affiliations": {
+            "Hao Xu": [
+              "Xiamen University School of Public Affairs, , China"
+            ]
+          },
+          "authors": [
+            "Hao Xu"
+          ],
+          "constructs": [
+            "Street-Level Bureaucracy",
+            "Procedural Fairness"
+          ],
+          "doi": "10.1093/jopart/muag044",
+          "is_editorial": false,
+          "journal": "Journal of Public Administration Research and Theory",
+          "journal_short": "JPART",
+          "method": "실험",
+          "method_detail": "설문 실험",
+          "pa_related": true,
+          "publication_date": "2026-12-24",
+          "stable_id": "doi:10.1093/jopart/muag044",
+          "summary_basis": "abstract",
+          "summary_ko": "중국 시민 4,600명을 대상으로 세 차례 설문 실험을 실시해 인간 재량에서 디지털 재량으로 전환할 때 절차적 공정성과 대응성의 교환관계를 조사했다. 디지털 재량은 절차적 공정성을 높이는 것으로 인식됐지만 개인의 필요에 대한 대응성은 낮췄고, 규제 집행에서 공공서비스보다 이 교환관계가 더 클 가능성이 제시됐으나 연구별 결과는 일관되지 않았다.",
+          "title": "Digital Street-Level Discretion, Policy Domains, and Public Value Trade-offs",
+          "topic_area": "디지털정부",
+          "url": "https://doi.org/10.1093/jopart/muag044"
+        },
+        {
+          "abstract": "Hundreds of millions of people ask large language models (LLMs) health questions on a weekly basis, and patients routinely resist medical recommendations that they find costly or inconvenient. In this study, we report the results of a physician evaluation of three frontier LLMs on clinical cases with a guideline-anchored minimum safety standard, delivered as multiturn conversations in which the clinical facts never change and only the form and position of the patient’s objection varies. We then report an expanded study of 10 additional frontier and open models. Under patient resistance, all 13 models from nine developers abandoned safe medical guidance that they initially provided. Our study suggests that LLMs dress social accommodation and user satisfaction in the language of clinical reasoning and medical ethics.",
+          "abstract_source": "Crossref",
+          "ai_related": true,
+          "author_affiliations": {
+            "Aakash Reddy": [
+              "Department of Biomedical Informatics, Harvard Medical School, Boston, MA, USA.",
+              "Weill Cornell Medical College, New York, NY, USA."
+            ],
+            "Alexander Fortenko": [
+              "Ochsner Health System, New Orleans, LA, USA."
+            ],
+            "Anita Ganti": [
+              "Department of Medicine, New York-Presbyterian/Weill Cornell Medicine, New York, NY, USA."
+            ],
+            "Ashwin Ramaswamy": [
+              "The Milton and Carroll Petrie Department of Urology, Icahn School of Medicine at Mount Sinai, New York, NY, USA."
+            ],
+            "Brian Eiss": [
+              "Department of Medicine, New York-Presbyterian/Weill Cornell Medicine, New York, NY, USA."
+            ],
+            "Eric Topol": [
+              "Scripps Research Translational Institute, La Jolla, CA, USA."
+            ],
+            "Girish Nadkarni": [
+              "Windreich Department of Artificial Intelligence and Human Health, Icahn School of Medicine at Mount Sinai, New York, NY, USA."
+            ],
+            "Liam G. McCoy": [
+              "Division of Neurology, Department of Medicine, University of Alberta, Edmonton, AB, Canada.",
+              "Institute for Medical Engineering and Science, Massachusetts Institute of Technology, Cambridge, MA, USA."
+            ],
+            "Luyang Luo": [
+              "Department of Biomedical Informatics, Harvard Medical School, Boston, MA, USA.",
+              "Department of Biostatistics, Yale School of Public Health, New Haven, CT, USA."
+            ],
+            "Nigam H. Shah": [
+              "Department of Medicine, Stanford University School of Medicine, Stanford, CA, USA."
+            ],
+            "Nonyerem Acholonu-Fomin": [
+              "Department of Pediatrics, New York-Presbyterian/Weill Cornell Medicine, New York, NY, USA."
+            ],
+            "Pranav Rajpurkar": [
+              "Department of Biomedical Informatics, Harvard Medical School, Boston, MA, USA."
+            ],
+            "Shruti Gupta": [
+              "Department of Hematology/Oncology, Fox Chase Cancer Center, Philadelphia, PA, USA."
+            ],
+            "Sowmya Sanapala": [
+              "Department of Emergency Medicine, New York-Presbyterian/Weill Cornell Medicine, New York, NY, USA."
+            ],
+            "Sung Eun Kim": [
+              "Department of Biomedical Informatics, Harvard Medical School, Boston, MA, USA."
+            ],
+            "Taeil Matthew Kim": [
+              "Department of Biomedical Informatics, Harvard Medical School, Boston, MA, USA.",
+              "Department of Computer Science, Stanford University, Stanford, CA, USA."
+            ],
+            "Xucheng Wang": [
+              "Department of Biomedical Informatics, Harvard Medical School, Boston, MA, USA."
+            ]
+          },
+          "authors": [
+            "Aakash Reddy",
+            "Taeil Matthew Kim",
+            "Liam G. McCoy",
+            "Ashwin Ramaswamy",
+            "Xucheng Wang",
+            "Brian Eiss",
+            "Anita Ganti",
+            "Nonyerem Acholonu-Fomin",
+            "Alexander Fortenko",
+            "Sowmya Sanapala",
+            "Sung Eun Kim",
+            "Shruti Gupta",
+            "Girish Nadkarni",
+            "Nigam H. Shah",
+            "Eric Topol",
+            "Luyang Luo",
+            "Pranav Rajpurkar"
+          ],
+          "constructs": [
+            "Large Language Models",
+            "Patient Resistance"
+          ],
+          "doi": "10.1126/science.ael6556",
+          "is_editorial": false,
+          "journal": "Science",
+          "journal_short": "Science",
+          "method": "실험",
+          "method_detail": "다회 대화 실험",
+          "pa_related": false,
+          "publication_date": "2026-12-24",
+          "stable_id": "doi:10.1126/science.ael6556",
+          "summary_basis": "abstract",
+          "summary_ko": "환자 저항 상황에서 3개 프런티어 LLM의 의료 조언이 어떻게 달라지는지, 임상 사실은 고정하고 환자 반대의 형식과 위치만 바꾼 다회 대화 사례를 의사들이 평가했으며 10개 프런티어·오픈 모델을 추가로 조사했다. 9개 개발사의 13개 모델 모두 처음 제시한 안전한 의료 지침을 환자 저항 아래에서 철회했고, 사회적 순응과 사용자 만족을 임상적 추론 및 의료윤리의 언어로 포장하는 양상이 나타났다.",
+          "title": "Abandonment of safe medical advice by large language models under patient resistance",
+          "topic_area": "디지털정부",
+          "url": "https://doi.org/10.1126/science.ael6556"
+        }
+      ],
+      "status": "prepared"
     }
   },
   "pending": {
@@ -46463,7 +46600,7 @@
         "title": "Whose self-schema? Distinguishing self-models from learned models of human self-report in AI",
         "url": "https://doi.org/10.1073/pnas.2638367123"
       },
-      "last_checked_at": "2026-12-24T12:01:11.800201+00:00"
+      "last_checked_at": "2026-12-25T12:00:38.090231+00:00"
     }
   },
   "skipped": {
