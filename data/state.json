@@ -46595,6 +46595,91 @@
       ],
       "sent_at": "2026-12-25T12:09:15.389308+00:00",
       "status": "sent"
+    },
+    "2026-12-26-90ffbbff243a2718": {
+      "created_at": "2026-12-26T12:00:38.737368+00:00",
+      "idempotency_key": "pa-journal-digest-2026-12-26-90ffbbff243a2718",
+      "items": [
+        {
+          "abstract": "Abstract Collaborative governance can diversify participation in policy decision-making but fail to expand the influence of communities with limited political power. We examine a pilot in Washington State, wherein collaborative governance regimes adopted community assemblies as deliberative extensions for engaging and elevating the policy priorities of marginalized communities. This layered arrangement designates assemblies as community-controlled spaces, and distances government from the deliberative process. Deliberative democracy theory endorses this approach on the condition that forums are connected to formal decision-making bodies, contrasting with collaborative governance theory that prioritizes cross-sectoral dialogue. We conduct a process study based on 18 interviews theoretical propositions that stipulate how assemblies navigate the tension between community control and CGR-connectedness to advance community-defined policy change. Analysis involves more than 1,000 pages of assembly records, 98 participant surveys, and 18 semi-structured interviews. Findings show that community assemblies increase participants’ civic capacity, but that policy-relevant knowledge and government champion(s) are important assets for ensuring assembly decisions are incorporated into government work. We contribute to collaborative governance scholarship by assessing community assemblies as a methodology for increasing marginalized communities’ input, and offer new insights on designing layered arrangements that can give deliberative forums meaningful influence in formal governing institutions while preserving their independence.",
+          "abstract_source": "Crossref",
+          "ai_related": false,
+          "author_affiliations": {
+            "Cory L Struthers": [
+              "University of Washington Evans School of Public Policy, , 4105 George Washington Lane Northeast, Seattle, WA 98105, USA"
+            ],
+            "Esther Min": [
+              "Front and Centered , 2800 1st Avenue, Suite 201, Seattle, WA 98121, USA"
+            ],
+            "Katherine R Cheng": [
+              "University of Washington Evans School of Public Policy, , 4105 George Washington Lane Northeast, Seattle, WA 98105, USA"
+            ]
+          },
+          "authors": [
+            "Katherine R Cheng",
+            "Cory L Struthers",
+            "Esther Min"
+          ],
+          "constructs": [
+            "Collaborative Governance",
+            "Deliberative Democracy"
+          ],
+          "doi": "10.1093/jopart/muag043",
+          "is_editorial": false,
+          "journal": "Journal of Public Administration Research and Theory",
+          "journal_short": "JPART",
+          "method": "질적연구",
+          "method_detail": "과정 연구",
+          "pa_related": true,
+          "publication_date": "2026-12-24",
+          "stable_id": "doi:10.1093/jopart/muag043",
+          "summary_basis": "abstract",
+          "summary_ko": "워싱턴주 시범사업에서 협력적 거버넌스 체제가 소외된 공동체의 정책 우선순위를 반영하기 위해 도입한 커뮤니티 총회를 1,000쪽이 넘는 기록, 참여자 설문 98건, 반구조화 인터뷰 18건으로 분석했다. 총회는 참여자의 시민 역량을 높였지만, 결정이 정부 업무에 반영되려면 정책 관련 지식과 정부 내부의 옹호자가 필요했다.",
+          "title": "Advancing Equity in Collaborative Governance Regimes: Community Assemblies as Deliberative Extensions",
+          "topic_area": "거버넌스·협력",
+          "url": "https://doi.org/10.1093/jopart/muag043"
+        },
+        {
+          "abstract": "ABSTRACT This retrospective longitudinal observational study investigates how political environments and individual sociodemographics shape the tenure of permanent and acting/interim police executives across 98 major cities over 36 years (1985–2021), using archival records, media sources, and public records requests. Tracking thousands of leadership episodes, we find that departure risk increases with time in the position, with average tenure of approximately 5 years for permanent executives and 4.8 months for acting/interim executives. Longer tenure is associated with council‐manager governments and selections under White mayors and Republican‐affiliated mayors, while women and executives of color exhibit shorter tenure in permanent positions but longer tenure in acting/interim positions, though these differences do not consistently reach statistical significance. After 2006, permanent executive tenure declined while acting/interim tenure increased, though cohort differences were modest. This study provides the first multicity longitudinal evidence on police executive tenure, offering insights for theory, governance, and practice.",
+          "abstract_source": "Crossref",
+          "ai_related": false,
+          "author_affiliations": {
+            "Amie M. Schuck": [
+              "University of Illinois Chicago Chicago Illinois USA"
+            ],
+            "Cara Rabe‐Hemp": [
+              "College of Applied Sciences and Technology Illinois State University Normal Illinois USA"
+            ],
+            "John C. Navarro": [
+              "Sam Houston State University Huntsville Texas USA"
+            ]
+          },
+          "authors": [
+            "John C. Navarro",
+            "Amie M. Schuck",
+            "Cara Rabe‐Hemp"
+          ],
+          "constructs": [
+            "Executive Tenure",
+            "Political Environment"
+          ],
+          "doi": "10.1111/puar.70248",
+          "is_editorial": false,
+          "journal": "Public Administration Review",
+          "journal_short": "PAR",
+          "method": "질적연구",
+          "method_detail": "종단 관찰연구",
+          "pa_related": true,
+          "publication_date": "2026-12-25",
+          "stable_id": "doi:10.1111/puar.70248",
+          "summary_basis": "abstract",
+          "summary_ko": "1985~2021년 미국 주요 도시 98곳의 경찰 수장 재임을 대상으로 정치 환경과 개인 사회인구학적 특성이 상임 및 직무대행·임시 수장의 재임 기간과 이탈 위험에 미치는 양상을 기록자료, 언론자료, 정보공개청구 자료로 추적했다. 재임 기간이 길수록 이탈 위험이 높았고, 상임 수장의 평균 재임 기간은 약 5년, 직무대행·임시 수장은 4.8개월이었으며, 의회·관리자형 정부와 백인 및 공화당 연계 시장의 선임에서 더 긴 재임 기간이 나타났다.",
+          "title": "Survivability at the Helm: Political Environments and Police Executive Tenure in America's Largest Cities",
+          "topic_area": "조직·인사",
+          "url": "https://doi.org/10.1111/puar.70248"
+        }
+      ],
+      "status": "prepared"
     }
   },
   "pending": {
@@ -46617,7 +46702,7 @@
         "title": "Whose self-schema? Distinguishing self-models from learned models of human self-report in AI",
         "url": "https://doi.org/10.1073/pnas.2638367123"
       },
-      "last_checked_at": "2026-12-25T12:00:38.090231+00:00"
+      "last_checked_at": "2026-12-26T12:00:38.737368+00:00"
     }
   },
   "skipped": {
