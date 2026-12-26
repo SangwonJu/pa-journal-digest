@@ -4096,6 +4096,14 @@
       "sent_at": "2026-11-30T16:51:13.325862+00:00",
       "title": "Written and Unwritten Burdens: Experimental Evidence on Nonprofit Perceptions of Government and Foundation Grant Applications"
     },
+    "doi:10.1093/jopart/muag043": {
+      "batch_id": "2026-12-26-90ffbbff243a2718",
+      "doi": "10.1093/jopart/muag043",
+      "journal": "Journal of Public Administration Research and Theory",
+      "publication_date": "2026-12-24",
+      "sent_at": "2026-12-26T12:10:24.678026+00:00",
+      "title": "Advancing Equity in Collaborative Governance Regimes: Community Assemblies as Deliberative Extensions"
+    },
     "doi:10.1093/jopart/muag044": {
       "batch_id": "2026-12-25-8fb29559c772a801",
       "doi": "10.1093/jopart/muag044",
@@ -5815,6 +5823,14 @@
       "publication_date": "2026-12-23",
       "sent_at": "2026-12-24T12:10:46.393460+00:00",
       "title": "Structured Diversity: The Reconstruction of Public Administration Education in Postcommunist Romania"
+    },
+    "doi:10.1111/puar.70248": {
+      "batch_id": "2026-12-26-90ffbbff243a2718",
+      "doi": "10.1111/puar.70248",
+      "journal": "Public Administration Review",
+      "publication_date": "2026-12-25",
+      "sent_at": "2026-12-26T12:10:24.678026+00:00",
+      "title": "Survivability at the Helm: Political Environments and Police Executive Tenure in America's Largest Cities"
     },
     "doi:10.1111/puar.70249": {
       "batch_id": "2026-12-24-aaf55326ee4fe23a",
@@ -46679,7 +46695,8 @@
           "url": "https://doi.org/10.1111/puar.70248"
         }
       ],
-      "status": "prepared"
+      "sent_at": "2026-12-26T12:10:24.678026+00:00",
+      "status": "sent"
     }
   },
   "pending": {
