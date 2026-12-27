@@ -46697,31 +46697,94 @@
       ],
       "sent_at": "2026-12-26T12:10:24.678026+00:00",
       "status": "sent"
-    }
-  },
-  "pending": {
-    "doi:10.1073/pnas.2638367123": {
-      "first_seen_at": "2026-12-21T12:00:49.764486+00:00",
-      "item": {
-        "author_affiliations": {
-          "Carlos Acuña": [
-            "Emeritus Professor of Neuroscience, Universidade de Santiago de Compostela"
-          ]
+    },
+    "2026-12-27-79b0307ab2ec17d5": {
+      "created_at": "2026-12-27T12:00:35.593219+00:00",
+      "idempotency_key": "pa-journal-digest-2026-12-27-79b0307ab2ec17d5",
+      "items": [
+        {
+          "abstract": "This study investigates how transformational leadership affects job performance in a large municipal government in central India, focusing on the mediating role of self-efficacy and the moderating effect of public service motivation (PSM). Grounded in Sustainable Development Goal 16 (Peace, Justice, and Strong Institutions), it examines how leadership behaviors enhance effective local governance. Survey data from 751 municipal officials indicate that transformational leadership is positively associated with employees’ self-efficacy, which, in turn, is positively associated with job performance. These findings suggest that supportive and vision-oriented leadership behaviors may be particularly relevant to employees’ confidence and perceived performance during crises such as the COVID-19 pandemic. The findings highlight the psychological pathways linking leadership to performance and contribute to public personnel management literature by linking self-efficacy and leadership to institutional effectiveness. The study provides practical insights for public sectors seeking to build accountable and inclusive institutions through empowered, motivated employees.",
+          "abstract_source": "Crossref",
+          "ai_related": false,
+          "author_affiliations": {
+            "Abdollah Zeraatpisheh": [
+              "The University of Texas at Dallas, Richardson, USA"
+            ],
+            "Himanshu Rai": [
+              "Indian Institute of Management Indore, Madhya Pradesh, India"
+            ],
+            "Mansi Rastogi": [
+              "Assam University, Silchar, India"
+            ],
+            "Meghna Sabharwal": [
+              "The University of Texas at Dallas, Richardson, USA"
+            ],
+            "Prashant Salwan": [
+              "Indian Institute of Management Indore, Madhya Pradesh, India"
+            ]
+          },
+          "authors": [
+            "Abdollah Zeraatpisheh",
+            "Prashant Salwan",
+            "Meghna Sabharwal",
+            "Himanshu Rai",
+            "Mansi Rastogi"
+          ],
+          "constructs": [
+            "Transformational Leadership",
+            "Self-Efficacy"
+          ],
+          "doi": "10.1177/0734371x261514838",
+          "is_editorial": false,
+          "journal": "Review of Public Personnel Administration",
+          "journal_short": "ROPPA",
+          "method": "서베이",
+          "method_detail": "횡단 설문",
+          "pa_related": true,
+          "publication_date": "2026-12-26",
+          "stable_id": "doi:10.1177/0734371x261514838",
+          "summary_basis": "abstract",
+          "summary_ko": "중부 인도의 한 대규모 지방정부에서 변혁적 리더십이 직무성과에 미치는 경로를 자기효능감의 매개효과와 PSM의 조절효과를 중심으로 조사했다. 지방정부 공무원 751명의 설문자료를 분석한 결과, 변혁적 리더십은 자기효능감과, 자기효능감은 직무성과와 정(+)의 연관을 보였다.",
+          "title": "Linking Transformational Leadership to Job Performance: A Mediated-Moderated Model for Sustainable Development Goals Implementation",
+          "topic_area": "조직·인사",
+          "url": "https://doi.org/10.1177/0734371x261514838"
         },
-        "authors": [
-          "Carlos Acuña"
-        ],
-        "doi": "10.1073/pnas.2638367123",
-        "journal": "Proceedings of the National Academy of Sciences",
-        "journal_short": "PNAS",
-        "publication_date": "2026-12-18",
-        "stable_id": "doi:10.1073/pnas.2638367123",
-        "title": "Whose self-schema? Distinguishing self-models from learned models of human self-report in AI",
-        "url": "https://doi.org/10.1073/pnas.2638367123"
-      },
-      "last_checked_at": "2026-12-26T12:00:38.737368+00:00"
+        {
+          "abstract": null,
+          "abstract_source": null,
+          "ai_related": true,
+          "author_affiliations": {
+            "Carlos Acuña": [
+              "Emeritus Professor of Neuroscience, Universidade de Santiago de Compostela"
+            ]
+          },
+          "authors": [
+            "Carlos Acuña"
+          ],
+          "constructs": [
+            "인간 자기보고를 학습한 모델",
+            "자기모델"
+          ],
+          "doi": "10.1073/pnas.2638367123",
+          "is_editorial": false,
+          "journal": "Proceedings of the National Academy of Sciences",
+          "journal_short": "PNAS",
+          "method": "방법 미상",
+          "method_detail": null,
+          "pa_related": false,
+          "publication_date": "2026-12-18",
+          "stable_id": "doi:10.1073/pnas.2638367123",
+          "summary_basis": "title",
+          "summary_ko": "제목 기준: AI에서 인간 자기보고를 학습한 모델과 AI 자체의 자기모델을 구분하는 문제를 다뤘다.",
+          "title": "Whose self-schema? Distinguishing self-models from learned models of human self-report in AI",
+          "topic_area": "분야 미상",
+          "url": "https://doi.org/10.1073/pnas.2638367123"
+        }
+      ],
+      "status": "prepared"
     }
   },
+  "pending": {},
   "skipped": {
     "doi:10.1002/pam.70127": {
       "checked_at": "2026-12-04T12:00:36.013111+00:00",
