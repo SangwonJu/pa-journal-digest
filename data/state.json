@@ -46799,6 +46799,166 @@
       ],
       "sent_at": "2026-12-27T12:04:17.043481+00:00",
       "status": "sent"
+    },
+    "2026-12-28-7bb011b2bb5031d1": {
+      "created_at": "2026-12-28T12:00:38.892284+00:00",
+      "idempotency_key": "pa-journal-digest-2026-12-28-7bb011b2bb5031d1",
+      "items": [
+        {
+          "abstract": "Abstract During international crises, domestic populations encounter competing strategic narratives that shape public understanding. Affective Intelligence Theory (AIT) suggests that anxiety disrupts habitual political thinking, prompting individuals to seek more information, engage with a broader range of sources, and exhibit greater openness to counter‐attitudinal perspectives. While well‐supported in Western democratic contexts, its generalizability remains underexplored. This study tests AIT during an international crisis in Kazakhstan, where residents confront competing narratives about Russia's full‐scale invasion of Ukraine. I field a preregistered online experiment ( n = 649) with a validated anxiety induction and measure information behavior. The results show no significant effects of anxiety on these behaviors, challenging AIT's assumptions. Despite successful anxiety induction, respondents did not seek more information, engage with diverse media, or reconsider prior attitudes. These findings suggest that the predictions of AIT are conditional, highlighting the need to revisit how emotional mechanisms shape information behavior across diverse information environments.",
+          "abstract_source": "Crossref",
+          "ai_related": false,
+          "author_affiliations": {
+            "Raushan Zhandayeva": [
+              "Institute for Data, Democracy &amp; Politics George Washington University Washington DC USA"
+            ]
+          },
+          "authors": [
+            "Raushan Zhandayeva"
+          ],
+          "constructs": [
+            "Affective Intelligence Theory",
+            "Information Behavior"
+          ],
+          "doi": "10.1111/ajps.70099",
+          "is_editorial": false,
+          "journal": "American Journal of Political Science",
+          "journal_short": "AJPS",
+          "method": "실험",
+          "method_detail": "설문 실험",
+          "pa_related": false,
+          "publication_date": "2026-12-27",
+          "stable_id": "doi:10.1111/ajps.70099",
+          "summary_basis": "abstract",
+          "summary_ko": "러시아의 우크라이나 전면 침공을 둘러싼 경쟁적 서사가 있는 카자흐스탄에서 불안이 정보 탐색과 태도에 미치는 영향을 사전등록 온라인 실험(n=649)으로 검증했다. 불안 유도는 성공했지만 정보 추가 탐색, 다양한 미디어 이용, 기존 태도 재고에는 유의한 효과가 나타나지 않아 Affective Intelligence Theory의 예측이 조건적일 수 있음을 시사했다.",
+          "title": "Does Affective Intelligence Theory generalize? Evidence from the Russia–Ukraine War",
+          "topic_area": "시민·민주성",
+          "url": "https://doi.org/10.1111/ajps.70099"
+        },
+        {
+          "abstract": "Abstract Political discussions serve many important functions in democracy but increasingly occur on social media where incivility pervades. How does incivility in online political discussions impact conversational dynamics and outcomes? Using a novel research platform, we conducted a preregistered experiment testing the causal effects of incivility in online political discussions. Participants used a mobile application to access a social media feed manipulated to vary in political incivility, with discussions driven by synthetic users powered by GPT‐4. Participants in the uncivil feed report less comfort sharing their views but actually created more posts. They were less likely to comment on political posts, and the content they contributed contained more uncivil features, such as profanity and insults. Furthermore, exposure to the uncivil condition led to more negative views of the out‐party, while in‐party ratings remained unchanged. These findings highlight how uncivil political discussions on social media simultaneously discourage open expression while fueling hostility.",
+          "abstract_source": "Crossref",
+          "ai_related": false,
+          "author_affiliations": {
+            "Alexander Volfovsky": [
+              "Associate Professor, Departments of Political Science and Computer Science Duke University Durham North Carolina USA"
+            ],
+            "Christopher A. Bail": [
+              "Professor, Departments of Sociology, Public Policy, Political Science, and Computer Science Duke University Durham North Carolina USA"
+            ],
+            "D. Sunshine Hillygus": [
+              "Professor, Departments of Political Science and Public Policy Duke University Durham North Carolina USA"
+            ],
+            "Maxwell B. Allamong": [
+              "Assistant Professor, Department of Political Science University of Houston Houston Texas USA"
+            ]
+          },
+          "authors": [
+            "Maxwell B. Allamong",
+            "Christopher A. Bail",
+            "D. Sunshine Hillygus",
+            "Alexander Volfovsky"
+          ],
+          "constructs": [
+            "Political Incivility",
+            "Out-Party Attitudes"
+          ],
+          "doi": "10.1111/ajps.70104",
+          "is_editorial": false,
+          "journal": "American Journal of Political Science",
+          "journal_short": "AJPS",
+          "method": "실험",
+          "method_detail": "모바일 앱 실험",
+          "pa_related": false,
+          "publication_date": "2026-12-27",
+          "stable_id": "doi:10.1111/ajps.70104",
+          "summary_basis": "abstract",
+          "summary_ko": "GPT-4 기반 합성 사용자가 이끄는 소셜미디어 피드를 활용한 사전등록 실험으로 정치적 비시민성이 온라인 토론의 대화와 결과에 미치는 인과효과를 검증했다. 비시민적 피드에 노출된 참가자는 의견 공유에 덜 편안하다고 보고했지만 게시물은 더 많이 작성했고, 정치 게시물에 댓글을 덜 달았으며 더 많은 욕설과 모욕을 포함한 글을 작성하고 상대 정당에 대해 더 부정적으로 평가했다.",
+          "title": "The causal effects of political incivility in social media discussions",
+          "topic_area": "시민·민주성",
+          "url": "https://doi.org/10.1111/ajps.70104"
+        },
+        {
+          "abstract": "Despite growing recognition of the family’s role in entrepreneurship, research at the family–entrepreneurship nexus remains fragmented across disciplines and theoretical perspectives. We address this fragmentation through an interdisciplinary integrative review of 272 articles published between 1992 and 2026, spanning entrepreneurship, strategy, international business, organization studies, human resource management, organizational psychology, sociology, economics, and finance. We develop an integrative framework that organizes family factors into four dimensions—entrepreneurial family members, family resources, family demands, and family composition—and synthesizes their influences across four stages of the entrepreneurial journey: initiation, engagement, performance, and exit. At each stage, we identify relevant family factors and synthesize empirical findings on their relationships with entrepreneurial outcomes, discussing the mechanisms and contextual conditions underlying these relationships. We further distinguish between influences from the family of origin and those from the family of procreation and examine how these influences vary across entrepreneurial stages. Building on this synthesis, we outline four areas for future research to advance a more diverse, nuanced, and dynamic understanding of the family–entrepreneurship nexus. Lastly, we discuss practical implications for entrepreneurs and their families, family businesses, and policymakers.",
+          "abstract_source": "Crossref",
+          "ai_related": false,
+          "author_affiliations": {
+            "Siqi Wang": [
+              "Aston University"
+            ],
+            "Yifan Hao": [
+              "University of Bath"
+            ]
+          },
+          "authors": [
+            "Yifan Hao",
+            "Siqi Wang"
+          ],
+          "constructs": [
+            "Family Resources",
+            "Entrepreneurial Journey"
+          ],
+          "doi": "10.1177/01492063261513692",
+          "is_editorial": false,
+          "journal": "Journal of Management",
+          "journal_short": "JOM",
+          "method": "이론/개념",
+          "method_detail": "학제적 통합 문헌검토",
+          "pa_related": false,
+          "publication_date": "2026-12-27",
+          "stable_id": "doi:10.1177/01492063261513692",
+          "summary_basis": "abstract",
+          "summary_ko": "1992년부터 2026년까지 발표된 272편의 논문을 학제적으로 통합 검토해 가족 기업가정신 접점의 연구 분절을 정리하고, 가족 요인을 기업가적 가족 구성원·가족 자원·가족 요구·가족 구성의 네 차원으로 구분해 기업가 여정의 시작·참여·성과·퇴출 단계와 연결했다. 가족 요인의 영향과 작동 메커니즘 및 맥락 조건을 종합하고, 출신가족과 생식가족의 영향이 단계별로 어떻게 달라지는지 제시한 뒤 네 가지 향후 연구 방향과 실천적 함의를 제안했다.",
+          "title": "The Family–Entrepreneurship Nexus: An Integrative Review and Future Research Agenda",
+          "topic_area": "조직·인사",
+          "url": "https://doi.org/10.1177/01492063261513692"
+        },
+        {
+          "abstract": "ABSTRACT Leaders play a pivotal role in helping teams adapt to organizational change, yet limited research has examined how the effectiveness of different leadership behaviors varies across stages of team adaptation. Integrating the two‐stage model of team adaptation, ambidextrous leadership research, and regulatory focus theory (RFT), we develop a stage‐contingent model explaining how and when leader opening and closing behaviors facilitate team adaptation. We propose that closing behaviors foster team prevention focus, helping teams minimize performance losses during disruption, whereas opening behaviors foster team promotion focus, facilitating performance gains during recovery. We further theorize that team bureaucracy shapes these motivational pathways by strengthening the prevention‐focused pathway during disruption while weakening the promotion‐focused pathway during recovery. We tested our model using multisource, multiwave survey data from 108 production teams undergoing a major business transformation. The findings supported most of our hypotheses. During disruption, leader closing behaviors were associated with fewer performance losses through team prevention focus, and this indirect effect was stronger for more bureaucratic teams. During recovery, leader opening behaviors were associated with greater performance gains through team promotion focus when team bureaucracy was low; this indirect relationship weakened as bureaucracy increased. These findings advance our understanding of leadership effectiveness by demonstrating the importance of aligning opening and closing behaviors with stage‐specific demands, while extending RFT by identifying collective regulatory focus as a motivational mechanism through which leadership shapes team adaptation over time.",
+          "abstract_source": "Crossref",
+          "ai_related": false,
+          "author_affiliations": {
+            "Herman H. M. Tse": [
+              "Monash University Australia Melbourne Victoria Australia"
+            ],
+            "Hirra Pervez Butt": [
+              "Corvinus University of Budapest Budapest Hungary"
+            ],
+            "Jane Terpstra‐Tong": [
+              "Monash University Malaysia Subang Jaya Malaysia"
+            ],
+            "Xingyu Feng": [
+              "Macau University of Science and Technology Macao SAR China",
+              "Monash University Australia Melbourne Victoria Australia"
+            ]
+          },
+          "authors": [
+            "Xingyu Feng",
+            "Herman H. M. Tse",
+            "Jane Terpstra‐Tong",
+            "Hirra Pervez Butt"
+          ],
+          "constructs": [
+            "Regulatory Focus Theory",
+            "Bureaucracy"
+          ],
+          "doi": "10.1002/job.70141",
+          "is_editorial": false,
+          "journal": "Journal of Organizational Behavior",
+          "journal_short": "JOB",
+          "method": "서베이",
+          "method_detail": "다파원 패널",
+          "pa_related": false,
+          "publication_date": "2026-12-27",
+          "stable_id": "doi:10.1002/job.70141",
+          "summary_basis": "abstract",
+          "summary_ko": "조직 변화에 적응하는 팀에서 단계별로 리더의 opening·closing 행동이 어떻게 작동하는지 다단계·다원천 설문으로 조사했다. 108개 생산팀 자료에서 disruption 단계에는 closing 행동이 team prevention focus를 거쳐 성과 손실을 줄였고, 회복 단계에는 bureaucracy가 낮을 때 opening 행동이 team promotion focus를 거쳐 성과 향상과 관련된 것으로 나타났다.",
+          "title": "Navigating the Team Adaptation Process: A Dynamic Regulatory Focus Model of Ambidextrous Leadership",
+          "topic_area": "조직·인사",
+          "url": "https://doi.org/10.1002/job.70141"
+        }
+      ],
+      "status": "prepared"
     }
   },
   "pending": {},
