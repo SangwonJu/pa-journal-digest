@@ -64,6 +64,14 @@
       "sent_at": "2026-12-09T12:12:26.148176+00:00",
       "title": "It Takes Two: The Effects of Contrasting Co‐Leader Behaviors on Team Functioning"
     },
+    "doi:10.1002/job.70141": {
+      "batch_id": "2026-12-28-7bb011b2bb5031d1",
+      "doi": "10.1002/job.70141",
+      "journal": "Journal of Organizational Behavior",
+      "publication_date": "2026-12-27",
+      "sent_at": "2026-12-28T12:12:13.542276+00:00",
+      "title": "Navigating the Team Adaptation Process: A Dynamic Regulatory Focus Model of Ambidextrous Leadership"
+    },
     "doi:10.1002/pam.70126": {
       "batch_id": "2026-09-01-1560b88b8d2d7127",
       "doi": "10.1002/pam.70126",
@@ -4464,6 +4472,14 @@
       "sent_at": "2026-12-20T12:07:23.145399+00:00",
       "title": "The Lorax Problem: Guardianship of Nature"
     },
+    "doi:10.1111/ajps.70099": {
+      "batch_id": "2026-12-28-7bb011b2bb5031d1",
+      "doi": "10.1111/ajps.70099",
+      "journal": "American Journal of Political Science",
+      "publication_date": "2026-12-27",
+      "sent_at": "2026-12-28T12:12:13.542276+00:00",
+      "title": "Does Affective Intelligence Theory generalize? Evidence from the Russia–Ukraine War"
+    },
     "doi:10.1111/ajps.70100": {
       "batch_id": "2026-12-22-e7b7d4307da3d35b",
       "doi": "10.1111/ajps.70100",
@@ -4471,6 +4487,14 @@
       "publication_date": "2026-12-21",
       "sent_at": "2026-12-22T12:13:33.586664+00:00",
       "title": "The logic of direct action"
+    },
+    "doi:10.1111/ajps.70104": {
+      "batch_id": "2026-12-28-7bb011b2bb5031d1",
+      "doi": "10.1111/ajps.70104",
+      "journal": "American Journal of Political Science",
+      "publication_date": "2026-12-27",
+      "sent_at": "2026-12-28T12:12:13.542276+00:00",
+      "title": "The causal effects of political incivility in social media discussions"
     },
     "doi:10.1111/gove.70148": {
       "batch_id": "2026-08-07-e44e788bbaf25d83-resend-20260807T091716Z-resend-20260807T092548Z",
@@ -6231,6 +6255,14 @@
       "publication_date": "2026-12-09",
       "sent_at": "2026-12-10T12:05:50.751367+00:00",
       "title": "Explaining the Impact of Pay Transparency on Negative Peer-Directed Behavior: The Role of Social Mindfulness"
+    },
+    "doi:10.1177/01492063261513692": {
+      "batch_id": "2026-12-28-7bb011b2bb5031d1",
+      "doi": "10.1177/01492063261513692",
+      "journal": "Journal of Management",
+      "publication_date": "2026-12-27",
+      "sent_at": "2026-12-28T12:12:13.542276+00:00",
+      "title": "The Family–Entrepreneurship Nexus: An Integrative Review and Future Research Agenda"
     },
     "doi:10.1177/02750740261473616": {
       "batch_id": "2026-08-10-379897b0e0907946",
@@ -46958,7 +46990,8 @@
           "url": "https://doi.org/10.1002/job.70141"
         }
       ],
-      "status": "prepared"
+      "sent_at": "2026-12-28T12:12:13.542276+00:00",
+      "status": "sent"
     }
   },
   "pending": {},
