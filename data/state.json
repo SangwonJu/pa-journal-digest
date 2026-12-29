@@ -46992,6 +46992,59 @@
       ],
       "sent_at": "2026-12-28T12:12:13.542276+00:00",
       "status": "sent"
+    },
+    "2026-12-29-794441e452bf5c20": {
+      "created_at": "2026-12-29T12:00:42.377478+00:00",
+      "idempotency_key": "pa-journal-digest-2026-12-29-794441e452bf5c20",
+      "items": [
+        {
+          "abstract": "As a labor-augmenting technology, large language models (LLMs) have the potential to accelerate scientific activity across the research pipeline. But even when performing on par with humans, LLMs bring unintended consequences by altering the balance of frictions and inducements that steer research effort. We develop a simple mathematical model to illustrate. Where LLMs are useful primarily as tools for discovering promising projects, researchers will become more selective about what they publish; where they facilitate the process of publishing existing data, researchers will become less selective. By allowing scientists to work more quickly, LLMs raise the opportunity cost of researcher time. Often this shift leads researchers to refine papers less thoroughly, depending on where in the research pipeline LLMs are most helpful. Enticing as it is to imagine that LLMs will save time on mundane tasks and thus create space for us to think deeply and develop projects completely, our results temper such hopes.",
+          "abstract_source": "Crossref",
+          "ai_related": true,
+          "author_affiliations": {
+            "Carl T. Bergstrom": [
+              "Department of Biology, University of Washington",
+              "Santa Fe Institute",
+              "Center for Information Technology Policy, Princeton University"
+            ],
+            "Eamon Duede": [
+              "Department of Philosophy, Purdue University",
+              "Department of Psychology, Princeton University"
+            ],
+            "Kevin Gross": [
+              "Department of Statistics, North Carolina State University"
+            ],
+            "M. J. Crockett": [
+              "Department of Psychology, Princeton University"
+            ]
+          },
+          "authors": [
+            "Eamon Duede",
+            "Kevin Gross",
+            "M. J. Crockett",
+            "Carl T. Bergstrom"
+          ],
+          "constructs": [
+            "Labor Augmentation",
+            "Opportunity Cost"
+          ],
+          "doi": "10.1073/pnas.2625657124",
+          "is_editorial": false,
+          "journal": "Proceedings of the National Academy of Sciences",
+          "journal_short": "PNAS",
+          "method": "이론/개념",
+          "method_detail": "수학적 모형",
+          "pa_related": false,
+          "publication_date": "2026-12-28",
+          "stable_id": "doi:10.1073/pnas.2625657124",
+          "summary_basis": "abstract",
+          "summary_ko": "LLM이 연구 파이프라인에서 노동을 보완할 때 연구 노력의 유인과 마찰이 어떻게 달라지는지 간단한 수학적 모형으로 분석했다. 유망한 프로젝트 발견에 주로 유용하면 연구자들이 출판에 더 선택적이 되지만, 기존 데이터의 출판을 돕는 경우에는 덜 선택적이 되며, LLM이 연구 과정의 어느 단계에서 유용한지에 따라 논문을 덜 철저히 다듬는 결과가 나타났다.",
+          "title": "The unintended consequences of large language models as a labor-augmenting technology in science",
+          "topic_area": "분야 미상",
+          "url": "https://doi.org/10.1073/pnas.2625657124"
+        }
+      ],
+      "status": "prepared"
     }
   },
   "pending": {},
