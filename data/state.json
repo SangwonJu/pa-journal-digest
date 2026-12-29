@@ -1824,6 +1824,14 @@
       "sent_at": "2026-12-09T12:12:26.148176+00:00",
       "title": "Can grant evaluation still distinguish scientific excellence?"
     },
+    "doi:10.1073/pnas.2625657124": {
+      "batch_id": "2026-12-29-794441e452bf5c20",
+      "doi": "10.1073/pnas.2625657124",
+      "journal": "Proceedings of the National Academy of Sciences",
+      "publication_date": "2026-12-28",
+      "sent_at": "2026-12-29T12:16:07.263373+00:00",
+      "title": "The unintended consequences of large language models as a labor-augmenting technology in science"
+    },
     "doi:10.1073/pnas.2627448123": {
       "batch_id": "2026-11-23-945f31e8fecba637",
       "doi": "10.1073/pnas.2627448123",
@@ -47044,7 +47052,8 @@
           "url": "https://doi.org/10.1073/pnas.2625657124"
         }
       ],
-      "status": "prepared"
+      "sent_at": "2026-12-29T12:16:07.263373+00:00",
+      "status": "sent"
     }
   },
   "pending": {},
