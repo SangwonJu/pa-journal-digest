@@ -4496,6 +4496,14 @@
       "sent_at": "2026-12-22T12:13:33.586664+00:00",
       "title": "The logic of direct action"
     },
+    "doi:10.1111/ajps.70101": {
+      "batch_id": "2026-12-30-6475c5db91aec87a",
+      "doi": "10.1111/ajps.70101",
+      "journal": "American Journal of Political Science",
+      "publication_date": "2026-12-29",
+      "sent_at": "2026-12-30T12:07:32.614770+00:00",
+      "title": "Enclaves of isolation: Violence and political participation in US cities"
+    },
     "doi:10.1111/ajps.70104": {
       "batch_id": "2026-12-28-7bb011b2bb5031d1",
       "doi": "10.1111/ajps.70104",
@@ -4503,6 +4511,14 @@
       "publication_date": "2026-12-27",
       "sent_at": "2026-12-28T12:12:13.542276+00:00",
       "title": "The causal effects of political incivility in social media discussions"
+    },
+    "doi:10.1111/ajps.70112": {
+      "batch_id": "2026-12-30-6475c5db91aec87a",
+      "doi": "10.1111/ajps.70112",
+      "journal": "American Journal of Political Science",
+      "publication_date": "2026-12-29",
+      "sent_at": "2026-12-30T12:07:32.614770+00:00",
+      "title": "All ambition is local: News consumption and the decision to run for office"
     },
     "doi:10.1111/gove.70148": {
       "batch_id": "2026-08-07-e44e788bbaf25d83-resend-20260807T091716Z-resend-20260807T092548Z",
@@ -47126,7 +47142,8 @@
           "url": "https://doi.org/10.1111/ajps.70101"
         }
       ],
-      "status": "prepared"
+      "sent_at": "2026-12-30T12:07:32.614770+00:00",
+      "status": "sent"
     }
   },
   "pending": {},
