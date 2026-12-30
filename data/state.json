@@ -47054,6 +47054,79 @@
       ],
       "sent_at": "2026-12-29T12:16:07.263373+00:00",
       "status": "sent"
+    },
+    "2026-12-30-6475c5db91aec87a": {
+      "created_at": "2026-12-30T12:00:36.267088+00:00",
+      "idempotency_key": "pa-journal-digest-2026-12-30-6475c5db91aec87a",
+      "items": [
+        {
+          "abstract": "Abstract Recent research suggests that the nationalization of the media environment means that people's interest in running for office may be driven largely by national rather than local forces. We argue, however, that there are theoretical reasons to expect that exposure to local news remains a primary catalyst of political ambition. To test this argument, we draw on observational and experimental data from the general population and potential candidates. Across multiple studies, we find that consumption of local news is strongly related to political ambition in general and to interest in running for local office specifically. Experimentally, we show that exposure to negative local news—stories highlighting local policy failures—serves as the mechanism spurring ambition. These findings have implications for accounts of candidate emergence and debates over nationalization, and suggest that further erosion of the local news environment may alter the pool of candidates in the United States.",
+          "abstract_source": "Crossref",
+          "ai_related": false,
+          "author_affiliations": {
+            "Danny Hayes": [
+              "Professor of Political Science, Department of Political Science George Washington University Washington District of Columbia USA"
+            ],
+            "Jennifer L. Lawless": [
+              "Leone Reaves and George W. Spicer Professor of Politics, Department of Politics University of Virginia Charlottesville Virginia USA"
+            ]
+          },
+          "authors": [
+            "Danny Hayes",
+            "Jennifer L. Lawless"
+          ],
+          "constructs": [
+            "Political Ambition",
+            "Local News"
+          ],
+          "doi": "10.1111/ajps.70112",
+          "is_editorial": false,
+          "journal": "American Journal of Political Science",
+          "journal_short": "AJPS",
+          "method": "혼합방법론",
+          "method_detail": "관찰자료·실험",
+          "pa_related": false,
+          "publication_date": "2026-12-29",
+          "stable_id": "doi:10.1111/ajps.70112",
+          "summary_basis": "abstract",
+          "summary_ko": "미국 일반 인구와 잠재적 후보자를 대상으로 관찰자료와 실험자료를 분석해 지역 뉴스 소비와 정치적 출마 의향의 관계를 검토했다. 여러 연구에서 지역 뉴스 소비가 전반적 정치적 야망과 지방직 출마 관심과 강하게 연관됐고, 지역 정책 실패를 다룬 부정적 지역 뉴스 노출이 야망을 자극하는 메커니즘으로 나타났다.",
+          "title": "All ambition is local: News consumption and the decision to run for office",
+          "topic_area": "시민·민주성",
+          "url": "https://doi.org/10.1111/ajps.70112"
+        },
+        {
+          "abstract": "Abstract Does spatial proximity to violence mobilize or depress political participation? While research across the social sciences finds evidence of social isolation in high‐violence neighborhoods, the democratic consequences of proximate exposure to violence remain underexplored. Merging voter files in US cities with geocoded crime data, I test whether living near recent homicides affects federal election turnout. Using a regression discontinuity in time (RDiT) design, I find that close residential proximity to homicide significantly reduces turnout, with the strongest effects in plurality‐Black block groups and those involving a Black victim. Mechanism tests using (1) foot‐traffic data and (2) crime‐linked survey responses suggest that violence exposure reduces movement and heightens perceived victimization risk, contributing to civic withdrawal and potentially reinforcing patterns of unequal political participation in high‐exposure communities. More broadly, the study considers how persistent violence can undermine efforts toward political incorporation and democratic responsiveness in contexts of concentrated insecurity.",
+          "abstract_source": "Crossref",
+          "ai_related": false,
+          "author_affiliations": {
+            "Rebekah Jones": [
+              "PhD Candidate, Department of Political Science University of California Berkeley California USA"
+            ]
+          },
+          "authors": [
+            "Rebekah Jones"
+          ],
+          "constructs": [
+            "Political Participation",
+            "Civic Withdrawal"
+          ],
+          "doi": "10.1111/ajps.70101",
+          "is_editorial": false,
+          "journal": "American Journal of Political Science",
+          "journal_short": "AJPS",
+          "method": "준실험",
+          "method_detail": "시간 회귀불연속",
+          "pa_related": false,
+          "publication_date": "2026-12-29",
+          "stable_id": "doi:10.1111/ajps.70101",
+          "summary_basis": "abstract",
+          "summary_ko": "미국 도시에서 최근 발생한 살인사건과의 주거지 근접성이 연방선거 투표율을 높이거나 낮추는지, 유권자 파일과 지오코딩한 범죄자료를 결합한 RDiT 설계로 검증했다. 살인사건 인근 거주는 투표율을 유의하게 낮췄고, 효과는 흑인 비율이 높은 블록집단과 피해자가 흑인인 사건에서 가장 크게 나타났으며, 보행량 자료와 범죄 연계 설문 응답은 이동 감소와 피해 위험 인식 상승이 시민적 위축에 관여할 수 있음을 시사했다.",
+          "title": "Enclaves of isolation: Violence and political participation in US cities",
+          "topic_area": "시민·민주성",
+          "url": "https://doi.org/10.1111/ajps.70101"
+        }
+      ],
+      "status": "prepared"
     }
   },
   "pending": {},
