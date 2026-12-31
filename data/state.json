@@ -47144,9 +47144,77 @@
       ],
       "sent_at": "2026-12-30T12:07:32.614770+00:00",
       "status": "sent"
+    },
+    "2026-12-31-1ce2a87c624cf461": {
+      "created_at": "2026-12-31T12:00:41.358424+00:00",
+      "idempotency_key": "pa-journal-digest-2026-12-31-1ce2a87c624cf461",
+      "items": [
+        {
+          "abstract": "Organizational development interventions are designed to improve organizational performance, but they might challenge public employees’ experiences of work-related need realization. This article explores how realization of needs for meaning, autonomy, relatedness, and competence changes over time during organizational development interventions with high employee participation. Based on panel data with 818 employees from 123 Danish public organizational units, we compare need realization before, right after, and a year after three types of organizational development interventions (visionary leadership, distributed leadership, and motivation enhancement). The results show that need realization is relatively stable but may decrease slightly after organizational development interventions. Based on existing studies, these changes are seen as substantively insignificant. This is good news for public organizations that are planning interventions. From a research perspective, the core contribution is knowledge about how employees’ realization of needs for meaning, autonomy, relatedness, and competence changes during organizational development processes.",
+          "abstract_source": "Crossref",
+          "ai_related": false,
+          "author_affiliations": {
+            "Daniel Skov Gregersen": [
+              "Aarhus University, Denmark"
+            ],
+            "Jan Tønnesvang": [
+              "Aarhus University, Denmark"
+            ],
+            "Lotte Bøgh Andersen": [
+              "Aarhus University, Denmark"
+            ]
+          },
+          "authors": [
+            "Lotte Bøgh Andersen",
+            "Daniel Skov Gregersen",
+            "Jan Tønnesvang"
+          ],
+          "constructs": [
+            "Need Realization",
+            "Organizational Development"
+          ],
+          "doi": "10.1177/0734371x261517661",
+          "is_editorial": false,
+          "journal": "Review of Public Personnel Administration",
+          "journal_short": "ROPPA",
+          "method": "준실험",
+          "method_detail": "패널 비교",
+          "pa_related": true,
+          "publication_date": "2026-12-30",
+          "stable_id": "doi:10.1177/0734371x261517661",
+          "summary_basis": "abstract",
+          "summary_ko": "직원 참여가 높은 조직개발 개입에서 의미·자율성·관계성·유능성 욕구 실현이 시간에 따라 어떻게 변하는지, 덴마크 공공조직 123곳의 직원 818명을 대상으로 한 패널 자료로 비전적 리더십, 분산적 리더십, 동기 향상 개입 전·직후·1년 후를 비교해 살폈다. 욕구 실현은 대체로 안정적이었고 개입 후 소폭 감소할 수 있었지만, 기존 연구에 비추어 실질적으로 유의미하지 않은 수준으로 나타났다.",
+          "title": "Do Organizational Development Interventions Matter for Need Realization? Explorative Evidence From a Field Experiment",
+          "topic_area": "조직·인사",
+          "url": "https://doi.org/10.1177/0734371x261517661"
+        }
+      ],
+      "status": "prepared"
     }
   },
-  "pending": {},
+  "pending": {
+    "doi:10.1080/15309576.2026.2785956": {
+      "first_seen_at": "2026-12-31T12:00:41.358424+00:00",
+      "item": {
+        "author_affiliations": {
+          "Anita Dhillon": [
+            "University of Cincinnati"
+          ]
+        },
+        "authors": [
+          "Anita Dhillon"
+        ],
+        "doi": "10.1080/15309576.2026.2785956",
+        "journal": "Public Performance & Management Review",
+        "journal_short": "PPMR",
+        "publication_date": "2026-12-30",
+        "stable_id": "doi:10.1080/15309576.2026.2785956",
+        "title": "Managing Public Blame in a Policy Crisis: Unpacking the Role of Contracting and Managerial Action",
+        "url": "https://doi.org/10.1080/15309576.2026.2785956"
+      },
+      "last_checked_at": "2026-12-31T12:00:41.358424+00:00"
+    }
+  },
   "skipped": {
     "doi:10.1002/pam.70127": {
       "checked_at": "2026-12-04T12:00:36.013111+00:00",
@@ -47309,6 +47377,12 @@
       "journal": "Proceedings of the National Academy of Sciences",
       "reason": "not_ai",
       "title": "Short-term flexibility and long-term stability in models of mind perception"
+    },
+    "doi:10.1073/pnas.2627991124": {
+      "checked_at": "2026-12-31T12:00:41.358424+00:00",
+      "journal": "Proceedings of the National Academy of Sciences",
+      "reason": "not_ai",
+      "title": "Proxy failure as an emergent property in complex causal systems"
     },
     "doi:10.1073/pnas.2631358123": {
       "checked_at": "2026-12-01T23:35:58.538215+00:00",
