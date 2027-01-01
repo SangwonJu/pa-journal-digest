@@ -616,6 +616,14 @@
       "sent_at": "2026-12-01T23:51:05.506654+00:00",
       "title": "AI disclosure formats and user responses to AI-generated video: Evidence from a cross-national experiment"
     },
+    "doi:10.1016/j.chb.2026.109116": {
+      "batch_id": "2027-01-01-5cfa025246458a23",
+      "doi": "10.1016/j.chb.2026.109116",
+      "journal": "Computers in Human Behavior",
+      "publication_date": "2027-01-01",
+      "sent_at": "2027-01-01T12:04:43.435418+00:00",
+      "title": "Emotionally vulnerable subtype of internet gaming disorder: Measuring and exploring the pathology of problematic generative AI use"
+    },
     "doi:10.1016/j.chb.2026.109120": {
       "batch_id": "2026-12-01-dcb2b374c8c0b92e",
       "doi": "10.1016/j.chb.2026.109120",
@@ -623,6 +631,22 @@
       "publication_date": "2026-12-01",
       "sent_at": "2026-12-01T23:51:05.506654+00:00",
       "title": "Substratism: Conceptualizing and measuring moral bias against AI"
+    },
+    "doi:10.1016/j.chb.2026.109141": {
+      "batch_id": "2027-01-01-5cfa025246458a23",
+      "doi": "10.1016/j.chb.2026.109141",
+      "journal": "Computers in Human Behavior",
+      "publication_date": "2027-01-01",
+      "sent_at": "2027-01-01T12:04:43.435418+00:00",
+      "title": "More externalization, but less inference? Exploring changes in young learners’ critical thinking during conversational AI bot-supported multimodal writing practice"
+    },
+    "doi:10.1016/j.chb.2026.109142": {
+      "batch_id": "2027-01-01-5cfa025246458a23",
+      "doi": "10.1016/j.chb.2026.109142",
+      "journal": "Computers in Human Behavior",
+      "publication_date": "2027-01-01",
+      "sent_at": "2027-01-01T12:04:43.435418+00:00",
+      "title": "Large language model counterarguments in older adults: Cognitive offloading or susceptibility to moral persuasion?"
     },
     "doi:10.1016/j.chb.2026.109265": {
       "batch_id": "2026-12-03-6ec032c450327241-resend-recent-20261203T181629Z",
@@ -887,6 +911,14 @@
       "publication_date": "2026-12-01",
       "sent_at": "2026-12-01T23:51:05.506654+00:00",
       "title": "Detecting digital dependence: Inferring government use of hyperscale cloud from internet infrastructure data"
+    },
+    "doi:10.1016/j.obhdp.2026.104542": {
+      "batch_id": "2027-01-01-5cfa025246458a23",
+      "doi": "10.1016/j.obhdp.2026.104542",
+      "journal": "Organizational Behavior and Human Decision Processes",
+      "publication_date": "2027-01-01",
+      "sent_at": "2027-01-01T12:04:43.435418+00:00",
+      "title": "Illusions of being sought for advice: Power, inflated meta-perceptions, and advice seeking"
     },
     "doi:10.1017/pan.2026.10052": {
       "batch_id": "2026-10-06-5276ba1beeee03e4",
@@ -3599,6 +3631,14 @@
       "publication_date": "2026-12-17",
       "sent_at": "2026-12-18T12:05:57.504576+00:00",
       "title": "Embedded Innovation: A Configurational Analysis of Contextually Grounded Anti-Corruption Strategies"
+    },
+    "doi:10.1080/15309576.2026.2785956": {
+      "batch_id": "2027-01-01-5cfa025246458a23",
+      "doi": "10.1080/15309576.2026.2785956",
+      "journal": "Public Performance & Management Review",
+      "publication_date": "2026-12-30",
+      "sent_at": "2027-01-01T12:04:43.435418+00:00",
+      "title": "Managing Public Blame in a Policy Crisis: Unpacking the Role of Contracting and Managerial Action"
     },
     "doi:10.1086/735504": {
       "batch_id": "2026-10-01-6dbca5bf4d57c8e5",
@@ -47422,7 +47462,8 @@
           "url": "https://doi.org/10.1080/15309576.2026.2785956"
         }
       ],
-      "status": "prepared"
+      "sent_at": "2027-01-01T12:04:43.435418+00:00",
+      "status": "sent"
     }
   },
   "pending": {
