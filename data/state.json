@@ -648,6 +648,14 @@
       "sent_at": "2027-01-01T12:04:43.435418+00:00",
       "title": "Large language model counterarguments in older adults: Cognitive offloading or susceptibility to moral persuasion?"
     },
+    "doi:10.1016/j.chb.2026.109161": {
+      "batch_id": "2027-01-02-6b98eb0781d44bdd",
+      "doi": "10.1016/j.chb.2026.109161",
+      "journal": "Computers in Human Behavior",
+      "publication_date": "2027-01-01",
+      "sent_at": "2027-01-02T12:06:40.765525+00:00",
+      "title": "See what you see, hear what you hear: Theorizing AI Device Embodiment (ADE) and its effects on well-being, perceived social support, and adoption"
+    },
     "doi:10.1016/j.chb.2026.109265": {
       "batch_id": "2026-12-03-6ec032c450327241-resend-recent-20261203T181629Z",
       "doi": "10.1016/j.chb.2026.109265",
@@ -3360,6 +3368,14 @@
       "sent_at": "2026-12-21T12:09:41.370568+00:00",
       "title": "Balancing coercion and flexibility in multi-level policy implementation: assessing evidence clearinghouses as policy tools"
     },
+    "doi:10.1080/14719037.2026.2784878": {
+      "batch_id": "2027-01-02-6b98eb0781d44bdd",
+      "doi": "10.1080/14719037.2026.2784878",
+      "journal": "Public Management Review",
+      "publication_date": "2027-01-01",
+      "sent_at": "2027-01-02T12:06:40.765525+00:00",
+      "title": "Informal governance in public sector digital transformation. How everyday practices reconfigure strategic direction"
+    },
     "doi:10.1080/15309576.2026.2700771": {
       "batch_id": "2026-08-07-e44e788bbaf25d83-resend-20260807T091716Z-resend-20260807T092548Z",
       "doi": "10.1080/15309576.2026.2700771",
@@ -5183,6 +5199,14 @@
       "publication_date": "2026-12-08",
       "sent_at": "2026-12-09T12:12:26.148176+00:00",
       "title": "Finding the ‘public’ in public trust: A bottom‐up study of trust in politicians and government agencies"
+    },
+    "doi:10.1111/pops.70246": {
+      "batch_id": "2027-01-02-6b98eb0781d44bdd",
+      "doi": "10.1111/pops.70246",
+      "journal": "Political Psychology",
+      "publication_date": "2027-01-01",
+      "sent_at": "2027-01-02T12:06:40.765525+00:00",
+      "title": "Correcting misinformation in China: Logical fallacy training via AI ‐generated short videos"
     },
     "doi:10.1111/psj.70144": {
       "batch_id": "2026-08-07-e44e788bbaf25d83-resend-20260807T091716Z-resend-20260807T092548Z",
@@ -47588,7 +47612,8 @@
           "url": "https://doi.org/10.1080/14719037.2026.2784878"
         }
       ],
-      "status": "prepared"
+      "sent_at": "2027-01-02T12:06:40.765525+00:00",
+      "status": "sent"
     }
   },
   "pending": {
